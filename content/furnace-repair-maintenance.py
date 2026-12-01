@@ -63,5 +63,5 @@ PAGE = {
   ("How do I know if my furnace is leaking carbon monoxide?", "You can't smell carbon monoxide, so a working CO alarm on every floor is the only reliable warning. Soot around the furnace, a yellow flame instead of blue, headaches when the furnace runs, or a CO alarm all mean leave the house, call 911 and then call us for a heat exchanger inspection."),
   ("Do you offer emergency furnace repair?", "Yes. EHI offers same-day and after-hours furnace repair evenings, weekends and holidays across Ontario. See our <a href=\"/services/emergency-hvac/\">emergency HVAC service</a> page for what to check before you call."),
  ],
- "related": ["/furnace/", "/services/emergency-hvac/", "/services/hvac-repair-maintenance/", "/furnace/high-efficiency/", "/services/thermostats/", "/heat-pump/repair-maintenance/"],
+ "related": ["/furnace/", "/services/emergency-hvac/", "/services/hvac-repair-maintenance/", "/furnace/high-efficiency/", "/heat-pump/repair-maintenance/", "/financing/"],
 }

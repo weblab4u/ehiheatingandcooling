@@ -57,8 +57,8 @@ P = {
  "furnace-coil-utility-room": ("fu", "Furnace with matched coil and supply plenum in a utility room"),
  "air-handler-crawlspace": ("ah", "Horizontal air handler installed in a crawl space"),
  "indoor-air-handler-ductwork": ("ah", "Indoor air handling unit with insulated supply ductwork and condensate line"),
- "ecobee-smart-thermostat": ("th", "ecobee smart thermostat installed for heat pump control"),
- "ecobee-thermostat-closeup": ("th", "Close-up of an ecobee smart thermostat screen"),
+ "ecobee-smart-thermostat": ("th", "Thermostat set up to run a heat pump and its backup heat"),
+ "ecobee-thermostat-closeup": ("th", "Close-up of a thermostat display on a heat pump system"),
 }
 
 GALLERY = {
@@ -77,7 +77,6 @@ GALLERY = {
  "/furnace/high-efficiency/": ("High-efficiency furnaces we've installed", [("fu", 3), ("th", 1)]),
  "/furnace/repair-maintenance/": ("Furnaces we install and service", [("fu", 3), ("th", 1)]),
  "/furnace/electric-air-handlers/": ("Air handlers we've installed", [("ah", 2), ("wo", 2)]),
- "/services/thermostats/": ("Smart thermostats we've installed", [("th", 2)]),
  "/services/hvac-installation-replacement/": ("Recent HVAC installations", [("hp", 1), ("fu", 2), ("wo", 2), ("ih", 3)]),
  "/services/hvac-repair-maintenance/": ("Systems we install and service", [("fu", 2), ("wo", 2), ("ih", 2)]),
  "/services/emergency-hvac/": ("Systems our crews keep running", [("fu", 2), ("wo", 2), ("ih", 2)]),

@@ -18,7 +18,6 @@ PAGE = {
     {"url": "/heat-pump/cold-climate/", "title": "Heat pump installation in Stratford", "text": "Cold-climate units rated to -30°C for snowy Perth County winters."},
     {"url": "/furnace/high-efficiency/", "title": "Furnaces that start softly", "text": "Variable-speed blowers that ramp up gently instead of roaring to life."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Stratford", "text": "No-heat calls and noisy blowers, with a written price first."},
-    {"url": "/services/hrv-erv/", "title": "Fresh air for older houses", "text": "HRV and ERV ventilation that brings in outdoor air without drafts."},
     {"url": "/services/emergency-hvac/", "title": "Emergency HVAC in Stratford", "text": "Evenings, weekends and holidays, when guests are booked and the heat quits."}]},
   {"type": "cost_guide", "h2": 'Stratford pricing for Victorian homes and B&Bs', "lead": 'Quiet ductless and multi-zone systems suit guest rooms and plaster walls. Here is where that pricing starts.', "keys": ['ductless_single', 'heat_pump_ducted', 'furnace_install']},
   {"type": "checklist", "photo": "out",
@@ -63,5 +62,5 @@ PAGE = {
   ("When is the best time to upgrade HVAC in a guest house?", "The quiet season between bookings is usually best. Rooms are empty, and the new system is ready before your busy months."),
   ("Will someone handle furnace repair in Stratford over a weekend?", "Yes. We take emergency calls evenings, weekends and holidays, and you'll see a written price before any repair starts."),
   ("Does my Festival Hydro service affect the heat pump rebate?", "No, the rebate depends on how your home is heated, not on your local hydro company. Homes on electric, oil or propane heat may qualify for up to $7,500, and Enbridge gas-heated homes commonly up to $2,000.")],
- "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/furnace/high-efficiency/", "/services/hrv-erv/", "/heat-pump-rebates/"],
+ "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/furnace/high-efficiency/", "/services/emergency-hvac/", "/heat-pump-rebates/"],
 }

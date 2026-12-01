@@ -15,7 +15,7 @@ PAGE = {
            "<p>North Whitby is another story. Brooklin and Taunton North are full of newer homes with tight construction and decent ductwork, but they sit on open, windier ground that runs colder in January. These homes suit a ducted cold-climate heat pump, often with a furnace or electric air handler behind it.</p>"
            "<p>In between sit the 1980s to 2000s homes in Rolling Acres, Blue Grass Meadows and Pringle Creek. They usually have workable ducts and an original or second-generation furnace, which makes them the simplest jobs: a two-stage furnace, a matched heat pump or AC, and a proper balance of the registers.</p>"
            "<p>So we don't walk in with a favourite product. We measure, run the heat-loss numbers and look at the ducts first. Then we recommend the system that fits the house you actually live in.</p>"
-           "<ul class=\"checklist\"><li>Heritage and older homes: ductless heads, hybrid systems or a high-efficiency furnace on the ducts you have</li><li>Newer north-end homes: ducted heat pumps, two-stage furnaces and fresh-air ventilation</li><li>Every home: a written heat-loss figure, not a guess from square footage</li></ul>"},
+           "<ul class=\"checklist\"><li>Heritage and older homes: ductless heads, hybrid systems or a high-efficiency furnace on the ducts you have</li><li>Newer north-end homes: ducted heat pumps with a two-stage furnace or electric air handler behind them</li><li>Every home: a written heat-loss figure, not a guess from square footage</li></ul>"},
   {"type": "svc_links", "h2": "Whitby HVAC services by system type",
    "lead": "Each link explains the equipment, the options and what the work involves.",
    "items": [
@@ -24,17 +24,13 @@ PAGE = {
     {"url": "/ac/ductless-mini-split/", "title": "Ductless for older Whitby homes", "text": "Wall heads that cool and heat without opening plaster for ductwork."},
     {"url": "/heat-pump/hybrid-furnace-systems/", "title": "Hybrid systems for gas-heated homes", "text": "Lower gas use with a furnace still there for the cold snaps."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Whitby", "text": "No heat, odd noises or short cycling, with the price shown before we start."},
-    {"url": "/ac/repair-maintenance/", "title": "AC repair and tune-ups", "text": "Warm air, leaks and frozen coils sorted out before the next heat wave."},
-    {"url": "/services/hrv-erv/", "title": "Fresh-air HRV and ERV systems", "text": "Fresh air for tightly built homes without throwing heat out the window."},
-    {"url": "/services/humidifiers/", "title": "Whole-home humidifiers", "text": "Relief for dry winter air in older, draftier houses."}]},
+    {"url": "/ac/repair-maintenance/", "title": "AC repair and tune-ups", "text": "Warm air, leaks and frozen coils sorted out before the next heat wave."}]},
   {"type": "problems", "h2": "Mismatched systems an HVAC technician in Whitby runs into",
    "lead": "A lot of comfort problems come from the wrong equipment for the house. These are the ones we see most in Whitby.",
    "items": [
     {"problem": "The heritage house downtown has radiators and no AC", "solution": "Running new ducts through finished plaster is messy and costly. Ductless heads mount on the wall, connect through a small hole, and give you cooling in summer plus efficient heat in spring and fall."},
-    {"problem": "The Brooklin build feels stuffy and the windows fog up", "solution": "Tight new homes trap moisture. We check the HRV or ERV, clean and balance it, or add one if it's missing, and set humidity so the glass stays clear."},
     {"problem": "Wind across the north end chills the family room every January", "solution": "Open lots lose more heat on windy days. We confirm the heat loss for that room, balance the airflow and size the furnace or heat pump for the colder design temperature up there."},
     {"problem": "Another company quoted the same unit they'd put in any house", "solution": "Size by square footage alone and you end up with short cycling or cold rooms. We use a Manual J calculation and explain why the size we picked suits your walls, windows and ducts."},
-    {"problem": "Dry air and static shocks all winter in an older home", "solution": "Older houses leak warm air and pull in dry outside air. A whole-home humidifier on the furnace, set to match the outdoor temperature, brings the moisture back without fogging the windows."},
     {"problem": "Your new basement suite or addition is cut off from the ducts", "solution": "Stretching old ductwork rarely works well. A single-zone or multi-zone ductless system gives that space its own heating and cooling and its own controls."},
     {"problem": "The Williamsburg basement apartment has a tenant who wants control of their own temperature", "solution": "Sharing one thermostat between two households never ends well. A ductless head in the apartment, on its own outdoor unit or as a zone of a multi-zone system, gives the tenant their own remote and keeps your upstairs setting untouched. It also means a repair on one system doesn't leave both floors without heat."}]},
   {"type": "cost_guide", "h2": "Whitby repair pricing and where new systems start", "keys": ["furnace_repair", "ac_repair", "furnace_install", "heat_pump_ducted", "ductless_single"],
@@ -49,8 +45,7 @@ PAGE = {
     ["Ducted cold-climate heat pump", "Newer homes in Brooklin and Taunton North", "From $5,500"],
     ["Heat pump added to a gas furnace", "Homes cutting gas use but keeping a backup", "Quote"],
     ["Ductless mini split", "Heritage homes, additions and rooms with no ducts", "Quote"],
-    ["Electric air handler with heat pump", "All-electric homes and homes off gas", "Quote"],
-    ["HRV or ERV", "Tight builds with stale air or foggy windows", "Quote"]],
+    ["Electric air handler with heat pump", "All-electric homes and homes off gas", "Quote"]],
    "note": "Installed pricing depends on size and installation requirements, so each Whitby home gets its own guaranteed quote. Qualifying cold-climate heat pumps may earn up to $7,500 through the Home Renovation Savings Program (less for gas-heated homes); confirm eligibility before installation, as program terms can change. Financing: 0% for 3, 6 or 9 months or loans from 2.99% OAC."},
   {"type": "equipment", "h2": "The furnaces, heat pumps and ductless units we match to Whitby homes", "groups": ["heat_pumps", "furnaces"],
    "lead": "Ducted EVOX G3 or Kepler for Brooklin, Midea ductless for the heritage streets of Port Whitby, and two-stage furnaces for anything on gas."},
@@ -61,10 +56,9 @@ PAGE = {
    "text": "Tell us about the house and we'll recommend the right setup, with a guaranteed price in writing."}],
  "faqs": [
   ("What type of HVAC system suits an older Whitby home?", "It depends on the ducts. If the house has sound ductwork, a high-efficiency furnace or hybrid heat pump works well, and if it has radiators or no ducts, ductless heads are usually the cleanest choice."),
-  ("Do new Brooklin homes need an HRV?", "Many newer homes already have one, and it needs regular cleaning and balancing to work properly. If yours is missing or not doing its job, foggy windows and stale air are the usual clues."),
   ("Is a ducted heat pump a good fit for a Brooklin home?", "Yes, in most cases. Newer homes there usually have tight construction and decent ducts, which is exactly what a ducted cold-climate heat pump needs to run well."),
   ("Is there a way to cool a Whitby home that heats with radiators?", "Yes. Ductless mini splits add cooling to homes with hot-water radiators without new ductwork, and they also supply efficient heat in spring and fall."),
   ("Why do Whitby HVAC companies recommend different systems for the same house?", "Usually because some size by square footage and some do a proper heat-loss calculation. Ask each company to show the heat-loss number behind its recommendation."),
   ("Do you offer furnace installation in Whitby with financing?", "Yes. Furnace installation starts from $3,300, and you can spread it out with 0% interest for 3, 6 or 9 months or a loan from 2.99% OAC.")],
- "related": ["/heat-pump/central/", "/ac/ductless-mini-split/", "/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/services/hrv-erv/", "/services/humidifiers/"],
+ "related": ["/heat-pump/central/", "/ac/ductless-mini-split/", "/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/furnace/repair-maintenance/", "/ac/repair-maintenance/"],
 }

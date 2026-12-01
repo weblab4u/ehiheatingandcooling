@@ -2,7 +2,7 @@
 MORE = {"/ac/": "More on AC installation", "/ac/multi-zone-ductless-system/": "More on multi-zone ductless", "/ac/repair-maintenance/": "More on AC repair",
         "/furnace/": "More on furnace installation", "/furnace/repair-maintenance/": "More on furnace repair", "/heat-pump-rebates/": "More on heat pump rebates", "/blog/national-heat-pump-rebate-ontario/": "What to do before the federal rebate opens",
         "/heat-pump/cold-climate/": "More on cold-climate heat pumps", "/heat-pump/electric-air-handler-systems/": "More on all-electric heat pump systems",
-        "/heat-pump/hybrid-furnace-systems/": "More on hybrid systems", "/services/hrv-erv/": "More on HRV and ERV", "/services/humidifiers/": "More on humidifiers",
+        "/heat-pump/hybrid-furnace-systems/": "More on hybrid systems",
         "/services/hvac-repair-maintenance/": "More on HVAC maintenance", "/water-heater/": "More on tankless water heaters"}
 QA = [
  ("How much does a new furnace cost in Ontario?", "A new high-efficiency gas furnace installed by EHI starts at $3,300. Most homes land between $3,300 and $6,500 depending on BTU size, efficiency (96% or 97% AFUE), two-stage or variable-speed features and venting work. Your quote is guaranteed before install.", "/furnace/"),
@@ -15,9 +15,7 @@ QA = [
  ("How often should I service my furnace or heat pump?", "Once a year for a furnace or AC, and once a year for a heat pump (ideally fall). Annual service keeps efficiency up, catches small failures early and is usually required to keep extended warranties valid.", "/services/hvac-repair-maintenance/"),
  ("Is there a federal heat pump rebate in Canada?", "Yes. The new National Heat Pump Rebate pays $2,000, or up to $10,000 for households at or below the median after-tax income for their province and household size. Applications are expected to open in early 2027, and eligible installations from November 1, 2026 may qualify retroactively. It is separate from Ontario's Home Renovation Savings Program, and combining them depends on meeting the rules of both.", "/blog/national-heat-pump-rebate-ontario/"),
  ("Do I need a home energy audit for the heat pump rebate?", "No. Under the Home Renovation Savings Program a heat pump is a single-upgrade rebate with no assessment required. You do need pre-approval before installation and equipment from NRCan's qualified list.", "/heat-pump-rebates/"),
- ("What's the difference between an HRV and an ERV?", "Both bring in fresh air while recovering heat from the stale air going out. An HRV transfers heat only; an ERV also transfers moisture, which helps keep humidity balanced. In most Ontario homes an HRV is the standard choice; ERVs suit very tight homes or humid regions.", "/services/hrv-erv/"),
  ("Can a ductless mini-split heat a whole house?", "A multi-zone ductless system with two to five indoor heads can heat and cool a whole house without ducts, with each room on its own control. Midea multi-zone systems run from 18,000 to 60,000 BTU.", "/ac/multi-zone-ductless-system/"),
- ("What humidity should my house be in winter?", "Aim for 30 to 40% relative humidity in an Ontario winter. Lower causes static, dry skin and cracked wood; higher causes condensation on windows. A whole-home humidifier with a humidistat holds the target automatically.", "/services/humidifiers/"),
 ]
 
 ANSWERS = {

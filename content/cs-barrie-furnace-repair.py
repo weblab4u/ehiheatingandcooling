@@ -64,5 +64,5 @@ PAGE = {
   ("Is my furnace too small for Barrie winters?", "A furnace is undersized if it runs continuously on the coldest nights and the house still loses ground. Before we blame the size we check the filter, burners, gas pressure and duct leaks, because those cause the same symptom. If it really is too small, we size the replacement from a heat-loss calculation at Barrie's design temperature."),
   ("Can I finance a new furnace in Barrie if the repair isn't worth it?", "Yes. When a Barrie furnace repair turns into a replacement, financing runs 0% for 3, 6 or 9 months on approved credit, with open loans from 2.99% OAC. If you add a cold-climate heat pump to make a hybrid system, the heat pump may also qualify for a rebate through the Home Renovation Savings Program."),
  ],
- "related": ["/furnace/repair-maintenance/", "/services/emergency-hvac/", "/furnace/high-efficiency/", "/heat-pump/hybrid-furnace-systems/", "/services/thermostats/", "/barrie/"],
+ "related": ["/furnace/repair-maintenance/", "/services/emergency-hvac/", "/furnace/high-efficiency/", "/heat-pump/hybrid-furnace-systems/", "/services/hvac-repair-maintenance/", "/barrie/"],
 }

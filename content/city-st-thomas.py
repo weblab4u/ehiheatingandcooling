@@ -22,7 +22,7 @@ PAGE = {
    "items": [
     {"problem": "The new house came with a furnace that's too big", "solution": "Builders often size by rule of thumb. An oversized furnace short cycles, wears out sooner and leaves hot and cold rooms. We run a heat-loss calculation, adjust what we can now and plan the right size for replacement."},
     {"problem": "The bedroom over the garage is cold in winter and hot in summer", "solution": "Rooms over a garage lose heat on several sides and usually sit at the end of a long duct run. We check airflow, balance the dampers and add a ductless head if the ducts can't keep up."},
-    {"problem": "Your new build has central air but the basement feels damp", "solution": "Fresh concrete releases moisture for the first few years. We look at the AC's run time, dehumidification and ventilation, and an HRV can help move that damp air out of the house."},
+    {"problem": "Your new build has central air but the basement feels damp", "solution": "Fresh concrete releases moisture for the first few years. We check the AC's size, run time and airflow, since an oversized AC cools quickly and shuts off before it pulls much moisture out. A correctly sized AC or heat pump runs longer and dries the air as it cools."},
     {"problem": "A wartime house still runs a 1990s mid-efficiency furnace", "solution": "Older furnaces send a share of every gas dollar up the chimney. A 96% to 97% AFUE two-stage furnace, or a hybrid heat pump setup, cuts that waste, with new PVC venting run out the side wall."},
     {"problem": "You want a heat pump but the rebate process looks like a maze", "solution": "We confirm your rebate tier, file the pre-approval before installation and handle the forms after. If electricity, oil or propane heats the house now, you may qualify for as much as $7,500."},
     {"problem": "Upstairs in an older home never cools off during a heat wave", "solution": "Small ducts and a single return upstairs starve the second floor of air. We measure, add a return where we can, size the new system to the ducts, or bring in a ductless head for the rooms that need it."},
@@ -39,8 +39,6 @@ PAGE = {
     {"url": "/furnace/high-efficiency/", "title": "Furnace installation in St. Thomas", "text": "96% to 97% AFUE two-stage furnaces from Lennox and Midea."},
     {"url": "/heat-pump/cold-climate/", "title": "Heat pump installation in St. Thomas", "text": "Cold-climate models rated to heat at -30°C, with the rebate pre-approval filed by us."},
     {"url": "/ac/repair-maintenance/", "title": "AC repair in St. Thomas", "text": "Weak cooling, frozen coils and condensers that won't start."},
-    {"url": "/services/hrv-erv/", "title": "HRV and ERV for new builds", "text": "Balanced fresh air for tightly built new homes."},
-    {"url": "/services/thermostats/", "title": "Wi-Fi thermostats with scheduling", "text": "Better scheduling and a possible $100 rebate on qualifying models."},
     {"url": "/heat-pump-rebates/", "title": "Heat pump rebate help", "text": "How the Home Renovation Savings Program works and what we file."}]},
   {"type": "steps", "h2": "Your St. Thomas HVAC upgrade in four steps",
    "lead": "Old house or new, the process is the same and the price holds.",
@@ -65,8 +63,7 @@ PAGE = {
   ("Can an older St. Thomas house run well on a heat pump?", "Often, yes, when it's sized from a heat-loss calculation. Many older gas-heated homes do well with a hybrid setup that keeps the furnace for the coldest nights."),
   ("What heat pump rebate tier does a St. Thomas home fall into?", "Homes heated by electricity, oil or propane may qualify for up to $7,500, and Enbridge gas-heated homes commonly up to $2,000. Pre-approval must be in place before installation, and program terms can change."),
   ("Can I get furnace repair in St. Thomas late in the evening?", "Yes. We take emergency calls evenings, weekends and holidays, and you get a written price before the repair."),
-  ("Does a brand-new St. Thomas house need an HRV?", "Many new homes are built tight and already have one, and if yours doesn't, an HRV can help with stale air and moisture. We check what you have and whether it's working properly."),
   ("Do your St. Thomas HVAC services reach Port Stanley and Elgin County?", "Yes. We book visits in St. Thomas, Port Stanley and nearby Elgin County communities from our office in Stouffville."),
   ("What should a St. Thomas homeowner budget for a heat pump install?", "A cold-climate heat pump in St. Thomas starts from $5,500 installed, before any rebate, and a high-efficiency furnace from $3,300. Installed pricing depends on size and installation requirements, and we put a guaranteed quote in writing before the work starts.")],
- "related": ["/furnace/high-efficiency/", "/heat-pump/cold-climate/", "/heat-pump/hybrid-furnace-systems/", "/services/hrv-erv/", "/heat-pump-rebates/", "/furnace/repair-maintenance/"],
+ "related": ["/furnace/high-efficiency/", "/heat-pump/cold-climate/", "/heat-pump/hybrid-furnace-systems/", "/ac/repair-maintenance/", "/heat-pump-rebates/", "/furnace/repair-maintenance/"],
 }

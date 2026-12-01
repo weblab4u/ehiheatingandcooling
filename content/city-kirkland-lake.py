@@ -18,8 +18,7 @@ PAGE = {
     {"url": "/heat-pump/hybrid-furnace-systems/", "title": "Hybrids that keep the furnace", "text": "A heat pump for most of the season, the furnace for the deep cold."},
     {"url": "/heat-pump/cold-climate/", "title": "Northern-rated heat pumps", "text": "Midea EVOX G3 and Kepler equipment for northern winters."},
     {"url": "/heat-pump/electric-air-handler-systems/", "title": "Electric air handler backup", "text": "Built-in electric heat strips behind the heat pump."},
-    {"url": "/services/emergency-hvac/", "title": "Emergency heating calls", "text": "Taken evenings, weekends and holidays when the heat stops."},
-    {"url": "/services/hrv-erv/", "title": "Ventilation for tightened-up homes", "text": "Fresh air once air sealing and new insulation have closed the gaps."}]},
+    {"url": "/services/emergency-hvac/", "title": "Emergency heating calls", "text": "Taken evenings, weekends and holidays when the heat stops."}]},
   {"type": "cost_guide", "h2": 'Kirkland Lake furnace and hybrid system prices', "lead": 'Older mining-era homes in deep cold usually pair a heat pump with dependable backup heat. Starting prices below.', "keys": ['furnace_repair', 'furnace_install', 'heat_pump_ducted']},
   {"type": "checklist", "photo": "out",
    "h2": "Insulation-aware sizing for heating and cooling in Kirkland Lake",
@@ -57,5 +56,5 @@ PAGE = {
   ("Is it worth fixing an older furnace in a Kirkland Lake home?", "If the heat exchanger is sound and the repair is minor, usually yes. If repairs keep stacking up on an older unit, we'll show you the replacement price next to the repair so you can compare."),
   ("Do you take emergency heating calls in Kirkland Lake?", "Yes. We take emergency calls evenings, weekends and holidays at 1-647-694-5845, and we'll talk through the problem and your options with you."),
   ("Do you install heat pumps in Larder Lake and Englehart?", "Yes. We install hybrid and cold-climate heat pump systems in Larder Lake, Englehart and across the area, and we schedule the work with you.")],
- "related": ["/furnace/repair-maintenance/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump/cold-climate/", "/furnace/high-efficiency/", "/services/hrv-erv/", "/heat-pump-rebates/"],
+ "related": ["/furnace/repair-maintenance/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump/cold-climate/", "/furnace/high-efficiency/", "/services/emergency-hvac/", "/heat-pump-rebates/"],
 }

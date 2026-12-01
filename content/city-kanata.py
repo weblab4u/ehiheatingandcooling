@@ -35,7 +35,6 @@ PAGE = {
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Kanata", "text": "Ignitors, inducers, flame sensors and blowers, priced before we start."},
     {"url": "/heat-pump/cold-climate/", "title": "Cold-climate heat pumps for Kanata homes", "text": "Units rated to -30°C, sized from a heat-loss calculation."},
     {"url": "/ac/repair-maintenance/", "title": "AC repair and replacement", "text": "Weak cooling, iced lines and tired condensers in older homes."},
-    {"url": "/services/thermostats/", "title": "Thermostats that run the switchover", "text": "Controls that manage the heat pump to furnace handoff cleanly."},
     {"url": "/heat-pump-rebates/", "title": "Heat pump rebates in Kanata", "text": "Gas-heated and non-gas homes, with pre-approval filed before the install."}]},
   {"type": "table", "h2": "What furnace and heat pump installation in Kanata costs",
    "lead": "Starting prices for the jobs we quote most in Kanata. Once we've seen the house, your guaranteed quote replaces these.",
@@ -45,7 +44,6 @@ PAGE = {
     ["Cold-climate heat pump", "Replacing an old AC and cutting gas use", "From $5,500"],
     ["Hybrid heat pump and furnace", "Replacing furnace and AC in one visit", "Quote"],
     ["Furnace or AC repair", "Equipment with a few good years left", "Quote"],
-    ["Smart thermostat", "Running a hybrid switchover properly", "Quote"],
     ["Rinnai tankless water heater", "Replacing an old tank while we're there", "From $3,300"]],
    "note": "Installed pricing depends on size and installation requirements, so we visit first and then guarantee the number we write down for the agreed scope. Gas-heated homes commonly qualify for up to $2,000 toward a qualifying heat pump, and homes heated by electricity, oil, propane or wood can reach up to $7,500 through the Home Renovation Savings Program. File for pre-approval before the install, as the program's terms can change. To spread the cost, there are 0% plans over 3, 6 or 9 months and open loans starting at 2.99% OAC."},
   {"type": "mosaic", "count": 4, "h2": "Furnace swaps and outdoor units from our crews",
@@ -62,5 +60,5 @@ PAGE = {
   ("Is it smarter to swap the furnace and AC in one visit?", "If both are close in age, replacing them together usually saves on labour and opens up the hybrid option. If one still has good years left, we can replace only the piece that's failing."),
   ("Is there an HVAC company in Kanata that offers financing?", "Yes. We offer 0% financing for 3, 6 or 9 months and open loans from 2.99% OAC on approved credit, for furnace, AC and heat pump work in Kanata."),
   ("Is furnace repair in Kanata available on Saturdays and Sundays?", "Yes. We're open Saturday 8 am to 8 pm and Sunday 10 am to 5 pm, and emergency heating calls are taken evenings, weekends and holidays. Phone 1-647-694-5845 and we'll set a time with you.")],
- "related": ["/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/furnace/repair-maintenance/", "/heat-pump/cold-climate/", "/services/thermostats/", "/financing/"],
+ "related": ["/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/furnace/repair-maintenance/", "/heat-pump/cold-climate/", "/ac/repair-maintenance/", "/financing/"],
 }

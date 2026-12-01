@@ -16,7 +16,6 @@ PAGE = {
     {"url": "/furnace/high-efficiency/", "title": "Furnace installation in Peterborough", "text": "Two-stage, variable-speed furnaces rated 96% AFUE and higher."},
     {"url": "/heat-pump/hybrid-furnace-systems/", "title": "Heat pump and furnace combos", "text": "A heat pump for most of the year, with gas backup for snowy cold snaps."},
     {"url": "/ac/ductless-mini-split/", "title": "Cottage ductless heat pumps near Peterborough", "text": "Heat for spring and fall, cooling for July, and no ducts needed."},
-    {"url": "/services/thermostats/", "title": "Smart thermostats for landlords and cottagers", "text": "Check the temperature and get alerts without driving over."},
     {"url": "/services/hvac-repair-maintenance/", "title": "Tune-ups between tenants", "text": "Yearly service with records you can keep on file."},
     {"url": "/services/emergency-hvac/", "title": "Emergency HVAC in Peterborough", "text": "Evenings, weekends and holidays, for houses, rentals and cottages."}]},
   {"type": "cost_guide", "h2": 'Peterborough prices for rentals, cottages and family homes', "lead": 'Landlords and cottage owners ask about cost first. Here is where each job starts; the written quote covers the rest.', "keys": ['furnace_repair', 'ductless_single', 'heat_pump_ducted', 'furnace_install']},
@@ -27,7 +26,6 @@ PAGE = {
     "A furnace or heat pump sized for the whole house, including the converted rooms",
     "Bedroom doors that can close without starving the room of air, thanks to proper returns",
     "A filter size that's easy to buy and simple for tenants to change",
-    "A smart thermostat with sensible limits and alerts sent to your phone",
     "Working carbon monoxide alarms outside sleeping areas, as Ontario requires in homes with fuel-burning appliances",
     "Bigger jobs booked into the gap between leases where possible",
     "Service records and warranty registration sent straight to the owner"]},
@@ -35,8 +33,8 @@ PAGE = {
    "h2": "Ductless heating and cooling for cottages around Lakefield and Bridgenorth",
    "html": "<p>Lots of Kawartha cottages were built for July. Then the owners start coming up in May and staying until Thanksgiving, and the baseboards or wood stove can't keep up with frosty mornings. Some families want the place usable in winter too.</p>"
            "<p>Often the easiest fix is a ductless heat pump. One outdoor unit and one to four indoor heads warm the cottage on cold spring and fall days and cool it in summer, with no ductwork to add. Cold-climate models like the Midea EVOX G3 are rated to heat down to -30°C, so a well-insulated cottage can stay in use all winter, with backup heat for the harshest nights.</p>"
-           "<p>Cottages raise their own install questions, and we sort them out on the first visit: panel capacity and room for a 240V circuit, a stand tall enough to clear the snow, and a spot sheltered from wind off the water. A Wi-Fi controller lets you warm the place up before you leave town.</p>"
-           "<ul class=\"checklist\"><li>Each indoor head matched to its room's heat loss</li><li>Raised stand for snow and spring runoff</li><li>Wi-Fi control so you can check in from home</li><li>Rebate eligibility confirmed before we install</li></ul>"},
+           "<p>Cottages raise their own install questions, and we sort them out on the first visit: panel capacity and room for a 240V circuit, a stand tall enough to clear the snow, and a spot sheltered from wind off the water.</p>"
+           "<ul class=\"checklist\"><li>Each indoor head matched to its room's heat loss</li><li>Raised stand for snow and spring runoff</li><li>Rebate eligibility confirmed before we install</li></ul>"},
   {"type": "mosaic", "count": 5, "h2": "Furnaces, heat pumps and ductless heads from our crews",
    "lead": "These are recent jobs from other parts of Ontario, shown so you can judge the work for yourself. Peterborough homes and cottages get the same finish."},
   {"type": "quote_split", "photo": "any",
@@ -53,8 +51,7 @@ PAGE = {
   ("Do you work with landlords who own student rentals in Peterborough?", "Yes. We repair and upgrade heating and cooling in rental houses near Trent and Fleming, send quotes and records to the owner, and arrange access with tenants once you approve."),
   ("Can a ductless heat pump heat a Kawartha cottage in winter?", "Yes, if the cottage is insulated well enough and the system is a cold-climate model sized from a heat-loss calculation. We plan backup heat for the coldest nights, and an uninsulated summer cottage usually needs insulation work first."),
   ("Is heat pump installation in Peterborough worth it if I have natural gas?", "It can be. A hybrid system lets the heat pump cover most of the year and adds efficient cooling, while the gas furnace takes over in deep cold, and Enbridge gas-heated homes may qualify for a smaller rebate."),
-  ("Can I control my cottage heat pump from home?", "Yes. We can add a Wi-Fi controller or smart thermostat so you can check the temperature, adjust it and get alerts from your phone."),
   ("Who do I call if the furnace dies in a Peterborough rental on a weekend?", "The number to call is 1-647-694-5845. We take emergency heating calls evenings, weekends and holidays, and we'll be honest about when a technician can get there."),
   ("Are Lakefield and Bridgenorth inside your service area?", "Yes. Our crews serve Lakefield, Bridgenorth and the rest of the Peterborough area from our office in Stouffville, and we schedule visits with you.")],
- "related": ["/ac/ductless-mini-split/", "/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/services/thermostats/", "/services/emergency-hvac/", "/heat-pump-rebates/"],
+ "related": ["/ac/ductless-mini-split/", "/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/services/hvac-repair-maintenance/", "/services/emergency-hvac/", "/heat-pump-rebates/"],
 }

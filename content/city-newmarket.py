@@ -39,7 +39,6 @@ PAGE = {
     {"url": "/furnace/high-efficiency/", "title": "Furnace installation in Newmarket", "text": "Two-stage, variable-speed Lennox and Midea furnaces from 96% to 97% AFUE."},
     {"url": "/heat-pump/hybrid-furnace-systems/", "title": "Heat pump plus furnace hybrids", "text": "A cold-climate heat pump carries most of the load and the furnace backs it up in deep cold."},
     {"url": "/ac/repair-maintenance/", "title": "AC repair in Newmarket", "text": "Warm air, frozen coils and condensers that won't start in the first heat wave."},
-    {"url": "/services/humidifiers/", "title": "Furnace humidifiers", "text": "Moisture back in the air when the furnace runs for months on end."},
     {"url": "/water-heater/repair-maintenance/", "title": "Water heater repair", "text": "Rinnai tankless service and repairs, so hot water stays as reliable as the heat."}]},
   {"type": "steps", "h2": "What to expect from an HVAC technician in Newmarket",
    "lead": "A breakdown and a planned upgrade follow the same four steps. Only the speed changes.",

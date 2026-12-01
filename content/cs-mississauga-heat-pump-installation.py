@@ -42,7 +42,7 @@ PAGE = {
              "New insulated line set, brazed under nitrogen, evacuated and charged by weight",
              "Dedicated 240V circuit and outdoor disconnect, with the ESA permit and inspection",
              "Air handler or matched furnace coil, and a trapped condensate drain with a clear route to a floor drain",
-             "Smart thermostat set up for heat pump staging and the furnace balance point on hybrids",
+             "Thermostat set up for heat pump staging and the furnace balance point on hybrids",
              "Removal of the old air conditioner with proper refrigerant recovery, R-22 units included",
              "Warranty registration and Home Renovation Savings Program paperwork, start to finish"]},
   {"type": "split", "photo": "sys", "h2": "Hybrid or all-electric: how we decide for a Mississauga home",

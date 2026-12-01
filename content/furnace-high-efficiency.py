@@ -20,7 +20,7 @@ PAGE = {
     {"problem": "Your winter gas bill keeps climbing", "solution": "An 80% AFUE furnace wastes 20 cents of every heating dollar. At 96% that drops to 4 cents. Replacing an 80% unit with a 96% model cuts the gas used for heating by roughly one sixth, before you touch the thermostat."},
     {"problem": "The furnace roars on, blasts, and shuts off", "solution": "That's a single-stage furnace running at full fire every cycle. A two-stage furnace runs on low fire most of the time, with longer, gentler cycles and far less noise."},
     {"problem": "Rooms at the end of the duct run never get warm", "solution": "A variable-speed ECM blower ramps airflow to match the stage and keeps air moving longer, which evens out temperatures room to room."},
-    {"problem": "Dry, dusty winter air", "solution": "Longer low-speed run times pull more air through the filter and give a <a href=\"/services/humidifiers/\">furnace humidifier</a> more time to work."},
+    {"problem": "Dusty winter air", "solution": "Longer low-speed run times pull more of the air in the house through the filter, so it catches more dust over the season."},
     {"problem": "You want the Ontario heat pump rebate but need gas backup", "solution": "A high-efficiency furnace is the backup half of a <a href=\"/heat-pump/hybrid-furnace-systems/\">hybrid heat pump system</a>. The heat pump runs most of the season and the furnace covers the coldest nights."},
     {"problem": "The old metal chimney is rusting out", "solution": "A condensing furnace vents through PVC out a side wall, so you can retire the chimney liner and the problems that come with it."},
   ]},
@@ -62,5 +62,5 @@ PAGE = {
   ("Does a high-efficiency furnace need a chimney?", "No. A condensing furnace vents through two PVC pipes out a side wall or roof, so it doesn't use the chimney. If your water heater also vents through the chimney, we'll check that it can still vent safely on its own."),
   ("Can I pair a high-efficiency furnace with a heat pump?", "Yes. A high-efficiency furnace paired with a cold-climate heat pump is called a hybrid or dual-fuel system. The heat pump handles most of the heating season and the furnace takes over in deep cold, and the heat pump can qualify for the <a href=\"/heat-pump-rebates/\">Ontario heat pump rebate</a>."),
  ],
- "related": ["/furnace/", "/brands/lennox/furnaces/", "/brands/midea/furnaces/", "/brands/goodman/", "/heat-pump/hybrid-furnace-systems/", "/furnace/repair-maintenance/", "/services/humidifiers/"],
+ "related": ["/furnace/", "/brands/lennox/furnaces/", "/brands/midea/furnaces/", "/brands/goodman/", "/heat-pump/hybrid-furnace-systems/", "/furnace/repair-maintenance/"],
 }

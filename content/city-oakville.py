@@ -1,12 +1,12 @@
 PAGE = {
  "url": "/oakville/", "city": "oakville", "layout": "E", "priority": "0.7",
  "title": "HVAC Oakville | Quiet, High-Efficiency Heating & Cooling",
- "description": "Oakville HVAC for quiet, efficient comfort: variable-speed furnaces, cold-climate heat pumps and humidity control in finished homes. Book a guaranteed quote.",
+ "description": "Oakville HVAC for quiet, efficient comfort: variable-speed furnaces, cold-climate heat pumps and ductless AC in finished homes. Book a guaranteed quote.",
  "eyebrow": "Oakville · Halton Region",
  "h1": "HVAC Company in Oakville for Quiet, High-Efficiency Comfort",
  "tagline": "Comfort you notice, equipment you don't",
- "intro": "<p>Good HVAC in Oakville should be felt, not heard. We install variable-speed furnaces, cold-climate heat pumps and whole-home humidity control in finished homes across the town, and we work carefully around your floors, walls and furniture. You get a written, guaranteed price before we touch anything.</p>",
- "hero_points": ["Two-stage, variable-speed equipment that runs quietly", "Whole-home humidifiers and HRV or ERV for balanced air",
+ "intro": "<p>Good HVAC in Oakville should be felt, not heard. We install variable-speed furnaces, cold-climate heat pumps and ductless air conditioning in finished homes across the town, and we work carefully around your floors, walls and furniture. You get a written, guaranteed price before we touch anything.</p>",
+ "hero_points": ["Two-stage, variable-speed equipment that runs quietly", "Cold-climate heat pumps rated to heat down to -30°C",
                  "Floors protected and the work area cleaned up after every install", "Warranty coverage up to 12 years, parts and labour, on select systems"],
  "service": {"name": "HVAC services in Oakville", "type": "HVAC contractor", "area": "Oakville"},
  "blocks": [
@@ -28,7 +28,6 @@ PAGE = {
    "lead": "Most of these have nothing to do with the system being broken. It works, just not the way a well-kept home deserves.",
    "items": [
     {"problem": "You can hear the furnace kick on from the living room", "solution": "A single-stage furnace paired with a standard blower motor starts at full fire and full speed every time. A two-stage, variable-speed model starts low and ramps up gently. We also check for undersized returns, which whistle no matter how good the furnace is."},
-    {"problem": "Hardwood gaps open up and the piano drifts out of tune every winter", "solution": "Forced-air heat dries the house out. A furnace-mounted whole-home humidifier, controlled by outdoor temperature, keeps indoor humidity in a range that is kinder to wood floors, furniture and skin."},
     {"problem": "Summer air feels clammy even with the AC set low", "solution": "An oversized air conditioner chills the air and shuts off before it removes much moisture. An inverter heat pump or variable-speed system runs longer at low capacity, which pulls more water out of muggy lakeshore air."},
     {"problem": "The outdoor unit is louder than you or the neighbours would like", "solution": "Placement matters as much as the model. We choose quiet inverter equipment, set it on a level pad away from bedroom windows and patios, and isolate the line set so vibration does not carry into the walls."},
     {"problem": "Upstairs rooms in an older house never cool down", "solution": "Many heritage homes have no ducts upstairs, or ducts too small for cooling. Ductless or multi-zone heads deliver cooling right where you need it, with a short, tidy line-set route."},
@@ -41,26 +40,24 @@ PAGE = {
   {"type": "steps", "h2": "HVAC services in Oakville, from first call to final walk-through",
    "lead": "A premium system is only as good as the planning behind it. Here is ours.",
    "items": [
-    {"title": "Listen first", "text": "Tell us what bothers you: noise, dry air, hot rooms or high bills. That shapes every recommendation that follows."},
+    {"title": "Listen first", "text": "Tell us what bothers you: noise, clammy air, hot rooms or high bills. That shapes every recommendation that follows."},
     {"title": "Measure the house", "text": "A Manual J heat-loss calculation, duct and static pressure checks, and a look at where equipment can go without spoiling the finishes."},
     {"title": "Choose your level", "text": "Two or three options with model numbers, efficiency ratings and a guaranteed price for each. No pressure either way."},
-    {"title": "Install with care", "text": "Floors protected, system commissioned, humidifier and thermostat set up, permits closed and warranty registered."}]},
+    {"title": "Install with care", "text": "Floors protected, system commissioned, thermostat set up, permits closed and warranty registered."}]},
   {"type": "equipment", "h2": "Quiet, variable-speed systems we install in Oakville homes", "groups": ["furnaces", "heat_pumps", "water_heaters"],
    "lead": "Every model here runs on a two-stage or inverter design, which is what keeps the furnace room quiet and the bedrooms steady from one hour to the next."},
   {"type": "quote_split", "photo": "out", "h2": "Ready for a system you barely hear?",
    "form_h3": "Request your Oakville quote",
    "html": "<p>You have put real care into your home. The heating and cooling should match it, running quietly in the background and keeping every room steady from January to August.</p>"
            "<p>Send us a few details and we will set up a visit. You get clear options and one firm price for each.</p>"
-           "<ul class=\"checklist\"><li>Lennox EL297V and Midea MGH96 two-stage, variable-speed furnaces</li><li>Midea EVOX G3 and Kepler cold-climate heat pumps</li><li>Whole-home humidifiers, HRV and ERV</li><li>Rebate forms filed for you, plus 0% financing options on approved credit</li></ul>"},
+           "<ul class=\"checklist\"><li>Lennox EL297V and Midea MGH96 two-stage, variable-speed furnaces</li><li>Midea EVOX G3 and Kepler cold-climate heat pumps</li><li>Rebate forms filed for you, plus 0% financing options on approved credit</li></ul>"},
   {"type": "reviews"}],
  "faqs": [
   ("What is the quietest kind of furnace for an Oakville home?", "A two-stage, variable-speed furnace is the quietest common choice. Models like the Lennox EL297V at 97% AFUE run on low stage most of the time, so they are quieter and keep temperatures steadier than a single-stage furnace."),
-  ("Do I need a whole-home humidifier near the lake?", "Many homes still benefit from one in winter. Forced-air heating dries indoor air even in lakeshore towns, and a furnace-mounted humidifier keeps it in a comfortable range for skin, hardwood and furniture."),
   ("Can you install a heat pump in an Old Oakville heritage home?", "Yes, usually with ductless heads or a hybrid setup that uses any existing ducts. We plan the outdoor unit and line-set route to keep the exterior tidy, and you should check with the Town about any heritage district rules first."),
   ("What should I budget for heat pump installation in Oakville?", "Cold-climate heat pumps start from $5,500 installed, before rebates. The final figure depends on size and installation requirements, and it is locked in as a guaranteed quote before we start."),
   ("Will a cold-climate heat pump keep my house warm in January?", "Yes, if it is sized for your home's heat loss. Lake Ontario takes the edge off Oakville winters, the Midea EVOX G3 is rated to heat down to -30°C, and a gas furnace can stay in place as backup if you prefer."),
   ("Is variable-speed equipment worth the extra cost?", "For most larger homes, yes. It spends most of its time at low output, so it is quieter, holds steadier temperatures and wrings more moisture out of humid air."),
-  ("Can I get emergency HVAC in Oakville on a holiday?", "Yes. Emergency service runs evenings, weekends and holidays, so call 1-647-694-5845 and we will give you an honest arrival estimate."),
-  ("Can an HRV or ERV stop condensation on big windows in winter?", "Yes, in most cases. Tall windows in a tightly built house fog up when indoor humidity climbs too high, and an HRV or ERV swaps that moist indoor air for fresh outdoor air while keeping most of the heat. We balance it with the humidifier so the air stays comfortable without water running down the glass.")],
- "related": ["/furnace/high-efficiency/", "/heat-pump/cold-climate/", "/services/humidifiers/", "/services/hrv-erv/", "/ac/multi-zone-ductless-system/", "/warranty/"],
+  ("Can I get emergency HVAC in Oakville on a holiday?", "Yes. Emergency service runs evenings, weekends and holidays, so call 1-647-694-5845 and we will give you an honest arrival estimate.")],
+ "related": ["/furnace/high-efficiency/", "/heat-pump/cold-climate/", "/heat-pump/hybrid-furnace-systems/", "/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/warranty/"],
 }

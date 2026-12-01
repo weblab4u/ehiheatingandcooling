@@ -15,7 +15,7 @@ PAGE = {
    "html": "<p>Families who move often know the feeling. You get the keys, the furnace makes a noise nobody mentioned, and the sticker on the AC says it went in before your kids were born. Or you're about to list, and a buyer's inspector is going to open the same furnace door.</p>"
            "<p>We help on both sides. For a move-in, a technician checks the furnace or heat pump, the AC, the venting, the filter and the thermostat, then tells you what's fine, what needs work soon and what can wait. Before a sale, we fix what an inspector is likely to flag and give you service records you can hand to a buyer.</p>"
            "<p>If replacement makes more sense, we keep it simple: one written price, the model numbers, the warranty terms and, for heat pumps, your rebate estimate. It's a quote you can forward to whoever else gets a say.</p>"
-           "<ul class=\"checklist\"><li>Furnace safety check, including heat exchanger and venting</li><li>AC or heat pump refrigerant and electrical check</li><li>Filter, humidifier and thermostat review</li><li>A written summary to keep with the house records</li></ul>",
+           "<ul class=\"checklist\"><li>Furnace safety check, including heat exchanger and venting</li><li>AC or heat pump refrigerant and electrical check</li><li>Filter and thermostat check</li><li>A written summary to keep with the house records</li></ul>",
    "photo": "out", "reverse": False},
   {"type": "svc_links", "h2": "What you can book with an HVAC contractor in Quinte West",
    "lead": "Choose the job that matches your situation. Each link explains the options and what affects the cost.",
@@ -25,7 +25,6 @@ PAGE = {
     {"url": "/ac/repair-maintenance/", "title": "AC repair in Trenton", "text": "Warm air, frozen lines and leaks, sorted before the muggy weeks."},
     {"url": "/furnace/high-efficiency/", "title": "Swapping in a high-efficiency furnace", "text": "Lennox and Midea models at 96% AFUE or better, two-stage and variable-speed."},
     {"url": "/heat-pump/cold-climate/", "title": "Heat pump installation", "text": "Heating and cooling in one system, with the rebate application done by us."},
-    {"url": "/services/thermostats/", "title": "Smart thermostats for empty-house stretches", "text": "Remote control and alerts, handy when the house sits empty for a stretch."},
     {"url": "/services/emergency-hvac/", "title": "Emergency HVAC in Quinte West", "text": "After-hours help when the furnace or AC lets you down."}]},
   {"type": "problems", "h2": "Trenton-area HVAC headaches we fix",
    "lead": "These come up again and again in homes that change hands often.",
@@ -34,8 +33,7 @@ PAGE = {
     {"problem": "The home inspector flagged the furnace or the AC", "solution": "We read what the report actually says, test the equipment and quote either the repair or the replacement. The price is in writing, so you can negotiate or plan with real numbers."},
     {"problem": "The AC can't keep up with Bay of Quinte humidity", "solution": "Clammy rooms usually mean an oversized unit that short cycles, a low refrigerant charge or too little airflow. We find which one it is, fix it, and if it's time to replace, size the new unit to pull moisture out properly."},
     {"problem": "The waterfront place runs on baseboards or propane", "solution": "A cold-climate heat pump can take over most of the heating and add cooling at the same time. Homes heated by electricity, oil, propane or wood may qualify for up to $7,500 toward it."},
-    {"problem": "You might only be here for a few years", "solution": "Then you want a system that works well and helps at resale, not the priciest option on the sheet. We'll show you a repair, a mid-range replacement and a heat pump option so you can choose based on your plans."},
-    {"problem": "The thermostat is older than the furnace and nobody can program it", "solution": "We swap it for a smart thermostat set up for your schedule, and we check the wiring so every stage of the furnace, AC or heat pump works as it should."}]},
+    {"problem": "You might only be here for a few years", "solution": "Then you want a system that works well and helps at resale, not the priciest option on the sheet. We'll show you a repair, a mid-range replacement and a heat pump option so you can choose based on your plans."}]},
   {"type": "mosaic", "count": 4, "h2": "A few recent installs from across Ontario",
    "lead": "These jobs were done in other Ontario communities. Expect the same clean venting, level outdoor pads and neat wiring in your home."},
   {"type": "table", "h2": "What HVAC work costs in Quinte West and Trenton",
@@ -61,5 +59,5 @@ PAGE = {
   ("Is a heat pump worth it if I might move in a few years?", "It can be, especially if you'd otherwise replace an old furnace and AC anyway. A heat pump adds cooling and efficient heating, rebates may cover part of the cost for eligible homes, and a documented, efficient system is a plus when you sell."),
   ("Who fixes a broken furnace in Quinte West late on a weekend?", "We do. Emergency furnace calls in Quinte West are taken evenings, weekends and holidays. Phone 1-647-694-5845 and we'll be upfront about when a TSSA-certified technician can reach you."),
   ("Does your service area include Frankford, Batawa and Carrying Place?", "Yes. Our crews cover all of Quinte West, including Frankford, Batawa, Carrying Place and Glen Miller, and we schedule visits with you directly.")],
- "related": ["/services/hvac-repair-maintenance/", "/furnace/high-efficiency/", "/ac/repair-maintenance/", "/heat-pump/cold-climate/", "/services/thermostats/", "/heat-pump-rebates/"],
+ "related": ["/services/hvac-repair-maintenance/", "/furnace/high-efficiency/", "/ac/repair-maintenance/", "/heat-pump/cold-climate/", "/services/emergency-hvac/", "/heat-pump-rebates/"],
 }

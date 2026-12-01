@@ -68,7 +68,7 @@ def target(q):
     if re.search(r"high efficiency", q): return "/furnace/high-efficiency/"
     if re.search(r"furnace warranty", q): return "/warranty/"
     if p == "ductless": return "/ac/ductless-mini-split/repair/" if i in ("repair", "maintenance") else "/ac/ductless-mini-split/"
-    if p == "air quality": return "/services/humidifiers/"
+    if p == "air quality": return "/"          # humidifier, HRV/ERV and thermostat services were dropped in December 2026
     rep = i in ("repair", "maintenance")
     return {"furnace": "/furnace/repair-maintenance/" if rep else "/furnace/", "heat pump": "/heat-pump/repair-maintenance/" if rep else "/heat-pump/",
             "air conditioner": "/ac/repair-maintenance/" if rep else "/ac/", "water heater": "/water-heater/repair-maintenance/" if rep else "/water-heater/"}.get(p, "/")

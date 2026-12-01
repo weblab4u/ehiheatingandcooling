@@ -18,8 +18,6 @@ PAGE = {
     {"url": "/heat-pump/cold-climate/", "title": "Milton heat pump installs", "text": "Inverter-driven units rated to -30°C that also replace your central AC."},
     {"url": "/ac/repair-maintenance/", "title": "AC repair in Milton", "text": "Basic condensers that run nonstop, freeze up or quit on the first hot week."},
     {"url": "/ac/ductless-mini-split/", "title": "Ductless for bonus rooms", "text": "A wall unit for the room over the garage or a finished basement that never feels right."},
-    {"url": "/services/thermostats/", "title": "Smart thermostats", "text": "Better scheduling and control than the basic thermostat the builder put in the hallway."},
-    {"url": "/services/humidifiers/", "title": "Whole-home humidifiers", "text": "An end to dry winter air, cracked lips and static shocks."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Milton", "text": "Ignitors, flame sensors and blower problems on newer furnaces too."}]},
   {"type": "cost_guide", "h2": 'Upgrading builder-grade equipment in Milton: the price guide', "lead": 'Replacing the basic furnace and AC a builder put in is the most common Milton job. Starting prices below, written quote after a visit.', "keys": ['furnace_install', 'ac_install', 'heat_pump_ducted', 'ductless_single']},
   {"type": "checklist", "photo": "out", "h2": "Is your HVAC in Milton still the builder's basic package?",
@@ -29,14 +27,13 @@ PAGE = {
              "The upstairs runs a few degrees warmer than the main floor on summer afternoons",
              "Rooms with big west-facing windows overheat by late afternoon",
              "The outdoor AC unit is loud enough to hear over the TV",
-             "One basic thermostat in the hallway controls the whole house",
-             "Winter air is so dry that static shocks are a daily thing"]},
+             "One basic thermostat in the hallway controls the whole house"]},
   {"type": "split", "photo": "in", "reverse": False, "h2": "Builder-grade equipment, explained in plain terms",
    "html": "<p>Builder-grade means the system a builder chose to pass code at the lowest cost. It usually works. It just isn't very good at comfort.</p>"
            "<p>The typical package is a single-stage furnace with a basic blower and a matching entry-level AC. Single-stage means one speed: full blast or off. On a mild day the furnace overheats the main floor, shuts down, and lets the far rooms cool off before it fires again. The ducts were laid out quickly too, so the room at the end of the longest run, often over the garage, always loses.</p>"
            "<p>Milton adds its own twist. Wind off the escarpment pulls heat from exposed walls in winter, and newer homes with large windows soak up summer sun. A basic system can't adjust to either.</p>"
            "<p>The upgrade path is usually simple:</p>"
-           "<ul class=\"checklist\"><li>A two-stage, variable-speed furnace that runs low and steady most of the time</li><li>Duct balancing, dampers and added returns for the rooms that lag behind</li><li>A cold-climate heat pump in place of the old AC, so you get cooling and efficient heating</li><li>A smart thermostat and a humidifier to finish the job</li></ul>"},
+           "<ul class=\"checklist\"><li>A two-stage, variable-speed furnace that runs low and steady most of the time</li><li>Duct balancing, dampers and added returns for the rooms that lag behind</li><li>A cold-climate heat pump in place of the old AC, so you get cooling and efficient heating</li><li>Zoning with dampers and a thermostat for each floor, so one hallway setting stops running the whole house</li></ul>"},
   {"type": "mosaic", "count": 5, "h2": "Upgrades and installs from across Ontario",
    "lead": "Recent jobs from around Ontario: furnace swaps, heat pumps and ductless heads. We bring that same standard of finish to Milton."},
   {"type": "quote_split", "photo": "any", "h2": "Book a Milton HVAC contractor who looks past the builder's spec",
@@ -55,5 +52,5 @@ PAGE = {
   ("What's the starting price for furnace installation in Milton?", "A new high-efficiency furnace is priced from $3,300 installed. Installed pricing depends on size and installation requirements, and you get a guaranteed quote before any work starts."),
   ("Can you handle AC repair in Milton townhomes?", "Yes, we repair and replace central air and heat pumps in Milton townhomes, including units in tight side yards. If it quits on a weekend, call anyway, because we take emergency calls evenings and holidays too."),
   ("Will a heat pump raise my Milton Hydro bill?", "Your hydro bill will go up some while your Enbridge gas bill goes down. We estimate both from your actual rates and usage, so you see the trade-off before you decide.")],
- "related": ["/furnace/high-efficiency/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump/cold-climate/", "/ac/", "/services/thermostats/", "/heat-pump-rebates/"],
+ "related": ["/furnace/high-efficiency/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump/cold-climate/", "/ac/", "/furnace/repair-maintenance/", "/heat-pump-rebates/"],
 }

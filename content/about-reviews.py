@@ -52,7 +52,7 @@ REVIEWS = {
   ]},
   {"type": "type_lists", "h2": "Heating and Cooling Systems We Install and Service", "groups": [
     ("Heating", [("/heat-pump/cold-climate/", None), ("/heat-pump/central/", None), ("/heat-pump/hybrid-furnace-systems/", None), ("/furnace/high-efficiency/", None), ("/furnace/electric-air-handlers/", None), ("/services/emergency-hvac/", "Emergency Furnace Repair")]),
-    ("Cooling and air quality", [("/ac/", "Central Air Conditioners"), ("/ac/ductless-mini-split/", None), ("/ac/multi-zone-ductless-system/", None), ("/services/humidifiers/", "Whole-Home Humidifiers"), ("/services/hrv-erv/", None), ("/services/thermostats/", "Smart Thermostats")]),
+    ("Cooling", [("/ac/", "Central Air Conditioners"), ("/ac/ductless-mini-split/", None), ("/ac/multi-zone-ductless-system/", None)]),
    ], "image": "Midea cold-climate heat pump on a raised stand with outdoor disconnect, installed by EHI", "image_src": "/assets/img/work/midea-cold-climate-heat-pump-stand-1.webp", "image_credit": "EHI install", "image_pos": "50% 62%"},
   {"type": "locations_cta", "h2": "Locations Across Ontario We Serve", "lead": "EHI Heating And Cooling has served homes and businesses across Ontario for more than 20 years, from the GTA to Northern Ontario.",
    "cta_h": "Get a Guaranteed HVAC Quote in Ontario", "cta_text": "Free assessment, one honest price, and every rebate you qualify for.",

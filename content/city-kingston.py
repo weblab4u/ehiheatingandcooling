@@ -16,9 +16,7 @@ PAGE = {
     {"url": "/ac/multi-zone-ductless-system/", "title": "Multi-zone systems for older houses", "text": "Several rooms on one outdoor unit, each with its own temperature."},
     {"url": "/heat-pump/cold-climate/", "title": "Cold-climate heat pumps", "text": "Midea EVOX G3 and Kepler units rated to heat down to -30°C."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Kingston", "text": "No heat, error codes and short cycling, with a written price before work."},
-    {"url": "/ac/repair-maintenance/", "title": "AC repair in Kingston", "text": "Weak cooling, ice on the lines, leaks and dead condensers."},
-    {"url": "/services/hrv-erv/", "title": "HRV and ERV ventilation", "text": "Fresh air for tightly sealed older homes without the drafts."},
-    {"url": "/services/thermostats/", "title": "Smart thermostats for rentals", "text": "Remote alerts and sensible limits for owners who live elsewhere."}]},
+    {"url": "/ac/repair-maintenance/", "title": "AC repair in Kingston", "text": "Weak cooling, ice on the lines, leaks and dead condensers."}]},
   {"type": "cost_guide", "h2": 'Kingston pricing for ductless, slim-duct and furnace work', "lead": 'Limestone and heritage homes often call for ductless or slim-duct systems. Here is where the pricing starts.', "keys": ['ductless_single', 'heat_pump_ducted', 'furnace_install', 'furnace_repair']},
   {"type": "checklist", "photo": "out",
    "h2": "What an HVAC contractor in Kingston checks in a heritage home",
@@ -60,5 +58,5 @@ PAGE = {
   ("Do you service student rentals near Queen's?", "Yes. We repair and upgrade heating and cooling in rental houses near the university and we book entry times with tenants once you, the owner, sign off."),
   ("Will a ductless unit look out of place in a heritage home?", "It doesn't have to. We place heads high on interior walls, run lines outside behind paintable covers, and choose spots for the outdoor unit that stay out of view from the street where possible."),
   ("Is furnace repair in Kingston available on weekends?", "Yes. We take emergency furnace calls evenings, weekends and holidays. Call 1-647-694-5845 and we'll tell you when a TSSA-certified technician can get to you.")],
- "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/heat-pump-rebates/", "/services/emergency-hvac/", "/services/thermostats/"],
+ "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/heat-pump-rebates/", "/services/emergency-hvac/", "/furnace/repair-maintenance/"],
 }

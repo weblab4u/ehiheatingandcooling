@@ -38,9 +38,6 @@ CORE_SERVICES = [
     ("Ductless mini split installation", "/ac/ductless-mini-split/", None),
     ("Multi-zone ductless systems", "/ac/multi-zone-ductless-system/", None),
     ("Tankless water heater installation", "/water-heater/", "tankless"),
-    ("Whole-home humidifiers", "/services/humidifiers/", None),
-    ("HRV and ERV ventilation", "/services/hrv-erv/", None),
-    ("Smart thermostat installation", "/services/thermostats/", None),
     ("Heat pump rebate applications", "/heat-pump-rebates/", None),
     ("HVAC financing", "/financing/", None),
 ]

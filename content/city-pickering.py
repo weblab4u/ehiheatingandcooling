@@ -41,7 +41,6 @@ PAGE = {
     {"url": "/heat-pump/electric-air-handler-systems/", "title": "All-electric heat pump systems", "text": "Midea air handlers paired with EVOX G3 for homes leaving gas behind."},
     {"url": "/heat-pump/hybrid-furnace-systems/", "title": "Heat pump plus furnace backup", "text": "A first step off gas that keeps a furnace for the deep cold."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Pickering", "text": "Ignition faults, short cycling and blower trouble, priced before we fix it."},
-    {"url": "/services/thermostats/", "title": "Smart thermostats", "text": "Controls that manage a heat pump and a backup heat source properly."},
     {"url": "/heat-pump/repair-maintenance/", "title": "Heat pump service", "text": "Yearly checks on refrigerant, defrost and drainage."}]},
   {"type": "steps", "h2": "How an HVAC contractor in Pickering should plan your heat pump",
    "lead": "A good heat pump job is mostly planning. Here is the order we do it in.",
@@ -69,5 +68,5 @@ PAGE = {
   ("Can I keep my furnace and still add a heat pump?", "Yes. That setup is called a hybrid system, and it lets the heat pump handle most of the year while the furnace takes over in deep cold."),
   ("Is a Pickering HVAC technician available on Sundays?", "Yes. We are open Sunday 10 am to 5 pm, Monday to Saturday 8 am to 8 pm, and we take emergency calls evenings, weekends and holidays."),
   ("How much does it cost to replace an old AC with a heat pump in Pickering?", "A ducted cold-climate heat pump in Pickering starts from $5,500 installed, before any rebate. A plain central air conditioner is priced by written quote after a heat-gain calculation. Installed pricing depends on size and installation requirements, including any 240V circuit work, and the quote is guaranteed.")],
- "related": ["/heat-pump/cold-climate/", "/ac/", "/heat-pump/electric-air-handler-systems/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump-rebates/", "/services/thermostats/"],
+ "related": ["/heat-pump/cold-climate/", "/ac/", "/heat-pump/electric-air-handler-systems/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump-rebates/", "/heat-pump/repair-maintenance/"],
 }

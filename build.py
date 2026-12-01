@@ -43,13 +43,10 @@ DIRECTIONS_URL = f"https://www.google.com/maps/dir/?api=1&destination={GBP_LAT},
 # url -> (nav title, short blurb used in related-service cards)
 REG = {
  "/": ("Home", "HVAC contractor serving Ontario homes and businesses."),
- "/services/": ("All HVAC Services", "Every heating, cooling, water heating and air quality service we offer across Ontario."),
+ "/services/": ("All HVAC Services", "Every heating, cooling and water heating service we offer across Ontario."),
  "/services/hvac-installation-replacement/": ("HVAC Installation & Replacement", "Full system replacements: furnace, AC, heat pump or all three, sized right and installed in a day."),
  "/services/hvac-repair-maintenance/": ("HVAC Repair & Maintenance", "Diagnosis, honest repair quotes and tune-ups that keep your system out of trouble."),
  "/services/emergency-hvac/": ("Emergency HVAC Service", "No heat or no cooling? Same-day emergency furnace and AC repair across Ontario."),
- "/services/humidifiers/": ("Humidifiers", "Whole-home furnace humidifiers to fix dry winter air, static and cracked trim."),
- "/services/hrv-erv/": ("HRV & ERV Systems", "Fresh air ventilation for tight homes: installation, repair and cleaning."),
- "/services/thermostats/": ("Thermostats", "Smart and heat-pump-ready thermostat installation and replacement."),
  "/furnace/": ("Furnace Installation & Replacement", "High-efficiency Lennox and Midea gas furnaces, from $3,300 installed."),
  "/furnace/repair-maintenance/": ("Furnace Repair & Tune-Up", "Furnace not heating? Repairs, blower motors, ignitors and annual maintenance."),
  "/furnace/high-efficiency/": ("High-Efficiency Furnaces", "96% to 97% AFUE two-stage, variable-speed furnaces that cut gas bills."),
@@ -113,7 +110,6 @@ NAV = [
  ("Furnaces", "/furnace/", [("Furnaces", ["/furnace/", "/furnace/repair-maintenance/", "/furnace/high-efficiency/", "/furnace/electric-air-handlers/"])]),
  ("Air Conditioning", "/ac/", [("Air Conditioning", ["/ac/", "/ac/repair-maintenance/", "/ac/ductless-mini-split/", "/ac/ductless-mini-split/repair/", "/ac/multi-zone-ductless-system/"])]),
  ("Water Heaters", "/water-heater/", [("Tankless", ["/water-heater/", "/water-heater/repair-maintenance/"])]),
- ("Air Quality", "/services/humidifiers/", [("Air quality and controls", ["/services/humidifiers/", "/services/hrv-erv/", "/services/thermostats/"])]),
  ("Brands", "/brands/", [
    (("Midea", "/brands/midea/"), ["/brands/midea/heat-pumps/", "/brands/midea/furnaces/", "/brands/midea/ductless-mini-splits/"]),
    (("Lennox", "/brands/lennox/"), ["/brands/lennox/furnaces/", "/brands/lennox/heat-pumps/", "/brands/lennox/air-conditioners/"]),
@@ -747,6 +743,7 @@ def faq_block(items, heading="Frequently asked questions"):
     return f'<section class="sec faq-sec" id="faq"><div class="wrap narrow"><h2>{heading}</h2>{lis}</div></section>'
 
 def related_block(urls):
+    urls = [u for u in urls if u in REG]          # never card a page that no longer exists
     if not urls: return ""
     cards = "".join(f'<a class="card rel" href="{u}"><h3>{esc(title_of(u))}</h3><p>{esc(blurb_of(u))}</p><span class="more">View service{icon("arrow")}</span></a>' for u in urls)
     cards += fill_cta(len(urls), (4, 2), "div", "Need something else?", "If you don't see it here, call us. We'll point you to the right service or the right person.")
@@ -927,12 +924,11 @@ ASSET_V = {k: hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__fi
 
 SERVICE_OPTIONS = ["Heat pump installation", "Furnace installation or replacement", "AC installation or replacement", "Ductless mini-split",
                    "Tankless water heater", "Repair (furnace, AC or heat pump)", "Emergency, no heat or no cooling", "Maintenance / tune-up",
-                   "Humidifier, HRV/ERV or thermostat", "Rebate eligibility check", "Commercial HVAC (office, retail, warehouse, multi-unit)", "Something else"]
+                   "Rebate eligibility check", "Commercial HVAC (office, retail, warehouse, multi-unit)", "Something else"]
 
 SERVICE_PREFIXES = ("/services/", "/furnace/", "/ac/", "/heat-pump/", "/water-heater/")
 def preselect_for(url):
     rules = [("/heat-pump-installation/", "Heat pump installation"), ("/furnace-repair/", "Repair (furnace, AC or heat pump)"), ("/ac-repair/", "Repair (furnace, AC or heat pump)"),("/services/emergency-hvac/", "Emergency, no heat or no cooling"), ("repair-maintenance", "Repair (furnace, AC or heat pump)"), ("/repair/", "Repair (furnace, AC or heat pump)"),
-             ("/services/humidifiers/", "Humidifier, HRV/ERV or thermostat"), ("/services/hrv-erv/", "Humidifier, HRV/ERV or thermostat"), ("/services/thermostats/", "Humidifier, HRV/ERV or thermostat"),
              ("/water-heater/", "Tankless water heater"), ("tankless-water-heater", "Tankless water heater"), ("ductless", "Ductless mini-split"), ("/heat-pump", "Heat pump installation"), ("/furnace/", "Furnace installation or replacement"), ("/ac/", "AC installation or replacement")]
     for k, v in rules:
         if k in url: return v
@@ -1022,7 +1018,7 @@ def hero(page):
     if page.get("hero_center"): cls += " hero-center"; right = ""      # centred copy, no image or form beside it
     return f'''<section class="hero {cls}"><div class="wrap hero-grid">
   <div class="hero-copy">{eyebrow}<h1>{page["h1"]}</h1>{f'<p class="tagline">{page["tagline"]}</p>' if page.get("tagline") else ""}{page["intro"]}
-    <ul class="hero-points">{pts}</ul>{cta_buttons(page.get("cta_primary","Get a Free Quote"), href=page.get("cta_href", "/contact/"))}
+    {f'<ul class="hero-points">{pts}</ul>' if pts else ""}{cta_buttons(page.get("cta_primary","Get a Free Quote"), href=page.get("cta_href", "/contact/"))}
     <p class="hero-trust">{icon("star")} Voted Best Company 2019 to 2021 · Authorized Midea, Lennox, Kepler, Goodman &amp; Rinnai dealer · 20+ years</p>
   </div>
   {f'<div class="hero-side">{right}</div>' if right else ""}
@@ -1329,8 +1325,8 @@ def city_hero(page):
 SVC_ICON = {"/furnace/": "furnace", "/furnace/repair-maintenance/": "wrench", "/ac/": "snow", "/ac/repair-maintenance/": "wrench", "/heat-pump/": "heatpump",
             "/heat-pump/cold-climate/": "heatpump", "/heat-pump/hybrid-furnace-systems/": "flame", "/ac/ductless-mini-split/": "ductless",
             "/ac/multi-zone-ductless-system/": "multizone", "/water-heater/": "tankless", "/services/emergency-hvac/": "alert",
-            "/services/hvac-repair-maintenance/": "wrench", "/services/hvac-installation-replacement/": "install", "/services/humidifiers/": "humidity",
-            "/services/hrv-erv/": "hrv", "/services/thermostats/": "thermostat", "/heat-pump-rebates/": "rebate", "/financing/": "dollar",
+            "/services/hvac-repair-maintenance/": "wrench", "/services/hvac-installation-replacement/": "install", 
+            "/heat-pump-rebates/": "rebate", "/financing/": "dollar",
             "/furnace/high-efficiency/": "flame", "/heat-pump/central/": "heatpump"}
 
 def rebate_local(c, page):
@@ -1828,6 +1824,8 @@ OLD_REDIRECTS = BRAND_MOVES + [
     ("payment-plans", "/financing/"), ("tankless-water-heaters", "/water-heater/"),
     ("heating-&-cooling", "/services/"), ("commercial", "/"),
     ("luxury-doors-&-windows", "/"), ("home-renovations", "/"), ("custom-design-decks", "/"), ("insulation/air-sealing", "/"),
+    # air quality services no longer offered (December 2026): humidifiers, HRV/ERV and thermostats go to the homepage
+    ("services/humidifiers", "/"), ("services/hrv-erv", "/"), ("services/thermostats", "/"),
 ]
 HTACCESS = "\n".join([
     "ErrorDocument 404 /404.html", "Options -Indexes",

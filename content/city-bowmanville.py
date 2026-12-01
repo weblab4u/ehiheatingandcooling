@@ -17,8 +17,6 @@ PAGE = {
     {"url": "/ac/", "title": "Central air conditioning in Bowmanville", "text": "Central air for new homes that were handed over with heat only."},
     {"url": "/furnace/high-efficiency/", "title": "Furnace upgrades", "text": "Swap a basic single-stage builder furnace for a two-stage, variable-speed model."},
     {"url": "/ac/ductless-mini-split/", "title": "Ductless for problem rooms", "text": "A wall-mounted head for a loft, an office or a finished basement that lags behind."},
-    {"url": "/services/hrv-erv/", "title": "HRV and ERV service", "text": "Fresh air and moisture control for tightly built new homes."},
-    {"url": "/services/thermostats/", "title": "Smart thermostat setup", "text": "Better scheduling and control, with a $100 rebate where eligible."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Bowmanville", "text": "Ignition, blower and pressure switch faults on older and newer furnaces."},
     {"url": "/services/emergency-hvac/", "title": "Emergency HVAC across Clarington", "text": "Evenings, weekends and holidays when the heat or cooling stops."}]},
   {"type": "cost_guide", "h2": 'Clarington new-build upgrade prices', "lead": 'Adding AC or a heat pump to a builder-grade system is the common Bowmanville job. Starting prices below.', "keys": ['ac_install', 'heat_pump_ducted', 'furnace_install', 'furnace_repair']},
@@ -30,7 +28,6 @@ PAGE = {
              "Damper settings that were never balanced after move-in",
              "Duct joints left unsealed in the basement",
              "Thermostat placement, often in a spot that misreads the house",
-             "HRV airflow and whether it was ever set up properly",
              "Room in the electrical panel for a heat pump's 240V breaker"]},
   {"type": "split", "photo": "in", "h2": "Adding air conditioning in Bowmanville to a builder furnace",
    "html": "<p>Plenty of new homes in Bowmanville West, Brookhill and Northglen were handed over with a furnace and no cooling. The ducts are there. The coil and the outdoor unit aren't.</p>"
@@ -55,5 +52,5 @@ PAGE = {
   ("Where does pricing start for heat pump installation in Bowmanville?", "A ducted cold-climate heat pump starts at $5,500 installed. Installed pricing depends on size and installation requirements, and the price on your quote is guaranteed."),
   ("Do your HVAC services in Bowmanville extend to Newcastle and Orono?", "Yes. We serve Bowmanville, Courtice, Newcastle, Orono, Hampton, Enniskillen and the rural parts of Clarington."),
   ("Do new homes in Clarington qualify for heat pump rebates?", "Many do. Enbridge gas-heated homes commonly qualify for up to $2,000 toward a qualifying cold-climate heat pump, and pre-approval must be in place before installation.")],
- "related": ["/heat-pump/central/", "/ac/", "/ac/ductless-mini-split/", "/services/hrv-erv/", "/services/thermostats/", "/heat-pump-rebates/"],
+ "related": ["/heat-pump/central/", "/ac/", "/ac/ductless-mini-split/", "/furnace/high-efficiency/", "/furnace/repair-maintenance/", "/heat-pump-rebates/"],
 }

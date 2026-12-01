@@ -22,7 +22,7 @@ PAGE = {
    "items": [
     {"problem": "You want to use the camp in winter, not just July", "solution": "A ductless cold-climate heat pump can heat an insulated camp all winter and cool it in summer. We check insulation and air leakage first, because a drafty camp needs fixing before any heat source can keep up."},
     {"problem": "The addition or sunroom is never the same temperature as the house", "solution": "Additions usually sit at the end of the duct run, or have no ducts at all. A single-zone ductless head gives that room its own heat and cooling with its own control."},
-    {"problem": "You worry about frozen pipes while you're away", "solution": "A heat pump holds a steady set temperature without anyone feeding a stove. Pair it with a smart thermostat or Wi-Fi controller and you can check the temperature from town."},
+    {"problem": "You worry about frozen pipes while you're away", "solution": "A heat pump holds a steady set temperature without anyone feeding a stove, so the place stays warm while you're in town. For the deepest cold snaps, we plan backup heat as well."},
     {"problem": "Snow and ice slide off the roof onto the outdoor unit", "solution": "We place the unit away from the eaves and up on a raised stand or wall bracket, clear of drifts and the plow line, with room for defrost water to drain away."},
     {"problem": "Wind off the lake makes the main floor feel cold", "solution": "Exposed shoreline homes lose heat faster. Our heat-loss calculation accounts for windows, exposure and air leakage, so the system is sized for the house as it really sits."},
     {"problem": "Oil and propane eat a big chunk of the winter budget", "solution": "Homes heated with oil, propane, wood or electricity can qualify for up to $7,500 toward a cold-climate heat pump. Keep the old system as backup if you like, and burn far less fuel."},
@@ -40,7 +40,6 @@ PAGE = {
     {"url": "/heat-pump/cold-climate/", "title": "Heat pump installation in North Bay", "text": "Midea EVOX G3 and Kepler units rated to -30°C for year-round living."},
     {"url": "/ac/multi-zone-ductless-system/", "title": "Multi-zone systems for lake homes", "text": "One outdoor unit heating and cooling several rooms."},
     {"url": "/heat-pump/hybrid-furnace-systems/", "title": "Heat pump with furnace backup", "text": "Keep your furnace for the deepest cold and use far less fuel."},
-    {"url": "/services/thermostats/", "title": "Smart thermostats for the lake place", "text": "Check and adjust the temperature from town."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in North Bay", "text": "Ignitors, flame sensors, blowers and venting, priced before we start."},
     {"url": "/heat-pump/repair-maintenance/", "title": "Heat pump service and repair", "text": "Defrost problems, low heat output and annual checkups."}]},
   {"type": "steps", "h2": "Working with an HVAC contractor in North Bay, step by step",
@@ -64,10 +63,9 @@ PAGE = {
  "faqs": [
   ("Can a ductless heat pump heat a camp on Trout Lake all winter?", "Yes, if the camp is insulated for winter use and the unit is sized from a heat-loss calculation. Cold-climate ductless models are rated to heat at -30°C, and we add backup heat when the building or the location calls for it."),
   ("How do you protect a heat pump from North Bay snow?", "We mount the outdoor unit on a raised stand or wall bracket above typical snow depth, away from roof edges where snow and ice slide off. We also leave a clear path for defrost water so it doesn't build into an ice block."),
-  ("Can I control the heat at my lake property from town?", "Yes. A smart thermostat or Wi-Fi controller lets you check and change the temperature from your phone, which helps you keep the place warm enough while you're away."),
   ("Do North Bay homes on propane qualify for the larger heat pump rebate?", "Homes heated by propane, oil, wood or electricity can qualify for up to $7,500 through the Home Renovation Savings Program, based on heat pump size. Get pre-approval before any work starts, and keep in mind that program terms can change."),
   ("Who fixes a propane or gas furnace in North Bay when it quits?", "We do. Our TSSA-certified gas technicians repair gas and propane furnaces in North Bay, and we take emergency calls evenings, weekends and holidays."),
   ("Where is your HVAC company based, and do you come to North Bay?", "Our office is in Stouffville, and our crews serve North Bay, Callander, Corbeil and the surrounding area. We book the assessment and the install on dates that suit you."),
   ("How much does a cold-climate heat pump cost in North Bay?", "A ducted cold-climate heat pump in North Bay starts from $5,500 installed, before a rebate that can reach $7,500 for homes on oil, propane, wood or electric heat. A ductless unit for a camp is priced by written quote. Installed pricing depends on size and installation requirements, and the quote is guaranteed.")],
- "related": ["/ac/ductless-mini-split/", "/heat-pump/cold-climate/", "/ac/multi-zone-ductless-system/", "/services/thermostats/", "/heat-pump-rebates/", "/heat-pump/repair-maintenance/"],
+ "related": ["/ac/ductless-mini-split/", "/heat-pump/cold-climate/", "/ac/multi-zone-ductless-system/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump-rebates/", "/heat-pump/repair-maintenance/"],
 }

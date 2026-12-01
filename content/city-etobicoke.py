@@ -23,7 +23,7 @@ PAGE = {
     {"icon": "install", "title": "Owners adding a second storey", "text": "A new upper floor can add a lot of heat loss and cooling load. We size the new system for the finished house and plan duct routes with your builder."},
     {"icon": "ductless", "title": "Families finishing the basement", "text": "A ductless heat pump gives a new rec room, office or suite its own heat and cooling, without stealing airflow from upstairs."},
     {"icon": "furnace", "title": "Bungalows on original equipment", "text": "If your furnace or AC goes back decades, we replace it with a matched, high-efficiency system and check the ducts while we're there."},
-    {"icon": "humidity", "title": "Lakeshore homeowners", "text": "In Mimico, New Toronto and Long Branch, damp summer air is the usual issue. A properly sized AC or heat pump, plus an HRV or ERV, keeps it in check."}]},
+    {"icon": "humidity", "title": "Lakeshore homeowners", "text": "In Mimico, New Toronto and Long Branch, damp summer air is the usual issue. A properly sized AC or heat pump keeps it in check."}]},
   {"type": "problems", "h2": "Renovation headaches an HVAC company in Etobicoke can solve",
    "lead": "These come up again and again on renovation jobs and older homes in the west end.",
    "items": [
@@ -49,10 +49,10 @@ PAGE = {
   {"type": "equipment", "h2": "Systems we install in Etobicoke additions and renovated bungalows",
    "lead": "Sized for the finished house rather than the old one. Two-stage furnaces and cold-climate heat pumps for the main system, and ductless heads for basements and the rooms the ducts can't reach.",
    "groups": ["heat_pumps", "furnaces"]},
-  {"type": "split", "photo": "sys", "h2": "Lakeshore renovations in Mimico and Long Branch: humidity and fresh air",
-   "html": "<p>A renovated house near the lake is tighter than the one it replaced. New windows, spray foam and sealed rim joists cut the drafts that used to carry damp air out, and that's where the summer stickiness and the winter window condensation come from.</p>"
-           "<p>Two things fix it. First, cooling sized from a heat-gain calculation rather than the old label, so the system runs long enough to dry the air instead of short-cycling. Second, an HRV or ERV that brings in fresh air and pushes stale air out while keeping most of the heat. In a tight house that's not a luxury, it's the ventilation the building code expects.</p>"
-           "<p>We draw the HRV ducting on the same plan as the heating runs, so the fresh-air supplies reach the bedrooms and the exhaust pulls from the bathrooms and kitchen. Done at framing, it's a modest line on the renovation budget. Done after the drywall, it's a headache.</p>"},
+  {"type": "split", "photo": "sys", "h2": "Lakeshore renovations in Mimico and Long Branch: getting summer humidity under control",
+   "html": "<p>A renovated house near the lake is tighter than the one it replaced. New windows, spray foam and sealed rim joists cut the drafts that used to carry damp air out, so the summer stickiness has nowhere to go.</p>"
+           "<p>The fix starts with cooling sized from a heat-gain calculation rather than the old label, so the system runs long enough to dry the air instead of short-cycling. An oversized AC cools the room fast, shuts off and leaves the damp behind.</p>"
+           "<p>We draw the supply and return runs on the same plan as the framing, so cool, dry air reaches the upper rooms where the heat collects. Done at framing, it's a modest line on the renovation budget. Done after the drywall, it's a headache.</p>"},
   {"type": "quote_split", "photo": "out", "h2": "Talk to an Etobicoke HVAC contractor before you renovate",
    "form_h3": "Send your Etobicoke project details",
    "html": "<p>A renovation is the cheapest time to get your heating and cooling right. The walls are open, the electrician is already on site, and duct runs can go exactly where they should. Wait until the drywall is up and every fix costs more.</p>"
@@ -66,5 +66,5 @@ PAGE = {
   ("Can you work with my renovation contractor in Etobicoke?", "Yes. We coordinate with builders and electricians on timing, duct chases and permits, so the HVAC fits the project schedule."),
   ("What price range should I expect for heat pump installation in Etobicoke?", "Ducted cold-climate heat pumps start from $5,500 installed, and furnaces from $3,300. The installed price depends on size and installation requirements, and we guarantee the figure we quote."),
   ("Should I replace my old air conditioner as part of the renovation?", "If the AC is old and the renovation adds space, replacing it during the project usually makes more sense. A unit sized for the old house will struggle in the new one.")],
- "related": ["/services/hvac-installation-replacement/", "/ac/ductless-mini-split/", "/heat-pump/central/", "/furnace/high-efficiency/", "/services/hrv-erv/", "/financing/"],
+ "related": ["/services/hvac-installation-replacement/", "/ac/ductless-mini-split/", "/heat-pump/central/", "/furnace/high-efficiency/", "/financing/"],
 }

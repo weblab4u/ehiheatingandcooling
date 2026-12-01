@@ -6,7 +6,7 @@ PAGE = {
  "priority": "0.8",
  "eyebrow": "Our Services",
  "h1": "HVAC Services for Ontario Homes",
- "intro": "<p>Heating, cooling, hot water and air quality for Ontario homes and businesses, from one licensed HVAC contractor. Pick the service you need below.</p>",
+ "intro": "<p>Heating, cooling and hot water for Ontario homes and businesses, from one licensed HVAC contractor. Pick the service you need below.</p>",
  "hero_points": [
    "Guaranteed final pricing on every quote",
    "Same-day repair across the GTA, emergency service evenings and weekends",
@@ -40,11 +40,6 @@ PAGE = {
   {"type": "cards", "h2": "Water heating", "lead": "Rinnai condensing tankless, installed and serviced by an authorized dealer.", "items": [
     {"icon": "tankless", "title": "Tankless water heater installation", "text": "Rinnai RX160iN and RX199iN, endless hot water from $3,300 installed.", "link": "/water-heater/"},
     {"icon": "wrench", "title": "Tankless water heater repair and maintenance", "text": "Error codes, no hot water and the annual descaling flush, any brand.", "link": "/water-heater/repair-maintenance/"},
-  ]},
-  {"type": "cards", "h2": "Air quality and controls", "lead": "The smaller upgrades that make a big difference to how your home feels.", "items": [
-    {"icon": "humidity", "title": "Humidifiers", "text": "Whole-home furnace humidifiers for dry winter air, static and cracked trim.", "link": "/services/humidifiers/"},
-    {"icon": "hrv", "title": "HRV and ERV systems", "text": "Fresh air ventilation for tight homes, installed, repaired and cleaned.", "link": "/services/hrv-erv/"},
-    {"icon": "thermostat", "title": "Thermostats", "text": "Smart and heat-pump-ready thermostats installed and set up properly.", "link": "/services/thermostats/"},
   ]},
   {"type": "cards", "h2": "General HVAC", "lead": "Whole-system work and the calls that can't wait.", "items": [
     {"icon": "install", "title": "HVAC installation and replacement", "text": "Furnace, AC, heat pump or all three, replaced in one visit.", "link": "/services/hvac-installation-replacement/"},

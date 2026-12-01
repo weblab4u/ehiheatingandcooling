@@ -45,7 +45,7 @@ PAGE = {
    "form_h3": "Get your Markham hybrid system quote",
    "html": "<p>You don't have to give up gas to cut your gas bill. A hybrid system adds a cold-climate heat pump, such as the Midea EVOX G3, to a high-efficiency furnace. The heat pump heats and cools for most of the year. Once the temperature drops far enough, the furnace takes over on its own.</p>"
            "<p>It suits Markham families who want lower bills and a dependable backup for the coldest weeks in Ontario. Send a few details and we'll come back with a guaranteed price.</p>"
-           "<ul class=\"checklist\"><li>Heat pump rated to heat down to -30°C</li><li>Furnace stays in place for the deepest cold</li><li>One smart thermostat manages the switchover</li><li>Enbridge gas-heated homes may qualify for a heat pump rebate</li></ul>"},
+           "<ul class=\"checklist\"><li>Heat pump rated to heat down to -30°C</li><li>Furnace stays in place for the deepest cold</li><li>One thermostat manages the switchover</li><li>Enbridge gas-heated homes may qualify for a heat pump rebate</li></ul>"},
   {"type": "mosaic", "count": 3, "h2": "Three recent jobs from our crew",
    "lead": "Recent Ontario installs: heat pumps, furnaces and air handlers set up so they're easy to service for years."},
   {"type": "equipment", "h2": "Two-stage and variable-speed equipment for Markham two-storeys", "groups": ["furnaces", "heat_pumps"],
@@ -59,5 +59,5 @@ PAGE = {
   ("Do Markham HVAC companies need permits to replace a furnace?", "Most furnace and heat pump installs need a permit, and all gas work must be done by TSSA-certified technicians. We look after the permits that apply to your job."),
   ("Can you add heating and cooling to a heritage home in Unionville?", "Yes. In older Unionville and Markham Village homes we often use ductless or multi-zone systems, which need small wall openings instead of new duct runs."),
   ("How many zones does a two-storey Markham home usually need?", "Two is the most common: one for the main floor and basement, one for the upstairs bedrooms. Larger homes sometimes add a third for a bonus room or a finished basement. The number comes from how the ducts are laid out and which areas drift apart, which we check before quoting.")],
- "related": ["/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/ac/multi-zone-ductless-system/", "/services/thermostats/", "/heat-pump/central/", "/heat-pump-rebates/"],
+ "related": ["/heat-pump/hybrid-furnace-systems/", "/furnace/high-efficiency/", "/ac/multi-zone-ductless-system/", "/ac/ductless-mini-split/", "/heat-pump/central/", "/heat-pump-rebates/"],
 }

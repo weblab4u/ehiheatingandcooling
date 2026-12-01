@@ -1,215 +1,215 @@
 {
 "/": {
-"date": "2026-11-20",
-"hash": "cbbc0b749950c8256a603510dffe322f959cf00b"
+"date": "2026-12-01",
+"hash": "7c779f144b644498d498176edaaf03f82a2c6247"
 },
 "/about-ehi/": {
 "date": "2026-11-20",
 "hash": "de4ae1c3601d506e815201ead0eea33100b029ca"
 },
 "/ac/": {
-"date": "2026-11-20",
-"hash": "dbcc2172867c7d43c9780003b4f16a92d7197f1f"
+"date": "2026-12-01",
+"hash": "21ba2f3d5bee4cac5ebd2d7af2f334fc3841cd2a"
 },
 "/ac/ductless-mini-split/": {
-"date": "2026-11-20",
-"hash": "77bc1cc1d260fcd178e41cea5e5f607eedafccdd"
+"date": "2026-12-01",
+"hash": "fe180b23db0f1d5a53504442e044e93f234731a1"
 },
 "/ac/ductless-mini-split/repair/": {
-"date": "2026-11-20",
-"hash": "5cbdd3f3a3d609ab7794ebc816c646cb6831e427"
+"date": "2026-12-01",
+"hash": "e0687ad068d2a18bd3038d8bc5b03950eac8cee7"
 },
 "/ac/multi-zone-ductless-system/": {
-"date": "2026-11-20",
-"hash": "e157e991ada76523c135e1ea162f6fd9d6660b39"
+"date": "2026-12-01",
+"hash": "3d740c7b5e84226540f3c84a90663f1892caee3f"
 },
 "/ac/repair-maintenance/": {
-"date": "2026-11-20",
-"hash": "540c6aa622c2c940ef4d75bf9df43cb5651a4120"
+"date": "2026-12-01",
+"hash": "c4a26992386178f67d8b9dc01495d2a846a58525"
 },
 "/ajax/": {
-"date": "2026-11-20",
-"hash": "682fcd4892936015b92c1d65f1286628dc89feb5"
+"date": "2026-12-01",
+"hash": "08ce246d3c2a747e0d34bb5f68976bb90c1e42d9"
 },
 "/ajax/furnace/": {
-"date": "2026-11-20",
-"hash": "61b6f582c67f1a7e0661c645cba689c6b3641cab"
+"date": "2026-12-01",
+"hash": "99ea536812bb2638561f9f95bcf9cc302a39ae83"
 },
 "/ajax/heat-pump/": {
-"date": "2026-11-20",
-"hash": "322348ed893fbb01cc6952e182ff7e24caea914e"
+"date": "2026-12-01",
+"hash": "77858c3c4cbbc06f06a41ccc060b68b368fe9572"
 },
 "/ajax/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "86240b784bd9a51e6b428e1262ff95e9eaeda955"
+"date": "2026-12-01",
+"hash": "fad9f9de2e26a173a7daf37296de95dd849e7156"
 },
 "/alliston/": {
-"date": "2026-11-20",
-"hash": "32db78e5c4dcb776c910b7cef4bd61fec31e0972"
+"date": "2026-12-01",
+"hash": "09b48e0c81588afc0107d11917ed97f8e37b70f9"
 },
 "/alliston/furnace/": {
-"date": "2026-11-20",
-"hash": "de0ecfffe7ff2c964e1a830b2db1dbd4b5f62cb4"
+"date": "2026-12-01",
+"hash": "0394449f55baee99540205353bb07899c5f98768"
 },
 "/alliston/heat-pump/": {
-"date": "2026-11-20",
-"hash": "5c7279554f599ae96e8bdb32da61da6ef1ccaba2"
+"date": "2026-12-01",
+"hash": "013387f76f2be7154e42851291ba22db9c8641c6"
 },
 "/alliston/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "60b375da5e0dd8ccf61d8cbc84d5baae9e0e54eb"
+"date": "2026-12-01",
+"hash": "8420d389a5f16bbf150f37b4ab82a697e0366f18"
 },
 "/ancaster/": {
-"date": "2026-11-20",
-"hash": "0cb408ab404f4470793db36930194af5c11fa0f7"
+"date": "2026-12-01",
+"hash": "82bca8d9e8563617ce3466ef526de11b62a797d7"
 },
 "/answers/": {
-"date": "2026-11-20",
-"hash": "c451a65a9ea0ba03f62a25c1af86a498266f63ea"
+"date": "2026-12-01",
+"hash": "62e15e0117e4b6f042269c882b21c0a995e7d1bc"
 },
 "/arnprior/": {
-"date": "2026-11-20",
-"hash": "20d56e900b52feacbbe23cc1446357e8014f2f69"
+"date": "2026-12-01",
+"hash": "aa55be86acc266743ce0059c92e9cc2d167d08e9"
 },
 "/arnprior/furnace/": {
-"date": "2026-11-20",
-"hash": "def0eed2f65a4e518da008dd0286e66d58e2cf91"
+"date": "2026-12-01",
+"hash": "8ae216a6ae1ab9afc77f18387ebf6b93c8531240"
 },
 "/arnprior/heat-pump/": {
-"date": "2026-11-20",
-"hash": "92eb6c490fd81ebfd206a9c907ebc0320b1bb33e"
+"date": "2026-12-01",
+"hash": "3a9392060fed81bd49c3e994c823a3f44d655d72"
 },
 "/arnprior/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "936580cc2d48908cd5f8a718e8ac4fc95553166c"
+"date": "2026-12-01",
+"hash": "8f72e82bef4b190f6b7ced875e62ba985a23904b"
 },
 "/aurora/": {
-"date": "2026-11-20",
-"hash": "3ac2eb4291869dcd21172aecb7f48d6f95868e1e"
+"date": "2026-12-01",
+"hash": "23d883c6e70402a2f2dbafbb7561a039607d91f2"
 },
 "/aurora/furnace/": {
-"date": "2026-11-20",
-"hash": "10d99d8f4079f8e2895850fd388ad084febbcda7"
+"date": "2026-12-01",
+"hash": "43b95dc16e16193dd7ae4848deb414fe67944d03"
 },
 "/aurora/heat-pump/": {
-"date": "2026-11-20",
-"hash": "38489c24d81d2cc20ea61e8de0e773657aeaffa6"
+"date": "2026-12-01",
+"hash": "a12d5408e9d8b0e9de3e547ad0c8f6e876e83523"
 },
 "/aurora/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "bb74dc91a5a5ac28280e40b14ca0c159c17d6205"
+"date": "2026-12-01",
+"hash": "ab9f1ab352773aa22c0288c5c5370b3b43490457"
 },
 "/barrie/": {
-"date": "2026-11-20",
-"hash": "8fddb57ad484829bc7a386b93ddbef2ee000688d"
+"date": "2026-12-01",
+"hash": "d7b42b45824ec718942f8842df4861481ae17875"
 },
 "/barrie/ac-repair/": {
-"date": "2026-11-20",
-"hash": "e48dfb68b540fc4bc771a437a2ba551dcbf86470"
+"date": "2026-12-01",
+"hash": "bf913be86beff904d392c2fbb50fe34b31453068"
 },
 "/barrie/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "da6f5c4e52a101a7340e1d54a4860d5410099110"
+"date": "2026-12-01",
+"hash": "34d81ffec26eb86d524fc74049a2b5797f18a48b"
 },
 "/barrie/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "ddda574f2d1d93f64938611bd83de5b5c0f91d43"
+"date": "2026-12-01",
+"hash": "b24dcc9bf861ce05c7b24ff484c92e41aae058d8"
 },
 "/barrie/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "068eb2abd9ce4dafee7802406582050a275c3bbf"
+"date": "2026-12-01",
+"hash": "d8b4b6841260aa5fcc72416bd5dfffa2979ac0e1"
 },
 "/beaverton/": {
-"date": "2026-11-20",
-"hash": "a170adbe9a0b41dc7f68843141d1cc33f8964b0f"
+"date": "2026-12-01",
+"hash": "db11a652099ba7ccf996cab08cae2caf14e7c198"
 },
 "/belleville/": {
-"date": "2026-11-20",
-"hash": "19e5254388cbef989cad53d694b5d77cf20c6209"
+"date": "2026-12-01",
+"hash": "f2d75fe1d34e5e9954cc661555affffa1dcd3ec1"
 },
 "/blog/": {
-"date": "2026-11-20",
-"hash": "6acde31783a7ff23e1a5ffa545fcf4b897e16282"
+"date": "2026-12-01",
+"hash": "bbc917e2bcd1ed50209e4e4c1d3678463636f873"
 },
 "/blog/how-to-choose-an-hvac-company-in-barrie/": {
-"date": "2026-11-20",
-"hash": "1b7e45d37fdd13b7dfcf8d0b7ec4b3ed869fd820"
+"date": "2026-12-01",
+"hash": "97ddd90b5d2cebd8ba1eb33ee08d8a9faf9610de"
 },
 "/blog/how-to-choose-an-hvac-company-in-hamilton/": {
-"date": "2026-11-20",
-"hash": "3fe1393a8cd677ffb3c723307a04ca5c94712c1a"
+"date": "2026-12-01",
+"hash": "946c13bbfa9fee5871550ab5eb27366e65e1a07b"
 },
 "/blog/how-to-choose-an-hvac-company-in-mississauga/": {
-"date": "2026-11-20",
-"hash": "1f363444a959d0a2b33df6640db926d2cba3d874"
+"date": "2026-12-01",
+"hash": "6ae133ac4da8ee3c79e7f4fb6f8799709aeb7ce2"
 },
 "/blog/how-to-choose-an-hvac-company-in-ottawa/": {
-"date": "2026-11-20",
-"hash": "7de72751673a4b85133eae1ba2a0c72a133281ef"
+"date": "2026-12-01",
+"hash": "aa454560e0074c569f0b6d2ed2392ed1dba17719"
 },
 "/blog/how-to-choose-an-hvac-company-in-toronto/": {
-"date": "2026-11-20",
-"hash": "02b138a53181c946726047fc9360cc60a3e37e9c"
+"date": "2026-12-01",
+"hash": "eec0b8d11ca47fb260f1aa1585104ab7eda415a5"
 },
 "/blog/national-heat-pump-rebate-ontario/": {
 "date": "2026-11-20",
 "hash": "ee8591cb2fda17ed4d8de66bdc6511145bdc90ac"
 },
 "/bowmanville/": {
-"date": "2026-11-20",
-"hash": "b16435dd63b44dc424cf14cca5bdffda5ab1da46"
+"date": "2026-12-01",
+"hash": "d1132c171cc3fb8545024ea229f749ce64a51fd8"
 },
 "/bowmanville/furnace/": {
-"date": "2026-11-20",
-"hash": "0545bf7e0e61fe9969451d523b3a12c983f2b305"
+"date": "2026-12-01",
+"hash": "8d3f8dc0e957955d2e3e17dd082d2ca5722dfb8f"
 },
 "/bowmanville/heat-pump/": {
-"date": "2026-11-20",
-"hash": "7637444722171bf0625d53bf5191a8aa833e2991"
+"date": "2026-12-01",
+"hash": "1020dce0023260dc7b0db50b9acde44b5a8038d2"
 },
 "/bowmanville/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "5c3899b77fb7b14837a6f93ecee8a710cfb78264"
+"date": "2026-12-01",
+"hash": "84d34f88de329da13741320f6d4df215729bed36"
 },
 "/bracebridge/": {
-"date": "2026-11-20",
-"hash": "9b4345947c53cb2c20a544214101d02193accd82"
+"date": "2026-12-01",
+"hash": "7483644f86aaedc859fd1ce665d3d51d59be9f8c"
 },
 "/bradford/": {
-"date": "2026-11-20",
-"hash": "788637494cf6e671d12085883a9b48756678ab16"
+"date": "2026-12-01",
+"hash": "68c493ebc1619aeb9e3a92478bbecdca4c51d0e4"
 },
 "/bradford/furnace/": {
-"date": "2026-11-20",
-"hash": "05e6d9a940d77bd1cd6be933cfe4684fce8bdffb"
+"date": "2026-12-01",
+"hash": "c9ce979ed89c88232da65031daa61c9f261a0c74"
 },
 "/bradford/heat-pump/": {
-"date": "2026-11-20",
-"hash": "7aef4887963c4c242f1f9e45f8519315995e7cdf"
+"date": "2026-12-01",
+"hash": "b8daa69f467f062f93d656783e41a9af973b7d51"
 },
 "/bradford/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "0a2894d718328a113917c1b8d08928a0974ef11b"
+"date": "2026-12-01",
+"hash": "89232c1c420f681ddfea1de8696c4b83bd247914"
 },
 "/brampton/": {
-"date": "2026-11-20",
-"hash": "d2fa016b074f62aaf164a52501d7717035862c07"
+"date": "2026-12-01",
+"hash": "e2e3a04e1b152f171e2127d3fcc834fb4d7c56dd"
 },
 "/brampton/ac-repair/": {
-"date": "2026-11-20",
-"hash": "98f2b7be03a126b5f20e163a7e7ac36763384952"
+"date": "2026-12-01",
+"hash": "5fc940266d8bdd58c8c0c9fc95f19508d3628fa7"
 },
 "/brampton/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "a3f7c04ddb816c0e3829ebd2396c1f7dad360348"
+"date": "2026-12-01",
+"hash": "207e44a34ed05771daeebe0e853fe12ced21ac6e"
 },
 "/brampton/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "8c4108a82ffd1fc4b8d22838f260c6aa73cb068a"
+"date": "2026-12-01",
+"hash": "a68e737d95d156a1b1941d90e732293831de14c0"
 },
 "/brampton/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "39876235b03a48e2a0c5cb55fb042f15c4762538"
+"date": "2026-12-01",
+"hash": "c117a5846eb537d6e8cf3449afd0d5b0a65983eb"
 },
 "/brands/": {
 "date": "2026-11-20",
@@ -276,712 +276,712 @@
 "hash": "def4d157f3b86d65a527e37760d83a8cb140b2a1"
 },
 "/brantford/": {
-"date": "2026-11-20",
-"hash": "427dcd1e51ab1c7dd6a3abf8c0d1841dd990ee86"
+"date": "2026-12-01",
+"hash": "1bfa3627abb46d94c96ab441c47ea70fc5b81646"
 },
 "/brantford/furnace/": {
-"date": "2026-11-20",
-"hash": "0318f04fe80d5752c129b7765fb416d3b6f4ac4a"
+"date": "2026-12-01",
+"hash": "67259209e525df1d61693b5858ff89078fb9f9b4"
 },
 "/brantford/heat-pump/": {
-"date": "2026-11-20",
-"hash": "9724f169617ff4d72231bb00166f28b4a8e77148"
+"date": "2026-12-01",
+"hash": "404b0aabbcc5549f06b67e1371f9e819abb5b5f8"
 },
 "/brantford/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "fc9a3e79c81387e143a8d4ed7f9d43eb7b1153f5"
+"date": "2026-12-01",
+"hash": "794e1d57914f57480f95e64f7e150618521aeb0c"
 },
 "/brockville/": {
-"date": "2026-11-20",
-"hash": "9fa92fcfacdf06d6952eea641ddd4a5c1dd17c26"
+"date": "2026-12-01",
+"hash": "3c2bd7548dc82b20eab1e4e312062227914ebab9"
 },
 "/burlington/": {
-"date": "2026-11-20",
-"hash": "5daad3f47a681efd95dce802a32c0f4c747f67cb"
+"date": "2026-12-01",
+"hash": "72a90905416a13d3785b161e30e1541aed8df181"
 },
 "/burlington/furnace/": {
-"date": "2026-11-20",
-"hash": "986c7e0bc4850a98771425eddc855a6fda5b80d2"
+"date": "2026-12-01",
+"hash": "8ef8fcab1a2bcd4e14cc58f9f106c172ccf8d601"
 },
 "/burlington/heat-pump/": {
-"date": "2026-11-20",
-"hash": "4854377d1743fd0a5e7977c080a9bc20f2a5d6a3"
+"date": "2026-12-01",
+"hash": "5ec8f54afed4757cc269fa6e8b7efc08bcf91559"
 },
 "/burlington/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "9b36b05e40311c9788254d35613ddb5b9cce3de8"
+"date": "2026-12-01",
+"hash": "552240a96d1e044bff99bfd3c6e342e3706af660"
 },
 "/caledon/": {
-"date": "2026-11-20",
-"hash": "ab1b70de9017e498b1e06162f10a9a9caecd906e"
+"date": "2026-12-01",
+"hash": "667ca87e540734439b58fb346e038b393adf7118"
 },
 "/caledon/furnace/": {
-"date": "2026-11-20",
-"hash": "924844704994b47cb3b24481d1ccc81764bc75bb"
+"date": "2026-12-01",
+"hash": "1074f0dcb1207388347d550925fe863dfe40f75d"
 },
 "/caledon/heat-pump/": {
-"date": "2026-11-20",
-"hash": "133ddafc4ca861e4d8f20caffae2d786b1fbcd57"
+"date": "2026-12-01",
+"hash": "0be57b8524c4ce36bd01672336076a21aa187211"
 },
 "/caledon/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "86e676ae25683ec78762607f9b526b9faa31f3a1"
+"date": "2026-12-01",
+"hash": "e09ab46fe1d06449909a377d9fce155fe561e492"
 },
 "/cambridge/": {
-"date": "2026-11-20",
-"hash": "2fe856ce6700130686a2c68a4dc9022d80de2f2f"
+"date": "2026-12-01",
+"hash": "9afa5da733949f6c8c74cd613d5cc1b259c4df0f"
 },
 "/chatham-kent/": {
-"date": "2026-11-20",
-"hash": "9d2b07977f907b8c6ea3be2588afa2a30a58c63c"
+"date": "2026-12-01",
+"hash": "3681fb93b42e65c129583d3d88304d30018a83a4"
 },
 "/cobourg/": {
-"date": "2026-11-20",
-"hash": "ca9b8fab0d9da3a3cb6106347fce74b511b57374"
+"date": "2026-12-01",
+"hash": "f6dae826ad3bceff3ca02f768cabd69c1d01ab62"
 },
 "/collingwood/": {
-"date": "2026-11-20",
-"hash": "28cdc0a54408cc25c2808c35ee0e01a5f424c48e"
+"date": "2026-12-01",
+"hash": "7bddcdc729fb3ef093cb8026762471f04719ed73"
 },
 "/collingwood/furnace/": {
-"date": "2026-11-20",
-"hash": "1cd0e7e29579b6108e1c99a243a2e6cebdc45144"
+"date": "2026-12-01",
+"hash": "f375e866d942d0784de0333a7134f431f1db1d27"
 },
 "/collingwood/heat-pump/": {
-"date": "2026-11-20",
-"hash": "4f6990985294d10672e31dd09130ab6296092c69"
+"date": "2026-12-01",
+"hash": "c67c09ea2e6ebff2c71d613f684ea20021c402e8"
 },
 "/collingwood/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "2af1f1b23214c7d0d2160c5d2848b1ab9a487135"
+"date": "2026-12-01",
+"hash": "2d046d55bb3c8d3a8ce6af1a8dfe3f42f30758de"
 },
 "/contact/": {
-"date": "2026-11-20",
-"hash": "0361a0775d9b8fdfa9964332fca6846331042f84"
+"date": "2026-12-01",
+"hash": "a9460b5813c80abb8dc169739542e278a2cb0c9f"
 },
 "/cornwall/": {
-"date": "2026-11-20",
-"hash": "d06c79fc488c2956be5720f1d88aa2f672ad24ac"
+"date": "2026-12-01",
+"hash": "82867f946785db1f72ebc11a7b9bbb2afe351c7c"
 },
 "/courtice/": {
-"date": "2026-11-20",
-"hash": "f4ed3b71edff68a1eb05f51d2814dc919838a0f9"
+"date": "2026-12-01",
+"hash": "a1e7f730f182e918bee28e3d5fc5e85443c9d7f7"
 },
 "/east-gwillimbury/": {
-"date": "2026-11-20",
-"hash": "a488926b5d251aa2bfecfd49c9a75d5bc6ebd09f"
+"date": "2026-12-01",
+"hash": "738f84c3fed3ccbf2710287967ce91d234ff363a"
 },
 "/east-gwillimbury/furnace/": {
-"date": "2026-11-20",
-"hash": "7611de62610d02f91d9a4f410e0156a7d7633b4f"
+"date": "2026-12-01",
+"hash": "63ab68517a716da7fb31563f603aa7eb1ace6643"
 },
 "/east-gwillimbury/heat-pump/": {
-"date": "2026-11-20",
-"hash": "f2506ae73c6e891557288dd910a68e599b4852bb"
+"date": "2026-12-01",
+"hash": "a6631c78fafaeba995c5b2d6b5e3dc3e71372256"
 },
 "/east-gwillimbury/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "32e8ca41d6896a5a9b988055789e55ebe64b0e64"
+"date": "2026-12-01",
+"hash": "696425e49e21eca4deed8f83f29422f4ecfe81c6"
 },
 "/elliot-lake/": {
-"date": "2026-11-20",
-"hash": "6f4793a757cf3c555ba6e46211ef62d974447110"
+"date": "2026-12-01",
+"hash": "aa04784f95cc8e6b7180d02ba04c75e84335fb00"
 },
 "/etobicoke/": {
-"date": "2026-11-20",
-"hash": "71401f071877f45567a7ec5fa1bce6ecd50486c8"
+"date": "2026-12-01",
+"hash": "3af7f224f50ba40d72c0d4d07bde693bbf30eadc"
 },
 "/etobicoke/furnace/": {
-"date": "2026-11-20",
-"hash": "9e6bb7b3396dc11f00ed5f51cb18ab70d23d7be3"
+"date": "2026-12-01",
+"hash": "59f3fd6530de04ab11c368b756eb0373c62173a0"
 },
 "/etobicoke/heat-pump/": {
-"date": "2026-11-20",
-"hash": "ba3a0ba500830c9f2181344fbe40851661dd6465"
+"date": "2026-12-01",
+"hash": "f9230238d8c5839c77b73bb86c041a3245cd5ecc"
 },
 "/etobicoke/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "78b94d0a718c90ff9a7e28d68e726db74e75d5fe"
+"date": "2026-12-01",
+"hash": "7542570a9fe447cecfa8cd3a3c91f61db03aa6a3"
 },
 "/financing/": {
 "date": "2026-11-20",
 "hash": "742a19df5471ce438453b24ee7bc738cbb833d21"
 },
 "/fort-erie/": {
-"date": "2026-11-20",
-"hash": "616adb423651172f9e3b668c4246265143ab4c0f"
+"date": "2026-12-01",
+"hash": "30dc1e32019fe44280e1cf85ea6ae8ebc7c1eff7"
 },
 "/furnace/": {
-"date": "2026-11-20",
-"hash": "8e38094f3b6c70090918ff169394fd30a062a2d8"
+"date": "2026-12-01",
+"hash": "dbcc1ec8cdcfe1a85c3f2606cf0d3d533d221432"
 },
 "/furnace/electric-air-handlers/": {
-"date": "2026-11-20",
-"hash": "28a5183e3864c6b676fc7fcc4bb9dc888fe8c3aa"
+"date": "2026-12-01",
+"hash": "c76af571458530e8be82d3d2c4027d445441661d"
 },
 "/furnace/high-efficiency/": {
-"date": "2026-11-20",
-"hash": "def98da15485305757d498f35839b1c7e47e0c84"
+"date": "2026-12-01",
+"hash": "54a2e6ca0d568c76ce2e99f507ed702e1a5879fb"
 },
 "/furnace/repair-maintenance/": {
-"date": "2026-11-20",
-"hash": "62990cb1fc8cb7ba87b83fda34a39e8c09fdf66d"
+"date": "2026-12-01",
+"hash": "84fabae9062e7b605fb49e960e3926b8183f7bb0"
 },
 "/georgetown/": {
-"date": "2026-11-20",
-"hash": "502221b51da1c63043fbc1be44a63186f0ce39e5"
+"date": "2026-12-01",
+"hash": "ba835080dbca5f61946c54a9cdba10111b977945"
 },
 "/georgetown/furnace/": {
-"date": "2026-11-20",
-"hash": "5cd91af304c324f1879a7da6f727b25c82f3eb92"
+"date": "2026-12-01",
+"hash": "9542d6e76ca789987aff241826733bf09bcc88c0"
 },
 "/georgetown/heat-pump/": {
-"date": "2026-11-20",
-"hash": "90c406ebd2c19922cee17258520f6fc6f1c990f6"
+"date": "2026-12-01",
+"hash": "929d08cb4d81879ecbdde17738d37894dc105a12"
 },
 "/georgetown/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "5043c6dc97674aa1f085a2632c723dab8ba4daaa"
+"date": "2026-12-01",
+"hash": "f908a70db8125b5414e81a21ba7251ffedbdc7b4"
 },
 "/georgina/": {
-"date": "2026-11-20",
-"hash": "3a9a47731d46198f6abccd10d54409fa368cbacf"
+"date": "2026-12-01",
+"hash": "2d33820e503f3881b70b5e9e7aecb0410f3a1de8"
 },
 "/gravenhurst/": {
-"date": "2026-11-20",
-"hash": "6718ed1aab7728ccaa38b5eae6fcdcb56d83f139"
+"date": "2026-12-01",
+"hash": "26823b3fc0f22f04fb5b1640c42a4caf5ebd11fb"
 },
 "/grimsby/": {
-"date": "2026-11-20",
-"hash": "2840bb351f29470ccb842a06631c4ab6b05b4e6d"
+"date": "2026-12-01",
+"hash": "e26954be5f2c52977ae8c75be0f624742fb79a60"
 },
 "/guelph/": {
-"date": "2026-11-20",
-"hash": "6851627f6fc6e62d7c345ab826d16b2ab678729c"
+"date": "2026-12-01",
+"hash": "ed4d7c3fff87dfc20806f3e7ef631e0ee9b8158e"
 },
 "/guelph/furnace/": {
-"date": "2026-11-20",
-"hash": "5013f1f1b481cfe834ffe83a738136cc5e5499d3"
+"date": "2026-12-01",
+"hash": "8f4a76027e7e6306a3977e9c6829f3d4c768ea4d"
 },
 "/guelph/heat-pump/": {
-"date": "2026-11-20",
-"hash": "d5f6e1ce8a0f95667b6d6d5c9291d5b40623e8e1"
+"date": "2026-12-01",
+"hash": "99db810940d77c9a82310b3d4fe6dfa087cf3cd8"
 },
 "/guelph/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "3d0d37a2ad4eff130f41a0280042d3bea48ffc82"
+"date": "2026-12-01",
+"hash": "a26ae86d2eef70a2a2193ecc0cf3ebacdacee650"
 },
 "/hamilton/": {
-"date": "2026-11-20",
-"hash": "f580bb17a5b07066ddb34aa853024236ba4bc27f"
+"date": "2026-12-01",
+"hash": "077bba10d6331ee72fa3e8898dd1fbd041330cf9"
 },
 "/hamilton/ac-repair/": {
-"date": "2026-11-20",
-"hash": "68712c324fa158e4be4af72f7e59e61d8f6622f8"
+"date": "2026-12-01",
+"hash": "6341c4e42b331b274d45d14d266bb509faeaa87a"
 },
 "/hamilton/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "169dc4d458ecb1949bcaf77ad2fcc804b7d7ad21"
+"date": "2026-12-01",
+"hash": "0181f2ed0019aaaaaa4b7bde9393655776802e04"
 },
 "/hamilton/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "8cc3cd2176c5f33b0f71d86f94be98224bdff97a"
+"date": "2026-12-01",
+"hash": "29679d3e8d1d0e137415e00098adae5900aee505"
 },
 "/hamilton/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "5e74677cf31a99cbfbb92982d97d7c7071c325ce"
+"date": "2026-12-01",
+"hash": "298636b2d4f1c43dd6850e07d2c16158d481cb66"
 },
 "/heat-pump-rebates/": {
-"date": "2026-11-20",
-"hash": "aeb865a56159d56a4086536757db283861d24d8f"
+"date": "2026-12-01",
+"hash": "548d4376b874254c5270bee871d6f34383bf3f1a"
 },
 "/heat-pump/": {
-"date": "2026-11-20",
-"hash": "cadfc0d00ffdd07a95fb696854a2a99c14bc9aa3"
+"date": "2026-12-01",
+"hash": "63aea9e3a7ff3d40b568373156b8066816ef9f9e"
 },
 "/heat-pump/central/": {
-"date": "2026-11-20",
-"hash": "c507cb3dd3105037412c22ffd80308dca708806a"
+"date": "2026-12-01",
+"hash": "7cece80cd8bba82275045e07bcc492a7c1b1e71b"
 },
 "/heat-pump/cold-climate/": {
-"date": "2026-11-20",
-"hash": "2ef356288befc9b6c1a389796ca9d1d65e1b34c5"
+"date": "2026-12-01",
+"hash": "9510e2ae916d3365df58f7655f3887b9c4312dc1"
 },
 "/heat-pump/electric-air-handler-systems/": {
-"date": "2026-11-20",
-"hash": "a30086b7cd2a6dc904e492d6adf4c0f033650860"
+"date": "2026-12-01",
+"hash": "037bc668391e75be00101dab855ba03a9dd42900"
 },
 "/heat-pump/hybrid-furnace-systems/": {
-"date": "2026-11-20",
-"hash": "aad0820688b8524e528e48c0ad074ee81a9ea642"
+"date": "2026-12-01",
+"hash": "e7916ad86437caf47e0ca3213f69ea0c3f89a476"
 },
 "/heat-pump/repair-maintenance/": {
-"date": "2026-11-20",
-"hash": "94de409a38496689340677aa0c6fb246772ab159"
+"date": "2026-12-01",
+"hash": "8e79d12742fa881192aa2427633f0cb49fc0668b"
 },
 "/huntsville/": {
-"date": "2026-11-20",
-"hash": "1e3cc279776cf4269955525c4377644747c8603f"
+"date": "2026-12-01",
+"hash": "e9addf42435165768ff72ff3e86fe20a9bca74d1"
 },
 "/ingersoll/": {
-"date": "2026-11-20",
-"hash": "5c946055683d61205ef0938d37aaf1a29b59f004"
+"date": "2026-12-01",
+"hash": "11187a8f13837de9565219a3eda280d558cbf785"
 },
 "/innisfil/": {
-"date": "2026-11-20",
-"hash": "9c3f8eba05c40092a9e1ceee986189e1aa72e621"
+"date": "2026-12-01",
+"hash": "27fbc554dbf3f9f3e1f62f9df780535213f56171"
 },
 "/innisfil/furnace/": {
-"date": "2026-11-20",
-"hash": "14c0a258a884047d26c8503a716133dc9c285eb7"
+"date": "2026-12-01",
+"hash": "aa7e93a7037191d7dae10ebe87426747b1dd2eb3"
 },
 "/innisfil/heat-pump/": {
-"date": "2026-11-20",
-"hash": "59ae6190a1490f0165886f9e4db9e47bfec73d12"
+"date": "2026-12-01",
+"hash": "2560977f910fac9c19407acbeb96b4b2c2bf2394"
 },
 "/innisfil/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "1095a47eeb974e438f9881c0b988b77b663618f2"
+"date": "2026-12-01",
+"hash": "dbe31490a4b382c145d473b9c5c4635e712c845a"
 },
 "/kanata/": {
-"date": "2026-11-20",
-"hash": "1a441192d0852a7b1cee62a1c9ee932dfff25f56"
+"date": "2026-12-01",
+"hash": "ed038c969ce8e9bf228b069fcb633fc055cfedeb"
 },
 "/kawartha-lakes/": {
-"date": "2026-11-20",
-"hash": "7ac784d3936481878ac66d1fd5a8be694adc3e1f"
+"date": "2026-12-01",
+"hash": "827403c2473c36290b07c5d93d4dbb373c83984b"
 },
 "/kenora/": {
-"date": "2026-11-20",
-"hash": "71e17a1fb565ff7bca4ae5b82741f48c5791ab2b"
+"date": "2026-12-01",
+"hash": "a3efc5c4ecb3221235228bb93ae4879d7092754b"
 },
 "/king-city/": {
-"date": "2026-11-20",
-"hash": "0dd209eb31e8dc367c4a34c69abfe09ca9e97bd8"
+"date": "2026-12-01",
+"hash": "e92a21a8bfceb5e6207b5a2fe45188d24710feb8"
 },
 "/king-city/furnace/": {
-"date": "2026-11-20",
-"hash": "64f0f1316e0e956ad8cc3810c47e83b30074af20"
+"date": "2026-12-01",
+"hash": "1a7878b46e55c243bb9302824cdb2315e7dda2c7"
 },
 "/king-city/heat-pump/": {
-"date": "2026-11-20",
-"hash": "30aaf3974a48b82dbf144434b64d1d3506b93070"
+"date": "2026-12-01",
+"hash": "a97ac48996c5e7298facdb94b8c4227e0aa82717"
 },
 "/king-city/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "b6f4d624e96920031fa676c52f6e4e3d34c2630b"
+"date": "2026-12-01",
+"hash": "f3dc386270eab6f5b8e330ba151a54dd298701a0"
 },
 "/kingston/": {
-"date": "2026-11-20",
-"hash": "da66e104df106acc80a38f80c4926cf0dd1d2336"
+"date": "2026-12-01",
+"hash": "86a0e96b0fe6c10e3c88d3ed69afc197e246774c"
 },
 "/kingston/furnace/": {
-"date": "2026-11-20",
-"hash": "9d888553d3a60064189a221187fbd0426a527443"
+"date": "2026-12-01",
+"hash": "b9e6e0e9211f14544ab558d695a55c2703b28be3"
 },
 "/kingston/heat-pump/": {
-"date": "2026-11-20",
-"hash": "9abc335af39b93c78067cd1142f49e831b66e835"
+"date": "2026-12-01",
+"hash": "127ebbae282634ad3dd1d0076c067686b9044998"
 },
 "/kingston/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "afd1cb9ee06b635a7d753bec503080a700919392"
+"date": "2026-12-01",
+"hash": "771a6ec25d9a2dd927de935c19b2a45438e064b2"
 },
 "/kirkland-lake/": {
-"date": "2026-11-20",
-"hash": "3140062ab0ce9678748923c1a6ff59a7e69891af"
+"date": "2026-12-01",
+"hash": "7adbe740564c58801986c38aa7d726247b2cc62b"
 },
 "/kitchener-waterloo/": {
-"date": "2026-11-20",
-"hash": "4fc069842c9643d8221cbc18fe20bb0a0c05960f"
+"date": "2026-12-01",
+"hash": "8fd9756569579e8e724a6a32df78909f8eec4aec"
 },
 "/kitchener-waterloo/furnace/": {
-"date": "2026-11-20",
-"hash": "2e5d290e748c7b823c83467a868cc6b5fa13a889"
+"date": "2026-12-01",
+"hash": "c0e6de476964cbfa505efa60b2cf8d38b60accef"
 },
 "/kitchener-waterloo/heat-pump/": {
-"date": "2026-11-20",
-"hash": "3f30a4802d53d20e8d684e07d5ccbff40405c3a3"
+"date": "2026-12-01",
+"hash": "e2211abdda746e558b3fbafdd7a0e2ea5db018cc"
 },
 "/kitchener-waterloo/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "2ecc05cd5b1bf0afdf733234fb7d812f318c7c29"
+"date": "2026-12-01",
+"hash": "f429953bda83cc8a5dba4db8fca8dbdc44394418"
 },
 "/leamington/": {
-"date": "2026-11-20",
-"hash": "783c292d186a686902110e6ac2ce4b5bf4cd753b"
+"date": "2026-12-01",
+"hash": "60ffca3847e6947750843e7961313c938f88bc00"
 },
 "/london/": {
-"date": "2026-11-20",
-"hash": "7c3d815b06a5962a7039963be1f55b1758e340f9"
+"date": "2026-12-01",
+"hash": "7a6cb2f971048658e203aa86c9c512bda12d0dc1"
 },
 "/london/furnace/": {
-"date": "2026-11-20",
-"hash": "e6b1ffac5d4cb274d15e32dd5d864072979f0b85"
+"date": "2026-12-01",
+"hash": "8091dffaf6a51620e46d996bb9c9fe7367088ad4"
 },
 "/london/heat-pump/": {
-"date": "2026-11-20",
-"hash": "7d41b5f449ced060fcecaf54f0b9d05f15da0b64"
+"date": "2026-12-01",
+"hash": "98b33cae9648a571edf3ffd51f4f272807464dbf"
 },
 "/london/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "113794960a61c092de2627fe42c75b4653d8d38e"
+"date": "2026-12-01",
+"hash": "f4d87058e05b68364810517c7f746916649316a8"
 },
 "/markham/": {
-"date": "2026-11-20",
-"hash": "362943af4559ff2ad2968b59065ecf0911fde078"
+"date": "2026-12-01",
+"hash": "ea21f7e05196a41cd7ab1071e9f83b4ac8737d68"
 },
 "/markham/ac-repair/": {
-"date": "2026-11-20",
-"hash": "52327d6e387abcfe306ba90185e353e1bdaf81a6"
+"date": "2026-12-01",
+"hash": "af60a2d1115cbdb3bcbb12d796ecbbbdcb1c11a2"
 },
 "/markham/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "06aae32fe5704e75337e10a4f3d76d46561c8a91"
+"date": "2026-12-01",
+"hash": "94e7d69103febf65d3dfd20ea52e6c5985df3030"
 },
 "/markham/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "a0424458c96155ca584ef62601d17b9921ba8070"
+"date": "2026-12-01",
+"hash": "5931144472a282ed31480e352ec6e2fa720fc707"
 },
 "/markham/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "35f1301544acdc13d3b9f2d4576ad15343fe3f8b"
+"date": "2026-12-01",
+"hash": "13d6273acd93fb4a1293106ff603910079bc581b"
 },
 "/midland/": {
-"date": "2026-11-20",
-"hash": "e322eb1afc96fbc4817c24e5c9b16c605d6db5e5"
+"date": "2026-12-01",
+"hash": "389a32cd6b61fc034f02421f098c268cf5de0547"
 },
 "/milton/": {
-"date": "2026-11-20",
-"hash": "8328b0d9fb3d9084fbd519d96c5c35aed62d24f5"
+"date": "2026-12-01",
+"hash": "f177d5bc566965e83d385dfb40ab2985d4ddac73"
 },
 "/milton/furnace/": {
-"date": "2026-11-20",
-"hash": "2f02b7bfae79a08ed6be36bb4754d9e398410fc2"
+"date": "2026-12-01",
+"hash": "d9babd2cbb09485fc79e533ad5fb7be943b813a2"
 },
 "/milton/heat-pump/": {
-"date": "2026-11-20",
-"hash": "2b805fde84757a8cabf30ba88a315a8f2133e73d"
+"date": "2026-12-01",
+"hash": "027fd8d8f01601725e7f22c085c3dfbde2372c85"
 },
 "/milton/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "8de7ecb8427092b9a2c753a35a56c823aa2c3966"
+"date": "2026-12-01",
+"hash": "bdeded86fa5b758225c23574634853c4e4d003be"
 },
 "/mississauga/": {
-"date": "2026-11-20",
-"hash": "67f33c17ffc73e60e2e0669ce49af53050bb5d5b"
+"date": "2026-12-01",
+"hash": "12dee7e965cf8d33d229f6b63beaf32d586c2780"
 },
 "/mississauga/ac-repair/": {
-"date": "2026-11-20",
-"hash": "656d7f05611b60abf95770ede3e86a92d830f6d4"
+"date": "2026-12-01",
+"hash": "5fbe64063d0716c7fd36309fb4ffe6f46d46b1c8"
 },
 "/mississauga/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "01e6e95e43ceecd6a15a6badda6159aa4caf8372"
+"date": "2026-12-01",
+"hash": "a9726a85a901ee4fc40039ddd4854355c7ae7a68"
 },
 "/mississauga/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "1add35217669f1e3b19780c571464bcca64b3e58"
+"date": "2026-12-01",
+"hash": "e79b2765a5e85716c407fc81ff273ce6a5028aa6"
 },
 "/mississauga/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "28f219f9cf4dba10658518fd34508a6d0f52ab4b"
+"date": "2026-12-01",
+"hash": "50c42af3fee36cd555ee7db8b5c89efbc9e4aafd"
 },
 "/nepean/": {
-"date": "2026-11-20",
-"hash": "a6ca4afdc5bcfaee98c8d8a03e1e12cad9bb8b52"
+"date": "2026-12-01",
+"hash": "a5d89ec3dc8450d6bbeff20acf739b8aa575a259"
 },
 "/newmarket/": {
-"date": "2026-11-20",
-"hash": "d2bbe513c287217241c8a7ac6fd364001cc3bd73"
+"date": "2026-12-01",
+"hash": "5da88a937fe1f6ed51e2ea1f05727cf9c42e53e0"
 },
 "/newmarket/furnace/": {
-"date": "2026-11-20",
-"hash": "e207cdf7e600350e476f08fab04cbfddfbe33a75"
+"date": "2026-12-01",
+"hash": "7474300f8e17e5bddcdeda43e0fed3638d65b61d"
 },
 "/newmarket/heat-pump/": {
-"date": "2026-11-20",
-"hash": "6b7e5e5f7f3e617f8d007967fc255fcc019a62b6"
+"date": "2026-12-01",
+"hash": "7d98e61919dbd86da835fa78506dafecceb8f346"
 },
 "/newmarket/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "d61b2eff1a7bf50d20323f1eab43f6516040c878"
+"date": "2026-12-01",
+"hash": "0adce1323b23896193e8ede4f5d0b2e56201ea91"
 },
 "/niagara-falls/": {
-"date": "2026-11-20",
-"hash": "7156e29357100d890424e4af414eb772ee80fe70"
+"date": "2026-12-01",
+"hash": "f071ec83fee0cbf51931518e52a2af279ace60cc"
 },
 "/niagara-on-the-lake/": {
-"date": "2026-11-20",
-"hash": "0a6077c8c809d3a8aaf31526de04d3e137fc6dd1"
+"date": "2026-12-01",
+"hash": "6885fc274ec7336c684503cad0b797fae03ada49"
 },
 "/north-bay/": {
-"date": "2026-11-20",
-"hash": "d795ee8242a84d352c3934e53eeada8c25224303"
+"date": "2026-12-01",
+"hash": "6cbb758df2ec8d9d0d702511ddaa97d25b8f3865"
 },
 "/north-bay/furnace/": {
-"date": "2026-11-20",
-"hash": "ced8494135907d08d1ef276c32f6207d88eb9510"
+"date": "2026-12-01",
+"hash": "8456fc884e2e33dc7e697a71032c50fbad801b51"
 },
 "/north-bay/heat-pump/": {
-"date": "2026-11-20",
-"hash": "e211c018ad218d95af02c15c57291759a624f3a3"
+"date": "2026-12-01",
+"hash": "022426eec5862b202ea0f968214fcbb13d304055"
 },
 "/north-bay/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "ac4a114981d5b6dc73a715170a9df0f8f2faf29f"
+"date": "2026-12-01",
+"hash": "bdc9000783ef982ff80b5366521bcbedfd5ffe2b"
 },
 "/north-york/": {
-"date": "2026-11-20",
-"hash": "cbe91e93c4fdc3ff899826a82bbe1e844d7e913e"
+"date": "2026-12-01",
+"hash": "8ed88fb059c7ecb4827273797d042d8ff487c496"
 },
 "/north-york/furnace/": {
-"date": "2026-11-20",
-"hash": "c880add0e2fb3a47fdd315f6ef356b2f6d0faf9b"
+"date": "2026-12-01",
+"hash": "bc94c5a0196e8e0101327e147fa82128a4647d85"
 },
 "/north-york/heat-pump/": {
-"date": "2026-11-20",
-"hash": "ab5325b6b0cd7d622c6604e89867ca5a8d9d5f9c"
+"date": "2026-12-01",
+"hash": "86c0acc301a04739a51befa90510bcd5a6906cf0"
 },
 "/north-york/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "60294997205449d9b8b36a956ebe494c1e43752b"
+"date": "2026-12-01",
+"hash": "334b94334b5147b5462b68075ea35b973670dc44"
 },
 "/oakville/": {
-"date": "2026-11-20",
-"hash": "abdeea7dd6676b5fbf24644bf873db8ff35e3f12"
+"date": "2026-12-01",
+"hash": "12dbcd63e6721f3533d94e1d08e4de603f940d72"
 },
 "/oakville/furnace/": {
-"date": "2026-11-20",
-"hash": "ab3fedc9b29f715405ee8633a1daf11220f501e4"
+"date": "2026-12-01",
+"hash": "8b83217af48c821ae492f698d6792aaf820d11d6"
 },
 "/oakville/heat-pump/": {
-"date": "2026-11-20",
-"hash": "c2705834f7f145cb35a7e26f0b28250e3b593e94"
+"date": "2026-12-01",
+"hash": "f1a5651489ddab225edd05495238805f15ea5cc1"
 },
 "/oakville/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "12caa86595a19f45d8aff145c57800bfd3f7057c"
+"date": "2026-12-01",
+"hash": "1a17d51f991f8dd5b9ac3278620fefe80d22ddd8"
 },
 "/offers/": {
 "date": "2026-11-20",
 "hash": "daf2dca7af2c67f52553004617e53c0ef6669c5d"
 },
 "/ontario-heat-pump-rebate-2027/": {
-"date": "2026-11-20",
-"hash": "197659de89b8768a8609be105e33477f0c57d1ab"
+"date": "2026-12-01",
+"hash": "a1aae1f00026b50fd65fbede67f484978d277455"
 },
 "/orillia/": {
-"date": "2026-11-20",
-"hash": "a046e2eadbab1a236a6c3a6e8dd1d351bfa4ddda"
+"date": "2026-12-01",
+"hash": "5f6cb45305b7f4399870874bf710e342716fb3b0"
 },
 "/orillia/furnace/": {
-"date": "2026-11-20",
-"hash": "bc8c202fb39fb42c5d781a411dad78853dec6255"
+"date": "2026-12-01",
+"hash": "bac86d316826571999f81212dbdec02d990e0f56"
 },
 "/orillia/heat-pump/": {
-"date": "2026-11-20",
-"hash": "7b274b0f7783a055702e118d91a921019ad8e913"
+"date": "2026-12-01",
+"hash": "d74b5320e9b1fd33f98547f88cc0a86e40ce49cc"
 },
 "/orillia/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "01914690dfd985e29bb938ec9485e863735bc955"
+"date": "2026-12-01",
+"hash": "18c30a2c7a61449802d0d1777a323b361912e8ac"
 },
 "/orleans/": {
-"date": "2026-11-20",
-"hash": "4bf25cfcf2470bdeab7abf96dff7057022a23758"
+"date": "2026-12-01",
+"hash": "539dc9acfd578a82fd068ee93e9c57b764943ccf"
 },
 "/orleans/furnace/": {
-"date": "2026-11-20",
-"hash": "2b5f88e6ff83ac86970a92b29fbfcf84ce6165f8"
+"date": "2026-12-01",
+"hash": "0db119fc778f3014fc07add34de242d269b73150"
 },
 "/orleans/heat-pump/": {
-"date": "2026-11-20",
-"hash": "cf4787927d4c61f39b360f0bb5fc18a2ae07707c"
+"date": "2026-12-01",
+"hash": "4f796804d0dc03f5cf9ac4201a5d16e46f52b6cc"
 },
 "/orleans/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "1f28964d7c311be724c91cf7f18613f455cb8d0d"
+"date": "2026-12-01",
+"hash": "2cff5b5eda5208d4a7b25bb7147869fa6256ab15"
 },
 "/oshawa/": {
-"date": "2026-11-20",
-"hash": "ecaf33851dc1c4ea64a0c7508eedfaa27d4da4b3"
+"date": "2026-12-01",
+"hash": "0c683704917ed795663185cdb0312cdcfb0f195c"
 },
 "/oshawa/ac-repair/": {
-"date": "2026-11-20",
-"hash": "73950306f5d75eb131fb8c60a65d580f18d4e71a"
+"date": "2026-12-01",
+"hash": "fa7327d67eb77d164a82afdc05a7bb24e60f1d2d"
 },
 "/oshawa/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "9e1a57e60d3025511617b631ded7e2ac85d2d669"
+"date": "2026-12-01",
+"hash": "520ab05dc92ca61560dd69f99405ac8dc82daefa"
 },
 "/oshawa/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "43a67b3d25f7ba71c980f0e9d927c6af14f4074e"
+"date": "2026-12-01",
+"hash": "913d445bb84bbfbdd6c41916beaceb869c449798"
 },
 "/oshawa/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "32313e257be767f4480c6ada29a6f43c986ba604"
+"date": "2026-12-01",
+"hash": "8d51b1db8018dba020e91a35a6c1d0cbef1db3f9"
 },
 "/ottawa/": {
-"date": "2026-11-21",
-"hash": "5797f72cf40e237af6c497c8c219a9c3d57994ee"
+"date": "2026-12-01",
+"hash": "b6b147d1133681d3ca4626a671a9b9f1596f22c1"
 },
 "/ottawa/ac-repair/": {
-"date": "2026-11-20",
-"hash": "040dac45b168fb6a91850499e4becf731041473b"
+"date": "2026-12-01",
+"hash": "d3b55b7d2c91d9997f4e1cf16dd025e1efaf24cf"
 },
 "/ottawa/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "43aedb9ee34c6bbf2f8bf3ff54b1225e41240773"
+"date": "2026-12-01",
+"hash": "e5ae2cdaf14cd075c7eccfe6bab0931e5052fc62"
 },
 "/ottawa/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "8c2884b18b437e5417a5f0c3f512b3e0b34474db"
+"date": "2026-12-01",
+"hash": "18fba441c74b047aeb91e2426afb15e9d44e4a98"
 },
 "/ottawa/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "27d0560414198c9a7d729bd73e842d00e8bfc98b"
+"date": "2026-12-01",
+"hash": "cf0ef4a4eef4823fe0671d437a1e669636c02180"
 },
 "/our-work/": {
-"date": "2026-11-20",
-"hash": "689cd49d3ff1d98c7684e2d020bf5f54a75d06aa"
+"date": "2026-12-01",
+"hash": "759166837f325a95decdb7fc8cc784a4d9726a85"
 },
 "/owen-sound/": {
-"date": "2026-11-20",
-"hash": "c0fb441fa2a2272888fbbe11b013fdefa079d91d"
+"date": "2026-12-01",
+"hash": "53813eb54b29beef5d4321b7de0893d73af36eec"
 },
 "/parry-sound/": {
-"date": "2026-11-20",
-"hash": "f4f1fb51a1468546f0058df6da0a2e658bb29bfd"
+"date": "2026-12-01",
+"hash": "f2d376fa0178418e8a47ec744b4610ce594fc5f5"
 },
 "/pembroke/": {
-"date": "2026-11-20",
-"hash": "11209f07db3c7f45937ec293477daa0b4ed63d46"
+"date": "2026-12-01",
+"hash": "5ef89d381a4af67792f0a3f27aa96e7b80ac9387"
 },
 "/pembroke/furnace/": {
-"date": "2026-11-20",
-"hash": "3747f06edc26f61f85c00820c644b7fc3cf63b99"
+"date": "2026-12-01",
+"hash": "864516502ac672d8b9ed88455119bbabbd9b8c3b"
 },
 "/pembroke/heat-pump/": {
-"date": "2026-11-20",
-"hash": "633c080ae06f9338f1835ec738e032754d98eb3e"
+"date": "2026-12-01",
+"hash": "379ba193ac78d38226ee65bfa059b1c928d60341"
 },
 "/pembroke/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "99a327d1855a48379ff47c751a0b094773a05484"
+"date": "2026-12-01",
+"hash": "6971d6ba37dbd0dab90f58916a57d78ab4e571a1"
 },
 "/peterborough/": {
-"date": "2026-11-20",
-"hash": "76d906a719eb7d1efc5089e45769a6a432c143b8"
+"date": "2026-12-01",
+"hash": "d0da4395ea9f87016e512f6f9716057acce398e1"
 },
 "/pickering/": {
-"date": "2026-11-20",
-"hash": "52aa555eacf1f9041196ccc49dfe4d106338d6ef"
+"date": "2026-12-01",
+"hash": "76115d8f0dbbdd8598aeae634131071f33468f35"
 },
 "/pickering/furnace/": {
-"date": "2026-11-20",
-"hash": "5ce53c8241b48103819b34e6871748b351e58fb1"
+"date": "2026-12-01",
+"hash": "6d04925a1a0e2e7f99c10d9c2fcad9260678ffdd"
 },
 "/pickering/heat-pump/": {
-"date": "2026-11-20",
-"hash": "e5258b58e3d071f3578f1919984e02f4104c4131"
+"date": "2026-12-01",
+"hash": "f4d145f78646ecd24e607c3b3e1798a5a74319c9"
 },
 "/pickering/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "4a00792de46636e8dbd965407e20354464fc5959"
+"date": "2026-12-01",
+"hash": "597a0282fd927ae7beee8f8506b09be922a10f25"
 },
 "/port-colborne/": {
-"date": "2026-11-20",
-"hash": "a1a50f3e99a97f204628cca30f93dea042662155"
+"date": "2026-12-01",
+"hash": "882f2ce7aa87dcfd02f6ddff58eccf096114b907"
 },
 "/port-hope/": {
-"date": "2026-11-20",
-"hash": "b29f33c97e0dc6603b847071ccea18df4a71533c"
+"date": "2026-12-01",
+"hash": "19ca9105e0c308bec6b1f27b4ea0b4a293ecb6a7"
 },
 "/port-perry/": {
-"date": "2026-11-20",
-"hash": "cfc6b10a42a2e0372cda2a9ba519e9e1ae6463b7"
+"date": "2026-12-01",
+"hash": "9d7c43b247f8f0b04bf31afd45f7d25f1f19cbbb"
 },
 "/privacy-policy/": {
 "date": "2026-11-16",
 "hash": "3ccfe5deb4b29350ad4bf07aaaeae645c91a006a"
 },
 "/quinte-west/": {
-"date": "2026-11-20",
-"hash": "0d4b189e9c5254628f6bd944fbceb8cd90c95018"
+"date": "2026-12-01",
+"hash": "5d793013206a07f2e03d673a12ac3430f0db4cad"
 },
 "/renfrew/": {
-"date": "2026-11-20",
-"hash": "e14585f4c3700ccc476e5c10be624d27e92f19a4"
+"date": "2026-12-01",
+"hash": "e2b3cbc91af2780640d7fa70b10810f31a499ac3"
 },
 "/reviews/": {
-"date": "2026-11-20",
-"hash": "f1a44dea4e461b36328a02e673d95d375867ccbf"
+"date": "2026-12-01",
+"hash": "3b1aa5ce9a67b469d50693b5521f4aebea1bbd7c"
 },
 "/richmond-hill/": {
-"date": "2026-11-20",
-"hash": "e55244ef93ccc0ef9934ec43713c53eb3be64629"
+"date": "2026-12-01",
+"hash": "fc1777d3e16779dda0eca70d5f586b75eb483937"
 },
 "/richmond-hill/furnace/": {
-"date": "2026-11-20",
-"hash": "862aa87225546d164f0f14d940f33ff90b4dafe4"
+"date": "2026-12-01",
+"hash": "912d774efb4ef242bd31eb04b2fb312c1d939ad0"
 },
 "/richmond-hill/heat-pump/": {
-"date": "2026-11-20",
-"hash": "3ed95f825e0901131716ce7310b301daad5597b9"
+"date": "2026-12-01",
+"hash": "909cb5f7a552f5eea77fbb085ffec796de528428"
 },
 "/richmond-hill/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "ee89c7da74d3fa3c992180eb75f3e6e9a4341a71"
+"date": "2026-12-01",
+"hash": "ec5d10b5d9f828f72b3f82b6d93522b895d8ac07"
 },
 "/sarnia/": {
-"date": "2026-11-20",
-"hash": "534c2563e2db0e3c9b81746f825efaa8fbe04412"
+"date": "2026-12-01",
+"hash": "5215278da99861231dfc6403c0566f6a86b2d96b"
 },
 "/sarnia/furnace/": {
-"date": "2026-11-20",
-"hash": "91622826d312d68a0ee96a5305b537be9fc3e54f"
+"date": "2026-12-01",
+"hash": "c3ee66cc82aea68fa5c4ec89f4a0b35715740f60"
 },
 "/sarnia/heat-pump/": {
-"date": "2026-11-20",
-"hash": "d3d99616d74ec47419f862a93ada5edcb684f5cf"
+"date": "2026-12-01",
+"hash": "dc8fbe967f0e192731ac2b40ceae503147a7ccc9"
 },
 "/sarnia/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "e09a2e2a60f8bf1269bd1b3978996aa7ff449e00"
+"date": "2026-12-01",
+"hash": "856272c8a696c796d8997f17b01f1e546ad27081"
 },
 "/sault-ste-marie/": {
-"date": "2026-11-20",
-"hash": "fe26ef803d818b107b25e781bd6623a2fe64a90b"
+"date": "2026-12-01",
+"hash": "5a17292557b0d0e3372c03238f9c921ce9bba68f"
 },
 "/scarborough/": {
-"date": "2026-11-20",
-"hash": "305160178b07e5ffdd0231888976ab65f4b15b37"
+"date": "2026-12-01",
+"hash": "571104c324ea4b4c7469c5ce0b6926d1ef86e0bb"
 },
 "/scarborough/furnace/": {
-"date": "2026-11-20",
-"hash": "f60ac02845b70d356280e914d5164fbbcb8e54e7"
+"date": "2026-12-01",
+"hash": "826abacee252bf409dda6ecbbe6d273c94e40fa7"
 },
 "/scarborough/heat-pump/": {
-"date": "2026-11-20",
-"hash": "9cceaa3b6f3cfe233132e0e86f6d01dc46509bb7"
+"date": "2026-12-01",
+"hash": "bba4f8c48343d43a1f381cee3256b8378808d93a"
 },
 "/scarborough/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "59f303f6eaf9a4b4c198f6e664421a9fb1c4d5e0"
+"date": "2026-12-01",
+"hash": "70a6aee6eb33672a3124506455f8388625a406dc"
 },
 "/service-areas/": {
-"date": "2026-11-20",
-"hash": "5b60f7137adcb0873a45623f557448165bffce9b"
+"date": "2026-12-01",
+"hash": "207c21be48715a71e9d83123ec12b1e46ec0fbe0"
 },
 "/services/": {
-"date": "2026-11-20",
-"hash": "20af8413b5dd8f40cf0e0292c68168d62c0c98ec"
+"date": "2026-12-01",
+"hash": "6ee32647bced1d7add0983244a14b99232c50859"
 },
 "/services/emergency-hvac/": {
-"date": "2026-11-20",
-"hash": "117a56ed86a9a3ebc9f75be79b4c50601dc285e9"
+"date": "2026-12-01",
+"hash": "769de6d1df5d14ff62d8cddffe584a130e0acc69"
 },
 "/services/hrv-erv/": {
 "date": "2026-11-20",
@@ -992,267 +992,267 @@
 "hash": "63e6d519d949adc451525fcbeb5ac2aa8b168cd1"
 },
 "/services/hvac-installation-replacement/": {
-"date": "2026-11-20",
-"hash": "3ff51157cb9a5af6f39699dd3f640f52d4771bd2"
+"date": "2026-12-01",
+"hash": "a18fcb26047356c749214ab50f21c15a6aef8b82"
 },
 "/services/hvac-repair-maintenance/": {
-"date": "2026-11-20",
-"hash": "7c4c996a37a0e2a498ecbd62f251755f5c29e011"
+"date": "2026-12-01",
+"hash": "1fb613288a796f9e4ae87e1285b7d2ba5b63fb70"
 },
 "/services/thermostats/": {
 "date": "2026-11-20",
 "hash": "5a1a66865e042f89291e8ec86229c3e0cc5ab7cb"
 },
 "/sitemap/": {
-"date": "2026-11-20",
-"hash": "ba81c58ff208c88310125aa147584ea27c09c220"
+"date": "2026-12-01",
+"hash": "e9ffecc6156972cc154065d8adb565fe92e675f5"
 },
 "/st-catharines/": {
-"date": "2026-11-20",
-"hash": "72cbb1cc56294296f2fa84980a86010ccc2931ee"
+"date": "2026-12-01",
+"hash": "3f46ae3305692ab92c349f0f2960799d38bd54e3"
 },
 "/st-catharines/furnace/": {
-"date": "2026-11-20",
-"hash": "e73607a849217025bdfa4eca3aa3b4ef1edcd55a"
+"date": "2026-12-01",
+"hash": "a647685b5d5da57b772e67abb6924e52745feac4"
 },
 "/st-catharines/heat-pump/": {
-"date": "2026-11-20",
-"hash": "f58fc8d6338eb65a02b49225ebf2256e8b197b20"
+"date": "2026-12-01",
+"hash": "45b0b593e0d80a062b24c86e348cd6cb25417563"
 },
 "/st-catharines/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "0ca08446b035a20e5b39137a90bffe45ef7f8f5d"
+"date": "2026-12-01",
+"hash": "432fcf30236f5808860d8bfde7e20aca2b6a573e"
 },
 "/st-thomas/": {
-"date": "2026-11-20",
-"hash": "96a6a68b3e57d6d0e3b72ddd7a36926006055db0"
+"date": "2026-12-01",
+"hash": "6c6d6f66fb1662f42296819a6dfacd027ef0cc43"
 },
 "/stoney-creek/": {
-"date": "2026-11-20",
-"hash": "22091b84c0282b56b724d9e36bbc2a035a937155"
+"date": "2026-12-01",
+"hash": "77bef040b03a4e44cca70c0e20a82ea734b7af09"
 },
 "/stouffville/": {
-"date": "2026-11-20",
-"hash": "ef6664122bec8dd6b80dd4c865a19d019cd68af9"
+"date": "2026-12-01",
+"hash": "b024e60b5b351329c37b2d9a0c9507f4de145ca2"
 },
 "/stouffville/furnace/": {
-"date": "2026-11-20",
-"hash": "1099dff498af950ecd6422af8523699910804b4f"
+"date": "2026-12-01",
+"hash": "4896ef38f752cfe47e0c15658f8885b428b5b20d"
 },
 "/stouffville/heat-pump/": {
-"date": "2026-11-20",
-"hash": "b406239f322bdfdae1c2da5260e9e9b13379afa6"
+"date": "2026-12-01",
+"hash": "3911624e9f111aca3b84aeecd840de8c26e8bc21"
 },
 "/stouffville/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "c7c6081086838349b721fb4558aec4b65e469a71"
+"date": "2026-12-01",
+"hash": "4fd4391c81a7163aa3000e83cd18be548cbe0926"
 },
 "/stratford/": {
-"date": "2026-11-20",
-"hash": "428f404511ce12678268f255b05f18f76b87ae5c"
+"date": "2026-12-01",
+"hash": "092f1b8b989774a79220e462d87fcbe726e3e3fc"
 },
 "/sudbury/": {
-"date": "2026-11-20",
-"hash": "a04bef97a692e48ee1b38a5f7e21bde10d6c524c"
+"date": "2026-12-01",
+"hash": "1e211d78e530185f853a9f4d02fc145e85757b56"
 },
 "/sudbury/furnace/": {
-"date": "2026-11-20",
-"hash": "6da9b4b0b7ce847073eb2799e5195a23ab42dc86"
+"date": "2026-12-01",
+"hash": "35b80951537d28f2672d139cf9af9e943a4dee43"
 },
 "/sudbury/heat-pump/": {
-"date": "2026-11-20",
-"hash": "f94f37412bb0cebb160c986d909827297a9021e9"
+"date": "2026-12-01",
+"hash": "b567c26bd0cca9dffebd0cd91244310cc634c91b"
 },
 "/sudbury/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "5c384be6750f47ef5f0f4a0479c92124396c71a0"
+"date": "2026-12-01",
+"hash": "f8f03f63f364459d2823163274ec70456f20b6c3"
 },
 "/temiskaming-shores/": {
-"date": "2026-11-20",
-"hash": "e7db50edb353ebe09d5ff715f64391527804a896"
+"date": "2026-12-01",
+"hash": "081714a7f9ddc46b4e2e177df4841356111f6cda"
 },
 "/terms/": {
 "date": "2026-11-16",
 "hash": "467239efcc9f798d2d5962828f161f4399e1e43b"
 },
 "/thornhill/": {
-"date": "2026-11-20",
-"hash": "dd9f85b341e279e67626a76bc23373de32f0f564"
+"date": "2026-12-01",
+"hash": "6f046e9575b45344fec09e8e220784bf04007819"
 },
 "/thornhill/furnace/": {
-"date": "2026-11-20",
-"hash": "9c88f7a198ab2797a111b8fa0c04c3866af30188"
+"date": "2026-12-01",
+"hash": "b3f49aa77c92d0efb5a44b738a66d446e9c42d69"
 },
 "/thornhill/heat-pump/": {
-"date": "2026-11-20",
-"hash": "f4c268e0a1ac0933a54092625bf633238db74cc9"
+"date": "2026-12-01",
+"hash": "6edbc990df45cabcc39930f4e06f524550610d7c"
 },
 "/thornhill/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "71d7c9bc85204a9152878102584242a5efc9c4a1"
+"date": "2026-12-01",
+"hash": "9f26adb29ec525ec68f2a64b5020d379e64aec7d"
 },
 "/thunder-bay/": {
-"date": "2026-11-20",
-"hash": "4899935757d253b5bf557607d2540e7d7b28314d"
+"date": "2026-12-01",
+"hash": "e611521205e3019c6eccaab90bdb00c803a88b72"
 },
 "/tillsonburg/": {
-"date": "2026-11-20",
-"hash": "fbfebeeb53ed046b7b4f0154c4547e1ec064c336"
+"date": "2026-12-01",
+"hash": "7d754a995630ae80d0fa2419ff673431053b8bc9"
 },
 "/timmins/": {
-"date": "2026-11-20",
-"hash": "34ca4c48f1d3381972b6ceb338f0ca1b6e206f02"
+"date": "2026-12-01",
+"hash": "0dd02c7d163e8ec38ffd9e28fb763458a79693ed"
 },
 "/timmins/furnace/": {
-"date": "2026-11-20",
-"hash": "723b3ecfb69d934c8381ac7d469da2df56ede0ca"
+"date": "2026-12-01",
+"hash": "d4ef7f680915e5bed03a679c529db683de69b65c"
 },
 "/timmins/heat-pump/": {
-"date": "2026-11-20",
-"hash": "2178cb287e20dce5616dcfdbc69d0ce4d3960222"
+"date": "2026-12-01",
+"hash": "0dbee4c30198fb01627907dab90e9b742e306ee8"
 },
 "/timmins/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "27f9556d85bff89c8a12feec38ccfdd23180f6ed"
+"date": "2026-12-01",
+"hash": "a1023c1fb22fb48249304c123427c3f0110d4984"
 },
 "/toronto/": {
-"date": "2026-11-20",
-"hash": "3051f23901910bbf62ff4e085294f2a5cb37fc5e"
+"date": "2026-12-01",
+"hash": "9c6496c0f7d32ca9e5404ff7f2666e3a24dc9f72"
 },
 "/toronto/ac-repair/": {
-"date": "2026-11-20",
-"hash": "b5a495c37a30289cdd7d7c488f6a8a8f98d8648c"
+"date": "2026-12-01",
+"hash": "e79e9e6a057b0a79e4561ffcf5c721633ff37f14"
 },
 "/toronto/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "a672ca055c45f7c60ca18665ab95e9184a0941ef"
+"date": "2026-12-01",
+"hash": "2eb450e12b6f158cce0500c7e6cc7f186e7b7c6e"
 },
 "/toronto/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "b0dd6cb1d36fd84aa7357268ae2d5c37f42a9b50"
+"date": "2026-12-01",
+"hash": "63e5ce9ee83f88fb47fac4c4253aff27f247e296"
 },
 "/toronto/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "7a55a1e89f7b92069814cf704a4b77852a43ae6d"
+"date": "2026-12-01",
+"hash": "8ebf209fe670b3c672834c4302199ea15883109f"
 },
 "/uxbridge/": {
-"date": "2026-11-20",
-"hash": "3c4543d5b6d4f387b9ec333841327f0e2b7c91de"
+"date": "2026-12-01",
+"hash": "3dec1a88ebad3d771d9ed0a60b2618c828d43f55"
 },
 "/vaughan/": {
-"date": "2026-11-20",
-"hash": "782034eda6abe43e817c0ab779cf1826399cfcfa"
+"date": "2026-12-01",
+"hash": "b705231ae0695b47fda3cb9814b8f6e2b0232678"
 },
 "/vaughan/ac-repair/": {
-"date": "2026-11-20",
-"hash": "d2e03a3e1f84ce720b4fae3fc3faaa1df7361d88"
+"date": "2026-12-01",
+"hash": "afc27445c957bef7f3b60928e173fcda4533adc6"
 },
 "/vaughan/furnace-repair/": {
-"date": "2026-11-20",
-"hash": "e8b6d642142cb7690ebcc8ed85f17794bd469404"
+"date": "2026-12-01",
+"hash": "97d69db702e82c0cdc90883052d4cdd97176c37b"
 },
 "/vaughan/heat-pump-installation/": {
-"date": "2026-11-20",
-"hash": "a1d2a6003d460ebb784bbf6aae6da4ffa17291cb"
+"date": "2026-12-01",
+"hash": "9840839e7c00f532e41bd643729475f454dffe47"
 },
 "/vaughan/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "906ea37d1e22254658f88bb188219857d6ec64c1"
+"date": "2026-12-01",
+"hash": "d6bc7e30af7ab819373227349c7d65c1d8f87152"
 },
 "/warranty/": {
 "date": "2026-11-20",
 "hash": "6700e203f0ba7ccc63dc26edf6264d025c25745d"
 },
 "/wasaga-beach/": {
-"date": "2026-11-20",
-"hash": "39ff69baeac7233760ef8763988e8944d0525886"
+"date": "2026-12-01",
+"hash": "aec6d5b4c000884032fbc91486ea06b7cd01db5d"
 },
 "/wasaga-beach/furnace/": {
-"date": "2026-11-20",
-"hash": "7d56a58d21698e35322047858cf42757d5c7ae28"
+"date": "2026-12-01",
+"hash": "fd45ac0c5d5e64633b594f118cdad7ee647d1a2f"
 },
 "/wasaga-beach/heat-pump/": {
-"date": "2026-11-20",
-"hash": "3e09db6e4966402bf23c7f40af19e839c55eb1b6"
+"date": "2026-12-01",
+"hash": "b2bc6adc119873a3e0e5885d8429f99c67941f06"
 },
 "/wasaga-beach/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "7083bd50584dfaa8fa5893d08977c188a656a51f"
+"date": "2026-12-01",
+"hash": "a57f8030c763cd215c36bd4a13045ba61fe66297"
 },
 "/water-heater/": {
-"date": "2026-11-20",
-"hash": "da23fc52f124575c88829d76c62a4b30e9da931c"
+"date": "2026-12-01",
+"hash": "00309325b48897545073646a445cefc2e3d95920"
 },
 "/water-heater/repair-maintenance/": {
-"date": "2026-11-20",
-"hash": "584ab88d6012e7dfd6513dcf09dee82909920cbe"
+"date": "2026-12-01",
+"hash": "800f7ce514e917b30aa386e5cbda1411985667a4"
 },
 "/welland/": {
-"date": "2026-11-20",
-"hash": "bd2ba8763e76dfa09108b990f1fa80b15959e713"
+"date": "2026-12-01",
+"hash": "fcb6596a873503fd07144ee9cc5ccd290f23fb8c"
 },
 "/whitby/": {
-"date": "2026-11-20",
-"hash": "37dea8153943def34bd17f30bc3c30e256e174db"
+"date": "2026-12-01",
+"hash": "9c20c48138355e6912efbb148433457fa371384d"
 },
 "/whitby/furnace/": {
-"date": "2026-11-20",
-"hash": "f155cad4fc294593c8419fa7ce8d8bee706db84c"
+"date": "2026-12-01",
+"hash": "9dde55394e09fa48bbb50b6e04bb42b17696b634"
 },
 "/whitby/heat-pump/": {
-"date": "2026-11-20",
-"hash": "8ebd02670394d8794ca80dc493f2bbb60ebdcc1e"
+"date": "2026-12-01",
+"hash": "c07576053feb87ebd49e85412b355a9cbee481ac"
 },
 "/whitby/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "4ca03bef1fb055502193a4ec16915bef6d674ae1"
+"date": "2026-12-01",
+"hash": "a85882fa573967eb5b150471083647d78c21c0a4"
 },
 "/windsor/": {
-"date": "2026-11-20",
-"hash": "33c54ed92ce666a4d6cc292262b85cd00f98f106"
+"date": "2026-12-01",
+"hash": "8617f68b03cbf6f77b90cb2effa9c26099b14b6b"
 },
 "/windsor/furnace/": {
-"date": "2026-11-20",
-"hash": "702929337dfc21c1b74993997b548618dc45c1c7"
+"date": "2026-12-01",
+"hash": "af18521f06cb09e28795988536c745881a5ce63b"
 },
 "/windsor/heat-pump/": {
-"date": "2026-11-20",
-"hash": "6a0ef7105bdc7c0b797e433eaa615b37f33b43ee"
+"date": "2026-12-01",
+"hash": "5a516bf2ca2150c886dacd839633c592903325a5"
 },
 "/windsor/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "ee8d73d62baa7179408b2f3c668c82951581984a"
+"date": "2026-12-01",
+"hash": "18e3d4a5291b951f9aa3caf27f8b23c95df68bcc"
 },
 "/woodbridge/": {
-"date": "2026-11-20",
-"hash": "dde176ce4b1cc98ca88e593bf9f8a6919069e520"
+"date": "2026-12-01",
+"hash": "0f50e9618c0b8ac6d28e66083f1418111d8d41de"
 },
 "/woodbridge/furnace/": {
-"date": "2026-11-20",
-"hash": "de67e38d56a35731150863e368cee527436fd98b"
+"date": "2026-12-01",
+"hash": "6ba9bebc01e8d92de11ac633fc1e65a061016c21"
 },
 "/woodbridge/heat-pump/": {
-"date": "2026-11-20",
-"hash": "249d2f351590514e0061b433cf263b858fea9b43"
+"date": "2026-12-01",
+"hash": "b5925a92fa91143d48117609688ce080249b061d"
 },
 "/woodbridge/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "f070ff15d5348a2e690354528b5e361b835e3142"
+"date": "2026-12-01",
+"hash": "c02cacc982762ea4d2740e809c614a3580358a57"
 },
 "/woodstock/": {
-"date": "2026-11-20",
-"hash": "c5358574bfa26d59b4f994cd69684d36f3a24e38"
+"date": "2026-12-01",
+"hash": "26efe7ec7d802e37dc509ea884859eda84902119"
 },
 "/woodstock/furnace/": {
-"date": "2026-11-20",
-"hash": "4d5ab1a064bc6b78516386ec3621402f4c0a474c"
+"date": "2026-12-01",
+"hash": "9c19b832511c2b09faca1243c4f74baf5cce3e95"
 },
 "/woodstock/heat-pump/": {
-"date": "2026-11-20",
-"hash": "df29a4a8f641cc850fb5554e35ff33cb0935fa00"
+"date": "2026-12-01",
+"hash": "e3ec9a6e9212e05e92f133549ac10aa0cf12e1e5"
 },
 "/woodstock/tankless-water-heater/": {
-"date": "2026-11-20",
-"hash": "8200d4ed18567c1d0abbd11e886b62832befba71"
+"date": "2026-12-01",
+"hash": "5d14237d02bf9b3131623596710bf12305dfdfe7"
 }
 }

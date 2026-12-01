@@ -40,7 +40,7 @@ PAGE = {
     {"url": "/ac/repair-maintenance/", "title": "AC repair in Thornhill", "text": "Frozen coils, weak airflow and condensers that trip the breaker."},
     {"url": "/services/hvac-repair-maintenance/", "title": "Tune-ups and airflow checks", "text": "Yearly maintenance that covers the filter, the blower and a static pressure reading."},
     {"url": "/heat-pump/hybrid-furnace-systems/", "title": "Hybrid heat pump systems", "text": "A cold-climate heat pump paired with your new furnace to cut gas use."},
-    {"url": "/services/humidifiers/", "title": "Whole-home humidifiers", "text": "Relief from dry winter air, static shocks and gaps in hardwood floors."},
+    {"url": "/ac/multi-zone-ductless-system/", "title": "Multi-zone ductless in Thornhill", "text": "Heating and cooling for heritage houses with little room for ducts."},
     {"url": "/services/emergency-hvac/", "title": "Emergency HVAC in Thornhill", "text": "Evenings, weekends and holidays when the heat or cooling quits."},
     {"url": "/heat-pump-rebates/", "title": "Heat pump rebates", "text": "Gas-heated homes may qualify for a smaller rebate. We file the paperwork."}]},
   {"type": "steps", "h2": "How a Thornhill HVAC technician scopes your replacement",
@@ -68,5 +68,5 @@ PAGE = {
   ("What will furnace installation in Thornhill cost with duct repairs?", "A high-efficiency furnace in Thornhill starts from $3,300 installed. Installed pricing depends on size and installation requirements, plus any duct repairs, and the quote is guaranteed in writing."),
   ("Can a Thornhill HVAC contractor work on a heritage home in Old Thornhill?", "Yes. In older houses with little room for ducts we often use ductless or multi-zone heat pumps, which need only small wall openings."),
   ("Is there emergency HVAC in Thornhill on both sides of Yonge?", "Yes. Our technicians answer after-hours emergency calls on the Vaughan and Markham sides alike, including weekends and holidays. Call 1-647-694-5845.")],
- "related": ["/services/hvac-installation-replacement/", "/furnace/repair-maintenance/", "/services/hvac-repair-maintenance/", "/furnace/high-efficiency/", "/ac/repair-maintenance/", "/services/humidifiers/"],
+ "related": ["/services/hvac-installation-replacement/", "/furnace/repair-maintenance/", "/services/hvac-repair-maintenance/", "/furnace/high-efficiency/", "/ac/repair-maintenance/", "/heat-pump/cold-climate/"],
 }

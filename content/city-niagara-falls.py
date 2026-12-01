@@ -17,7 +17,6 @@ PAGE = {
     {"url": "/heat-pump/cold-climate/", "title": "Heat pump installation in Niagara Falls", "text": "Summer cooling plus most of your winter heat from a single outdoor unit."},
     {"url": "/ac/", "title": "Central air conditioner replacement", "text": "Efficient central AC matched to your furnace and ductwork."},
     {"url": "/ac/ductless-mini-split/", "title": "Ductless for suites and older homes", "text": "Individual control for guest rooms, basement units and houses without ducts."},
-    {"url": "/services/hrv-erv/", "title": "ERV fresh air and humidity balance", "text": "Fresh air in, stale air out, with less moisture carried inside in summer."},
     {"url": "/services/hvac-repair-maintenance/", "title": "Spring and fall tune-ups", "text": "Spring and fall tune-ups that catch worn parts before peak season."},
     {"url": "/services/emergency-hvac/", "title": "Emergency HVAC in Niagara Falls", "text": "When cooling or heat fails after hours, on a weekend or a holiday."}]},
   {"type": "cost_guide", "h2": 'Niagara Falls cooling and heat pump prices', "lead": 'Humid summers put AC and heat pumps at the top of the list here. Starting prices below; your quote adds sizing and humidity control.', "keys": ['ac_repair', 'ac_install', 'heat_pump_ducted', 'ductless_single']},

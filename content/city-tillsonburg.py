@@ -15,7 +15,7 @@ PAGE = {
    "lead": "Most calls we get from Tillsonburg start with comfort, noise or not knowing what something will cost. Here's how we handle each.",
    "items": [
     {"problem": "The furnace roars every time it kicks on", "solution": "Older single-stage furnaces start at full blast. A two-stage, variable-speed model starts low and ramps up gently, so you hear much less of it."},
-    {"problem": "The thermostat has too many buttons and confusing menus", "solution": "We install a straightforward thermostat, set your schedule for you on install day and show you the two or three buttons you'll actually use."},
+    {"problem": "The thermostat has too many buttons and confusing menus", "solution": "When we put in your new system, we fit a straightforward thermostat with it, set your schedule for you on install day and show you the two or three buttons you'll actually use."},
     {"problem": "You were quoted one price and billed another", "solution": "Our quotes are guaranteed in writing for the agreed scope. Nothing shows up on the invoice that wasn't in the quote."},
     {"problem": "The bedroom is too warm at night and the living room too cool by day", "solution": "Usually that's a duct balance or thermostat location problem. We adjust airflow, and for stubborn rooms we add a quiet ductless head with its own remote."},
     {"problem": "Filters and service visits feel like one more chore", "solution": "A media filter cabinet holds a thicker filter that only needs changing a few times a year, and a yearly tune-up keeps the system and your warranty in good shape."},
@@ -68,5 +68,5 @@ PAGE = {
   ("Do you offer heat pump installation in Tillsonburg's adult lifestyle communities?", "Yes. We install heat pumps and furnaces in Hickory Hills and similar communities, and we'll check any community rules on where outdoor units can go."),
   ("How much upkeep does a new system need in a Tillsonburg home?", "One tune-up a year is enough for most homes, plus a filter change every few months. A yearly visit catches worn parts early and keeps your warranty in good standing."),
   ("What does a furnace or heat pump cost in Tillsonburg?", "High-efficiency furnaces start from $3,300 installed and cold-climate heat pumps from $5,500, before any rebate. Installed pricing depends on size and installation requirements, and the quote you sign is the price you pay, with no extras added on the day.")],
- "related": ["/furnace/high-efficiency/", "/heat-pump/hybrid-furnace-systems/", "/services/thermostats/", "/services/hvac-repair-maintenance/", "/warranty/", "/financing/"],
+ "related": ["/furnace/high-efficiency/", "/heat-pump/hybrid-furnace-systems/", "/heat-pump/cold-climate/", "/services/hvac-repair-maintenance/", "/warranty/", "/financing/"],
 }

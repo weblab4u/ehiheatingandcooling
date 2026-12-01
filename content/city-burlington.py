@@ -40,7 +40,6 @@ PAGE = {
     {"url": "/furnace/high-efficiency/", "title": "Furnace installation in Burlington", "text": "Lennox and Midea furnaces from 96% to 97% AFUE, two-stage and variable-speed."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Burlington", "text": "Ignition, blower and pressure switch faults, quoted in writing before any work."},
     {"url": "/ac/repair-maintenance/", "title": "AC repair in Burlington", "text": "Warm air, iced coils and leaks on central air that still has some life in it."},
-    {"url": "/services/thermostats/", "title": "Thermostats that manage the switchover", "text": "The controller that decides when the heat pump hands off to the furnace."},
     {"url": "/heat-pump-rebates/", "title": "Rebate help for gas-heated homes", "text": "Eligibility confirmed first, then pre-approval paperwork filed before install day."}]},
   {"type": "steps", "h2": "How a Burlington HVAC technician plans your heat pump switch",
    "lead": "Four steps, one written price and a clean house at the end.",
@@ -67,5 +66,5 @@ PAGE = {
   ("Will a heat pump install damage my finished basement?", "In most homes, no. We work from the furnace room, reuse the existing ducts and route lines through bulkheads or along joists, and we talk through any wall opening with you before we make it."),
   ("What rebate can a gas-heated Burlington home get for a heat pump?", "Through the Home Renovation Savings Program, a home heated by Enbridge gas commonly qualifies for up to $2,000 toward a qualifying cold-climate heat pump. We get pre-approval in place before installation, and since program terms can change, we confirm the current amount first."),
   ("Does your HVAC contractor in Burlington pull the permits?", "Yes, we look after the permits that apply to your job. Gas work is done by TSSA-certified technicians and electrical work is ESA-licensed.")],
- "related": ["/heat-pump/hybrid-furnace-systems/", "/heat-pump/central/", "/furnace/high-efficiency/", "/services/thermostats/", "/heat-pump-rebates/", "/financing/"],
+ "related": ["/heat-pump/hybrid-furnace-systems/", "/heat-pump/central/", "/furnace/high-efficiency/", "/heat-pump/electric-air-handler-systems/", "/heat-pump-rebates/", "/financing/"],
 }

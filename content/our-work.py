@@ -20,7 +20,6 @@ PAGE = {
     {"tag": "Ductless", "src": "/assets/img/work/midea-wall-head-cedar-cottage.webp", "pos": "50% 35%", "image": "Midea ductless wall head on a cedar wall at a cottage", "title": "Ductless heating and cooling for a cedar cottage", "meta": "Ontario · September 2026"},
     {"tag": "Ductless", "src": "/assets/img/work/midea-ductless-outdoor-stand.webp", "pos": "50% 60%", "image": "Midea ductless outdoor unit on a stand with tidy line set", "title": "Midea ductless outdoor unit with a tidy line set", "meta": "Ontario · July 2026"},
     {"tag": "Ductless", "src": "/assets/img/work/midea-wall-head-accent-wall.webp", "pos": "50% 50%", "image": "Midea ductless wall head on a dark accent wall", "title": "Midea wall head on a feature wall", "meta": "Ontario · September 2026"},
-    {"tag": "Thermostat", "src": "/assets/img/work/ecobee-smart-thermostat.webp", "pos": "50% 45%", "image": "ecobee smart thermostat installed by EHI", "title": "Smart thermostat set up for heat pump control", "meta": "Ontario · September 2026"},
   ]},
   {"type": "cta", "h2": "Want results like these in your home or business?", "text": "Free assessment, guaranteed quote, and every rebate you qualify for."},
   {"type": "reviews"},

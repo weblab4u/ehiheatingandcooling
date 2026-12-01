@@ -32,7 +32,7 @@ PAGE = {
              "Whether parts for your model are still easy to get",
              "Rebates and financing that change the math on replacing"]},
   {"type": "split", "photo": "in", "h2": "Furnace installation in Richmond Hill when everything hits 25 at once",
-   "html": "<p>Here's a pattern we run into a lot. The house went up around 1998. The furnace, the air conditioner, the water heater and the humidifier all went in that same year. Now they're all old, and each one is waiting for its turn to quit.</p>"
+   "html": "<p>Here's a pattern we run into a lot. The house went up around 1998. The furnace, the air conditioner and the water heater all went in that same year. Now they're all old, and each one is waiting for its turn to quit.</p>"
            "<p>You can replace them one emergency at a time. Or you can plan it. Planning lets you pick the season, compare options, get rebate pre-approval in place and spread the cost with financing. A furnace that dies in a January cold snap rarely leaves you that kind of choice.</p>"
            "<p>Homes up in Oak Ridges sit on the moraine, which runs a little colder and snowier than the city to the south, so we factor that into sizing. A planned replacement also opens doors a rushed one can't, like trading the old AC for a cold-climate heat pump that works alongside a new furnace.</p>"
            "<ul class=\"checklist\"><li>Furnace, coil and outdoor unit matched to work as one system</li><li>Fresh heat-loss sizing, since many original units were oversized</li><li>Permits, gas line checks and proper venting</li><li>Rebate pre-approval in place before install day</li></ul>"},

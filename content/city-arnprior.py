@@ -37,8 +37,7 @@ PAGE = {
    "h2": "Heat pump installation in Arnprior, with backup for the cold",
    "html": "<p>Arnprior has two kinds of homes. Older brick and frame houses in town often have small duct runs and a furnace that's been replaced once already. Newer subdivisions have bigger, tighter houses with builder equipment now reaching middle age. Both can take a cold-climate heat pump, but the plan for each is different.</p>"
            "<p>In a gas-heated home, the usual choice is a hybrid: a heat pump rated to -30°C heats the house most of the winter and cools it in summer, and the furnace takes over on the coldest Valley nights. On gas, the usual rebate is smaller, commonly up to $2,000 for an eligible heat pump.</p>"
-           "<p>Out in Braeside, McNab and Galetta, more homes run on propane, oil, wood or baseboards. A heat pump with an electric air handler or your existing furnace as backup fits there, and those homes can reach the higher rebate tier of up to $7,500. We file pre-approval before the work starts, since program rules can shift.</p>"
-           "<p>For commuters, a smart thermostat makes daily life easier: set the house to warm up before you pull into the driveway, and get an alert if something stops working while you're at the office.</p>"},
+           "<p>Out in Braeside, McNab and Galetta, more homes run on propane, oil, wood or baseboards. A heat pump with an electric air handler or your existing furnace as backup fits there, and those homes can reach the higher rebate tier of up to $7,500. We file pre-approval before the work starts, since program rules can shift.</p>"},
   {"type": "mosaic", "count": 5, "h2": "Our installs around Ontario",
    "lead": "These shots come from jobs we've done in other parts of Ontario. Look at the labelled wiring, the sealed line set openings and the clean furnace rooms."},
   {"type": "quote_split", "photo": "any",

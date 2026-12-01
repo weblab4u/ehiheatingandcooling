@@ -17,7 +17,6 @@ PAGE = {
     {"url": "/ac/multi-zone-ductless-system/", "title": "Multi-zone systems for the whole house", "text": "One outdoor unit, a quiet head in each main room."},
     {"url": "/heat-pump/cold-climate/", "title": "Heat pump installation in Elliot Lake", "text": "Cold-climate models that keep heating at -30°C."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in Elliot Lake", "text": "No heat or strange noises, with a written price before any work."},
-    {"url": "/services/thermostats/", "title": "Easy-to-read thermostats", "text": "Large, clear displays and simple schedules."},
     {"url": "/services/hvac-repair-maintenance/", "title": "Yearly maintenance visits", "text": "One check a year that keeps the system quiet and efficient."},
     {"url": "/heat-pump-rebates/", "title": "Rebates for electric-heated homes", "text": "Up to $7,500 for eligible electrically heated homes, paperwork included."}]},
   {"type": "cost_guide", "h2": 'Elliot Lake prices for simple, quiet heating', "lead": 'Retirees leaving baseboards for a heat pump ask about cost first. Starting prices below, with the higher rebate tier often applying.', "keys": ['ductless_single', 'heat_pump_ducted', 'furnace_install']},
@@ -57,5 +56,5 @@ PAGE = {
   ("Do I still need my baseboards after a heat pump goes in?", "We recommend keeping a few as backup. The heat pump does almost all the work, and the baseboards only come on during the coldest stretches."),
   ("How do I know the price won't change later?", "We give you a guaranteed final price for the agreed scope, in writing. Nothing gets added on install day unless you ask for a change and approve the price first."),
   ("Can you fix my furnace in Elliot Lake?", "Yes. We handle furnace repair in Elliot Lake. Our TSSA-certified gas technicians repair and service furnaces in Elliot Lake, and we show you the price before starting.")],
- "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/services/thermostats/", "/heat-pump-rebates/", "/services/hvac-repair-maintenance/"],
+ "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/furnace/repair-maintenance/", "/heat-pump-rebates/", "/services/hvac-repair-maintenance/"],
 }

@@ -17,7 +17,6 @@ PAGE = {
     {"url": "/ac/multi-zone-ductless-system/", "title": "Multi-zone ductless for bigger cottages", "text": "Several rooms, one outdoor unit, a control in each space."},
     {"url": "/heat-pump/cold-climate/", "title": "Cold-climate heat pumps for Muskoka", "text": "Units built to keep making heat down to -30°C."},
     {"url": "/heat-pump/electric-air-handler-systems/", "title": "Ducted heat pump with electric backup", "text": "An all-electric system for a winterized cottage with room for ducts."},
-    {"url": "/services/thermostats/", "title": "Remote temperature control", "text": "See and adjust the heat at the cottage from your phone."},
     {"url": "/water-heater/", "title": "Rinnai tankless for a busy cottage", "text": "Endless hot water for a full house at Thanksgiving, in a unit the size of a suitcase."},
     {"url": "/heat-pump-rebates/", "title": "Rebates for Gravenhurst cottage conversions", "text": "Up to $7,500 for eligible homes off natural gas, with pre-approval filed for you."}]},
   {"type": "cost_guide", "h2": 'What a four-season Muskoka cottage system starts at', "lead": 'Ductless and cold-climate heat pumps carry most Gravenhurst conversions. The rebate tier for homes off gas changes the final number a lot.', "keys": ['ductless_single', 'heat_pump_ducted', 'furnace_install']},
@@ -35,7 +34,7 @@ PAGE = {
   {"type": "split", "h2": "Getting a Gravenhurst cottage off propane and baseboards", "photo": "in", "reverse": False,
    "html": "<p>Most Gravenhurst cottages were heated for shoulder seasons, if at all. A propane wall furnace in the main room, a few baseboards in the bedrooms, maybe a wood stove. That's fine for Thanksgiving. It's expensive and patchy for a full winter.</p>"
            "<p>A cold-climate heat pump changes the math. It pulls heat from outdoor air even in deep cold and moves it inside, so it delivers far more heat than a baseboard for the same hydro. Going ductless means each indoor head connects through one small wall opening, a good match for cottages on piers or slabs with nowhere to hide ducts.</p>"
-           "<p>We usually keep the propane unit or baseboards in place as backup. That matters most when the house still sits empty for a few weeks. If the heat pump stops, the backup holds the line, and a connected thermostat lets you see it happen from the city.</p>"
+           "<p>We usually keep the propane unit or baseboards in place as backup. That matters most when the house still sits empty for a few weeks. If the heat pump stops, the backup holds the line until someone can get there.</p>"
            "<ul class=\"checklist\"><li>Higher rebate tier for homes heated by propane, electricity, oil or wood</li><li>Indoor heads sized room by room from a heat-loss calculation</li><li>Backup heat left in place for the coldest nights and the empty weeks</li></ul>"},
   {"type": "mosaic", "count": 5, "h2": "Ductless systems and outdoor stands from recent jobs",
    "lead": "Photos from our recent installs in other parts of Ontario. The brackets, line covers and indoor heads you see are what a Gravenhurst conversion gets."},
@@ -52,8 +51,8 @@ PAGE = {
   ("Can a ductless heat pump be the main heat for a Gravenhurst cottage?", "Yes, in a cottage that's insulated for winter and sized from a heat-loss calculation. We keep a backup source in place for the coldest nights and for any stretch when nobody's there to notice a problem."),
   ("Do I need to insulate the cottage before installing a heat pump?", "Usually some, yes. A cottage with an open crawlspace or thin walls loses heat faster than any reasonable system can replace it, so we point out the upgrades that matter most before we size the equipment."),
   ("How much rebate can a propane-heated cottage in Muskoka get?", "A cottage heated by propane falls in the higher bracket of the Home Renovation Savings Program, worth up to $7,500 depending on heat pump size. Confirm eligibility before installation, as the rules can change."),
-  ("What keeps the pipes safe if the heat pump stops while I'm away?", "Backup heat and an alert. We leave your propane unit or baseboards ready to take over, and a Wi-Fi thermostat can warn you when the indoor temperature drops."),
+  ("What keeps the pipes safe if the heat pump stops while I'm away?", "Backup heat. We leave your propane unit or baseboards in place and ready to take over, so a heat pump fault on a cold night doesn't leave the pipes unprotected."),
   ("My Gravenhurst lot is mostly rock. Where can the outdoor unit sit?", "Wherever it can sit high, drain well and dodge the roof's snow load. On Shield rock that usually means pinning a stand to the granite or hanging the unit on the wall, and we choose the spot together on the site visit."),
   ("Are you an HVAC company in Gravenhurst?", "Not in town. We work out of Stouffville, and Gravenhurst and the lakes nearby are part of our regular service area, with visits and installs set up in advance around your plans.")],
- "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/heat-pump-rebates/", "/services/thermostats/", "/water-heater/"],
+ "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/heat-pump-rebates/", "/heat-pump/electric-air-handler-systems/", "/water-heater/"],
 }

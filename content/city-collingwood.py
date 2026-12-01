@@ -1,12 +1,12 @@
 PAGE = {
  "url": "/collingwood/", "city": "collingwood", "layout": "F", "priority": "0.7",
  "title": "HVAC Collingwood | Chalet & Second-Home Heat Pumps",
- "description": "Collingwood HVAC for chalets, condos and second homes: ductless heat pumps, remote thermostats and freeze protection while you're away. Get a free quote.",
+ "description": "Collingwood HVAC for chalets, condos and second homes: ductless heat pumps, backup heat and freeze protection while you're away. Get a free quote.",
  "eyebrow": "Collingwood · Southern Georgian Bay",
  "h1": "HVAC Contractor in Collingwood, Ontario",
  "tagline": "Collingwood Heating and Cooling for Chalets, Condos and Second Homes",
- "intro": "<p>If your place near Blue Mountain sits empty half the week, HVAC in Collingwood has two jobs: keep it safe while you're gone and comfortable the minute you walk in. We install ductless cold-climate heat pumps, Wi-Fi thermostats you can manage from your phone, and backup heat that guards against a frozen pipe. Every job gets a guaranteed written price.</p>",
- "hero_points": ["Phone-controlled thermostats for places you're not always at", "Ductless heat pumps for chalets, condos and ski properties",
+ "intro": "<p>If your place near Blue Mountain sits empty half the week, HVAC in Collingwood has two jobs: keep it safe while you're gone and comfortable when you're there. We install ductless cold-climate heat pumps that heat and cool, plus backup heat that guards against a frozen pipe. Every job gets a guaranteed written price.</p>",
+ "hero_points": ["Ductless heat pumps for chalets, condos and ski properties", "Outdoor units raised above the snow and out from under the eaves",
                  "Backup heat planned so a cold snap can't freeze the pipes", "One firm quote, with financing from 0% on approved credit"],
  "hero_stats": [("EPCOR", "Collingwood's hydro utility"), ("-30°C", "Rated low for our heat pumps"), ("Up to $7,500", "Heat pump rebate, eligible homes"), ("12 years", "Parts and labour on select systems")],
  "form_h3": "Price heating for my Collingwood place",
@@ -14,25 +14,20 @@ PAGE = {
  "blocks": [
   {"type": "split", "h2": "HVAC services in Collingwood for a place you're not always at",
    "html": "<p>A second home has a different risk than the house you live in. When the heat fails at home, you notice in an hour. When it fails at the chalet on a Tuesday in February, nobody notices until the weekend, and by then a pipe may have burst.</p>"
-           "<p>So we plan these systems around absence. A cold-climate heat pump carries the heating, a second source stands ready in case it stops, and a Wi-Fi thermostat lets you see the indoor temperature from Toronto. Many of these thermostats can also warn you when the temperature drops or the connection goes quiet, which often means the power is out.</p>"
-           "<p>Then there's the weekend crowd. A chalet full of skiers drying boots and jackets puts a lot of moisture in the air, and it shows up as foggy windows and frost on the glass. An HRV or ERV swaps that damp air for fresh air without throwing away your heat.</p>"
-           "<ul class=\"checklist\"><li>Heat pump plus backup heat, so one failure doesn't freeze the place</li><li>Wi-Fi thermostat set up and tested before we leave</li><li>Away and arrival settings you can change from your phone</li><li>Outdoor unit raised above the snow and out from under the eaves</li></ul>",
+           "<p>So we plan these systems around absence. A cold-climate heat pump carries the heating, and a second source stands ready in case it stops. If one fails on a quiet Tuesday, the other keeps the place above freezing until you or someone you trust can get there.</p>"
+           "<ul class=\"checklist\"><li>Heat pump plus backup heat, so one failure doesn't freeze the place</li><li>A safe away temperature set on the system before we leave</li><li>Outdoor unit raised above the snow and out from under the eaves</li></ul>",
    "photo": "in", "reverse": False},
   {"type": "problems", "h2": "Second-home problems a Collingwood HVAC technician sorts out",
    "lead": "Most of these come from a place that's empty part of the time, or packed with people the rest of it.",
    "items": [
-    {"problem": "You drive up Friday night and the chalet is 10°C inside", "solution": "Holding a low away temperature saves money, but warming a cold building takes hours. A Wi-Fi thermostat lets you start the heat from the city in the afternoon, so the place is comfortable by the time you get off the highway."},
-    {"problem": "You have no way of knowing if the heat quit mid-week", "solution": "A connected thermostat shows you the indoor temperature any time, and many can send an alert when it falls below a set point. We set it up, test it with you and leave the app working before we go."},
+    {"problem": "The heat could quit mid-week with nobody there to notice", "solution": "That's why we don't leave a second home on one heat source. If the heat pump stops, the furnace or baseboards take over, so a single failure doesn't turn into a burst pipe."},
     {"problem": "Electric baseboards run all winter just to keep the pipes safe", "solution": "A ductless cold-climate heat pump does the same job for much less power, and the baseboards can stay as backup. An electrically heated chalet can land in the top rebate bracket, worth as much as $7,500."},
-    {"problem": "The windows fog up after a day on the hills", "solution": "Wet gear, hot showers and a full house add a lot of moisture. An HRV or ERV trades that soggy indoor air for dry outdoor air and recovers much of the warmth on the way out."},
     {"problem": "Your condo board has rules about outdoor units", "solution": "We work out a spot, a mounting method and a noise level the board can accept, then help you put the approval request together before the install is booked."},
     {"problem": "Summer guests complain the loft is too hot to sleep in", "solution": "Heat rises into lofts and upper bedrooms. A ductless head up there cools and dries the air on humid July nights, and it heats the same room in winter."}]},
   {"type": "svc_links", "h2": "Services for chalet and condo owners in Collingwood",
    "lead": "Choose the one that fits your property. Each page explains the equipment, the costs and what install day looks like.",
    "items": [
     {"url": "/ac/ductless-mini-split/", "title": "Ductless heat pumps for Collingwood chalets", "text": "Wall-mounted heads that heat in ski season and cool in summer."},
-    {"url": "/services/thermostats/", "title": "Wi-Fi thermostats for second homes", "text": "Check the temperature and change the settings from wherever you are."},
-    {"url": "/services/hrv-erv/", "title": "Fresh-air HRVs and ERVs for chalets", "text": "Fresh air and less window condensation when the place is full."},
     {"url": "/ac/multi-zone-ductless-system/", "title": "Multi-zone systems for larger properties", "text": "One outdoor unit running heads in the bedrooms, loft and great room."},
     {"url": "/heat-pump/cold-climate/", "title": "Heat pump installation in Collingwood homes and chalets", "text": "Cold-climate EVOX G3 and Kepler systems, sized to your building rather than a rule of thumb."},
     {"url": "/heat-pump/repair-maintenance/", "title": "Heat pump service before ski season", "text": "Defrost, drainage and controls checked before the first big storm."},
@@ -44,8 +39,6 @@ PAGE = {
     ["Cold-climate ducted heat pump", "Chalets and homes with existing ductwork", "From $5,500"],
     ["Single-zone ductless heat pump", "A loft, a bunk room or a small condo", "Quote"],
     ["Multi-zone ductless system", "Baseboard-heated chalets with several rooms", "Quote"],
-    ["Wi-Fi thermostat setup", "Watching the temperature while you're away", "Quote"],
-    ["HRV or ERV", "Foggy windows and stale air in a busy chalet", "Quote"],
     ["High-efficiency gas furnace", "Backup heat or a straight furnace swap", "From $3,300"]],
    "note": "Installed pricing depends on size and installation requirements, and your guaranteed quote covers the agreed scope with no extras. Cold-climate heat pumps may qualify for up to $7,500 through the Home Renovation Savings Program when the home is heated by electricity, oil, propane or wood, and a smaller amount for Enbridge gas-heated homes. We confirm eligibility with you before installation because the program's terms can change. Payment plans include 0% interest for 3, 6 or 9 months and open loans starting at 2.99% OAC."},
   {"type": "mosaic", "count": 4, "h2": "Ductless heads and outdoor units from our installs",
@@ -54,13 +47,12 @@ PAGE = {
   {"type": "neighbourhoods", "h2": "Collingwood and Blue Mountains areas we serve",
    "lead": "From the harbour to the hills, we book visits and installs on dates that work around your stays. That includes:"},
   {"type": "cta", "h2": "Heading up for the season soon?",
-   "text": "Book before the snow flies and your place will be warm, watched and ready when you arrive."}],
+   "text": "Book before the snow flies and your place will be warm, protected and ready when you arrive."}],
  "faqs": [
-  ("How do I keep my Collingwood chalet from freezing when I'm not there?", "Use a heat pump with a second heat source as backup, set a safe away temperature, and add a Wi-Fi thermostat that lets you check the place from your phone. We set up all three and test the alerts with you before we leave."),
+  ("How do I keep my Collingwood chalet from freezing when I'm not there?", "Use a heat pump with a second heat source as backup, and set a safe away temperature. We plan the backup heat and set the away temperature with you as part of the install."),
   ("What temperature should an empty chalet be kept at in winter?", "Most owners hold somewhere in the low to mid teens Celsius, which protects the plumbing without heating an empty building to full comfort. Check your insurer's requirements too, since some policies set conditions for vacant homes."),
   ("Can I put a ductless heat pump in a Collingwood condo?", "Often, yes, once the condo board approves where the outdoor unit goes. We help you prepare that request with the unit size, mounting method and noise rating."),
-  ("Do Collingwood HVAC companies install HRVs for chalets?", "We do. An HRV or ERV clears out damp air from wet gear and busy weekends and brings in fresh air, which cuts down on foggy windows and musty smells."),
   ("Is a vacation property eligible for the heat pump rebate?", "Eligibility depends on the Home Renovation Savings Program's rules for the property, including how it's heated and how it's used. We check the current terms with you before installation, since they can change."),
   ("Do you work in Thornbury and the Blue Mountains too?", "Yes. Along with Collingwood itself we take on work in Thornbury, Craigleith and across the Town of The Blue Mountains, booked from our Stouffville office.")],
- "related": ["/ac/ductless-mini-split/", "/services/thermostats/", "/services/hrv-erv/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/heat-pump-rebates/"],
+ "related": ["/ac/ductless-mini-split/", "/ac/multi-zone-ductless-system/", "/heat-pump/cold-climate/", "/heat-pump/repair-maintenance/", "/heat-pump-rebates/"],
 }

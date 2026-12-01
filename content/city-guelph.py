@@ -23,7 +23,7 @@ PAGE = {
     {"icon": "leaf", "title": "Cutting gas without giving it up", "text": "A hybrid system lets a heat pump carry the mild months and hands off to a high-efficiency furnace on the coldest nights. You burn far less gas and keep a familiar backup."},
     {"icon": "heatpump", "title": "Going fully electric", "text": "A cold-climate heat pump paired with an electric air handler removes the gas furnace entirely. We check your panel and plan the 240V circuits before you commit."},
     {"icon": "house", "title": "Family houses from the 1970s and 1980s", "text": "Original ducts, an aging AC and a furnace near retirement make these houses a natural fit for a heat pump that replaces the AC and most of the heating."},
-    {"icon": "dollar", "title": "Owners of student rentals", "text": "Near the university, owners want low running costs and fewer breakdowns. We price durable equipment and smart thermostats that keep settings in a sensible range."}]},
+    {"icon": "dollar", "title": "Owners of student rentals", "text": "Near the university, owners want low running costs and fewer breakdowns. We price durable equipment and show the running cost before they commit."}]},
   {"type": "problems", "h2": "Efficiency problems an HVAC technician in Guelph can solve",
    "lead": "These usually start as nagging doubts about bills or comfort. Each one has a measurable answer.",
    "items": [
@@ -33,7 +33,7 @@ PAGE = {
     {"problem": "The south-end house is fairly new but the bills aren't low", "solution": "Builder equipment is often single-stage and sized by rule of thumb. We check sizing with a heat-loss calculation and look at two-stage or inverter equipment that runs longer at lower output."},
     {"problem": "Upper rooms in a downtown stone house overheat each summer", "solution": "Older stone homes often have little or no ductwork upstairs. A ductless heat pump cools those rooms in July and covers a good share of the heating in spring and fall."},
     {"problem": "Someone told you heat pumps quit in real cold", "solution": "Older models did lose output fast as it got colder. Today's cold-climate units like the Midea EVOX G3 are rated to heat down to -30°C and keep strong capacity at -15°C."},
-    {"problem": "Your hydro bill is on time-of-use rates and you wonder when the heat pump will run", "solution": "It runs when the house needs heat, which in winter means a lot of overnight and early-morning hours when rates are lowest. A smart thermostat can hold a slightly lower setting through the afternoon peak and recover before dinner. Ontario utilities also offer other rate plans, and we'll look at which one suits a heat pump household before you commit to one."}]},
+    {"problem": "Your hydro bill is on time-of-use rates and you wonder when the heat pump will run", "solution": "It runs when the house needs heat, which in winter means a lot of overnight and early-morning hours when rates are lowest. We can set the thermostat to hold a slightly lower setting through the afternoon peak and recover before dinner. Ontario utilities also offer other rate plans, and we'll look at which one suits a heat pump household before you commit to one."}]},
   {"type": "cost_guide", "h2": "Guelph installed prices before rebates and running costs",
    "lead": "Efficiency math needs three numbers: the installed price, the rebate and the running cost. This table covers the first one. The quote adds the other two for your house.",
    "keys": ["heat_pump_ducted", "furnace_install", "ac_install", "ductless_single", "furnace_repair"]},
@@ -58,7 +58,6 @@ PAGE = {
    "form_h3": "Start my Guelph quote",
    "html": "<p>An efficiency upgrade should pay its way. Bring your numbers and we'll bring ours: an installed price that won't change, the rebate you're likely to qualify for, and an honest estimate of what you'll spend on gas and hydro afterward. Installed pricing depends on size and installation requirements.</p>"
            "<ul class=\"checklist\"><li>Hybrid and all-electric options compared</li>"
-           "<li>Smart thermostats that may earn a $100 rebate</li>"
            "<li>0% financing for 3, 6 or 9 months OAC</li>"
            "<li>Up to 12 years parts and labour on select systems</li></ul>"},
   {"type": "reviews"}],
@@ -70,5 +69,5 @@ PAGE = {
   ("Can you put heat pumps in Guelph student rentals?", "Yes. Ducted or ductless heat pumps suit many rental houses, and we sort out access with your tenants once you give the go-ahead."),
   ("Is furnace installation in Guelph still worth it?", "For some homes, yes. If your ducts or panel make a heat pump costly, a 96% to 97% AFUE two-stage furnace from $3,300 installed is a solid upgrade, and a heat pump can be added later."),
   ("How much does a heat pump cost in Guelph before the rebate?", "A ducted cold-climate heat pump in Guelph starts from $5,500 installed. An Enbridge gas-heated home commonly qualifies for up to $2,000 back, and an electric, oil or propane home for up to $7,500. Installed pricing depends on size and installation requirements, and the quote you sign is guaranteed.")],
- "related": ["/heat-pump/hybrid-furnace-systems/", "/heat-pump/electric-air-handler-systems/", "/heat-pump/cold-climate/", "/heat-pump-rebates/", "/services/thermostats/", "/financing/"],
+ "related": ["/heat-pump/hybrid-furnace-systems/", "/heat-pump/electric-air-handler-systems/", "/heat-pump/cold-climate/", "/heat-pump-rebates/", "/furnace/high-efficiency/", "/financing/"],
 }

@@ -35,11 +35,9 @@ PAGE = {
    "items": [
     {"url": "/furnace/high-efficiency/", "title": "Furnace installation in North York", "text": "Two-stage, variable-speed furnaces sized from a load calculation for new and older homes."},
     {"url": "/heat-pump/central/", "title": "Heat pump installation in North York", "text": "Ducted cold-climate heat pumps from 2 to 5 tons that heat and cool."},
-    {"url": "/services/thermostats/", "title": "Zoning and smart thermostats", "text": "Controls placed where they read true room temperatures, not a sunny hallway."},
     {"url": "/ac/multi-zone-ductless-system/", "title": "Multi-zone ductless for lofts and lower levels", "text": "One outdoor unit serving several rooms the main system can't reach."},
     {"url": "/ac/repair-maintenance/", "title": "AC repair in North York", "text": "Short cycling, frozen coils and units that lose ground in a heat wave."},
     {"url": "/furnace/repair-maintenance/", "title": "Furnace repair in North York", "text": "Ignition, inducer and blower faults diagnosed on the first visit, with a written price."},
-    {"url": "/services/hrv-erv/", "title": "HRV and ERV fresh air", "text": "Balanced ventilation for tight new homes that trap moisture and cooking smells."},
     {"url": "/services/emergency-hvac/", "title": "Emergency HVAC in North York", "text": "Help evenings, weekends and holidays when heating or cooling stops."}]},
   {"type": "table", "h2": "North York HVAC cost guide for rebuilds and replacements",
    "lead": "Starting prices for common systems. The real number comes once we've run the load calculation on your home.",
@@ -50,7 +48,6 @@ PAGE = {
     ["Zoned variable-speed system", "Custom homes with three or more levels", "Quote"],
     ["Two separate systems", "Rebuilds where one system can't serve every floor", "Quote"],
     ["Multi-zone ductless", "Lofts, lower levels and additions", "Quote"],
-    ["HRV or ERV", "Tight new homes that need fresh air", "Quote"],
     ["Rinnai tankless water heater", "Large homes with several bathrooms", "From $3,300"]],
    "note": "What you pay installed depends on size and installation requirements, and each written quote is guaranteed. Cold-climate heat pumps may qualify for the Home Renovation Savings Program: up to $7,500 for homes heated by electricity, oil, propane or wood, and a smaller amount, commonly up to $2,000, for Enbridge gas-heated homes. Program rules shift from time to time, so check eligibility before the install. Financing runs at 0% for 3, 6 or 9 months, or open loans from 2.99% OAC."},
   {"type": "mosaic", "count": 4, "h2": "Mechanical rooms and outdoor units we've finished lately",
@@ -67,5 +64,5 @@ PAGE = {
   ("When does a North York rebuild need two systems instead of one?", "When the load calculation shows one system can't move enough air to every floor without oversized ducts or noisy airflow. Many large rebuilds use two systems, or one zoned system plus ductless for the hardest rooms."),
   ("What do HVAC services in North York cost for a furnace replacement?", "A high-efficiency furnace runs from $3,300 installed, and a cold-climate heat pump from $5,500. Final pricing depends on size and installation requirements, and your written quote is guaranteed."),
   ("Can an HVAC contractor in North York help before my rebuild is finished?", "Yes. Bringing us in at the drawing stage lets us plan duct routes, the mechanical room and panel capacity before the walls close up.")],
- "related": ["/heat-pump/central/", "/ac/multi-zone-ductless-system/", "/services/thermostats/", "/furnace/high-efficiency/", "/services/hrv-erv/", "/services/hvac-installation-replacement/"],
+ "related": ["/heat-pump/central/", "/ac/multi-zone-ductless-system/", "/furnace/high-efficiency/", "/furnace/repair-maintenance/", "/ac/repair-maintenance/", "/services/hvac-installation-replacement/"],
 }
