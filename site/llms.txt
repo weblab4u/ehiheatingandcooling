@@ -14,7 +14,7 @@
 
 ## Services and brands
 
-- [All HVAC Services](https://efficienthomeimprovements.ca/services/): Every heating, cooling, water heating and air quality service we offer across Ontario.
+- [All HVAC Services](https://efficienthomeimprovements.ca/services/): Every heating, cooling and water heating service we offer across Ontario.
 - [HVAC Installation & Replacement](https://efficienthomeimprovements.ca/services/hvac-installation-replacement/): Full system replacements: furnace, AC, heat pump or all three, sized right and installed in a day.
 - [HVAC Repair & Maintenance](https://efficienthomeimprovements.ca/services/hvac-repair-maintenance/): Diagnosis, honest repair quotes and tune-ups that keep your system out of trouble.
 - [Emergency HVAC Service](https://efficienthomeimprovements.ca/services/emergency-hvac/): No heat or no cooling? Same-day emergency furnace and AC repair across Ontario.
@@ -35,9 +35,6 @@
 - [Multi-Zone Ductless Systems](https://efficienthomeimprovements.ca/ac/multi-zone-ductless-system/): One outdoor unit, up to five indoor heads, each room on its own thermostat.
 - [Tankless Water Heater Installation](https://efficienthomeimprovements.ca/water-heater/): Rinnai condensing tankless water heaters, endless hot water from $3,300.
 - [Tankless Water Heater Repair](https://efficienthomeimprovements.ca/water-heater/repair-maintenance/): Rinnai and other tankless repair, descaling flush and maintenance.
-- [Humidifiers](https://efficienthomeimprovements.ca/services/humidifiers/): Whole-home furnace humidifiers to fix dry winter air, static and cracked trim.
-- [HRV & ERV Systems](https://efficienthomeimprovements.ca/services/hrv-erv/): Fresh air ventilation for tight homes: installation, repair and cleaning.
-- [Thermostats](https://efficienthomeimprovements.ca/services/thermostats/): Smart and heat-pump-ready thermostat installation and replacement.
 - [Midea Heat Pumps](https://efficienthomeimprovements.ca/brands/midea/heat-pumps/): Midea EVOX G3 and Extreme Hyper Heat cold-climate heat pumps, 2 to 5 ton.
 - [Midea Furnaces & Air Handlers](https://efficienthomeimprovements.ca/brands/midea/furnaces/): Midea MGH96 furnaces and EVOX G3 electric air handlers.
 - [Midea Ductless Mini-Splits](https://efficienthomeimprovements.ca/brands/midea/ductless-mini-splits/): Midea Hyper Heat single-zone and multi-zone ductless systems.
