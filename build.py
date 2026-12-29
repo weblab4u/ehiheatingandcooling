@@ -1917,7 +1917,7 @@ def main():
         if pg.get("city"):
             CITY_PAGES.add(pg["url"])
             REG.setdefault(pg["url"], (f'HVAC {CITY_BY_SLUG[pg["city"]]["name"]}', f'HVAC services, repairs and installs in {CITY_BY_SLUG[pg["city"]]["name"]}.'))
-    photo_usage = allocate_galleries([pg for pg in pages if not pg.get("city")])   # city pages never shift the service galleries
+    photo_usage = allocate_galleries([pg for pg in pages if not pg.get("city") and "reviewed" not in pg])   # city pages and scheduled blog posts never shift the service galleries
     city_usage = allocate_city_photos(pages)
     write_image_slots(pages)
     urls = []
