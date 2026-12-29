@@ -49,12 +49,12 @@ POSTS = [
 BLOG = {
  "url": "/blog/",
  "title": "Heating and Cooling Guides for Ontario Homes | HVAC Blog",
- "description": "Guides on heat pumps, furnaces, AC, rebates and water heaters written for Ontario homes by licensed HVAC technicians. Practical, local and current.",
+ "description": "Practical guides on heat pumps, furnaces, AC, rebates and water heaters for Ontario homes, with local costs, rules and winter advice. Kept up to date.",
  "priority": "0.5",
  "eyebrow": "Blog",
  "h1": "Heating and Cooling Guides for Ontario Homes",
- "intro": "<p>Rebate rules change, equipment changes, and Ontario winters don't get any shorter. Our blog keeps you current on what matters for your home, written by the people who do the installs. Start with the latest guides below. More are on the way.</p>",
- "hero_points": ["Written by licensed EHI technicians", "Ontario-specific: rebates, utilities, climate", "No recycled generic advice", "New guides added regularly"],
+ "intro": "<p>Rebate rules change, equipment changes, and Ontario winters don't get any shorter. Our blog keeps you current on what matters for your home. Start with the latest guides below. More are on the way.</p>",
+ "hero_points": ["Practical guides for Ontario homes", "Ontario-specific: rebates, utilities, climate", "No recycled generic advice", "New guides added regularly"],
  "hero_image": "Midea ductless head above a window in a bright bedroom, installed by EHI", "hero_img": "/assets/img/work/midea-wall-head-bright-room.webp", "hero_img_fit": "cover", "hero_img_pos": "50% 28%", "hero_img_credit": "EHI install",
  "blocks": [
   {"type": "blog_index", "h2": "Guides and recent posts", "planned": POSTS},
