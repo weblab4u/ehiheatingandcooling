@@ -25,7 +25,15 @@ LOCAL_PROFILES = {
                  "street": "6 Gene's Landing", "city": "Whitchurch-Stouffville", "postal": "L4A 1N6",
                  "lat": "44.0455063", "lng": "-79.2760082", "cid": "10345994007157006383",
                  "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2867.8329390961503!2d-79.27600819999999!3d44.04550629999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d52fd37fb8102b%3A0x8f945abbece9e02f!2sEHI%20Heating%20and%20Cooling%20stouffville!5e0!3m2!1sen!2sca!4v1794803804407!5m2!1sen!2sca"},
+ "ottawa": {"name": "EHI Heating and Cooling Ottawa", "phone": "1-343-809-8353", "tel": "+13438098353", "label": "Riverside South",
+            "street": "1515 Earl Armstrong Rd", "city": "Ottawa", "postal": "K1X 1E5",
+            "lat": "45.280882", "lng": "-75.6696844", "cid": "6033263897235718789", "review_badge": True,
+            "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2806.5!2d-75.6696844!3d45.280882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ccde372a7fb7a91%3A0x53ba758c86ec8285!2sEHI%20Heating%20and%20Cooling%20Ottawa!5e0!3m2!1sen!2sca!4v1798542000000!5m2!1sen!2sca"},
 }
+# Public review counts, checked December 29, 2026: (platform, listing, rating out of 5, reviews). Feeds the combined
+# "190+ reviews" line in the hero of pages whose profile has "review_badge". Real counts only; update when they change.
+REVIEW_COUNTS = [("Google", "EHI Heating And Cooling, Bloomington Rd", 4.6, 94), ("Google", "EHI Heating and Cooling Ottawa", 5.0, 2),
+                 ("HomeStars", "Efficient Home Comfort", 4.6, 94)]
 GBP_RATING = ("4.5", "87")
 # Licensing and guarantee: shown site-wide once EHI supplies them. Leave empty to hide.
 TSSA_NUMBER = ""          # e.g. "FSR0001234567"
@@ -679,10 +687,22 @@ def google_g():
             '<path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.8-6C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6z"/>'
             '<path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.6-4.2-13.5-10l-7.8 6C6.6 42.6 14.6 48 24 48z"/></svg>')
 
+def has_review_badge(page):
+    return bool((LOCAL_PROFILES.get((page or {}).get("city") or (page or {}).get("city_service")) or {}).get("review_badge"))
+
+def hero_reviews(page):
+    """Combined review count from REVIEW_COUNTS, rounded down to the nearest ten, for the hero."""
+    if not has_review_badge(page): return ""
+    total = sum(r[3] for r in REVIEW_COUNTS); avg = f"{sum(r[2] * r[3] for r in REVIEW_COUNTS) / total:.1f}"
+    names = " and ".join(dict.fromkeys(r[0] for r in REVIEW_COUNTS))
+    return (f'<a class="hero-reviews" href="#reviews"><span class="stars" aria-hidden="true">{icon("star")*5}</span>'
+            f'<span class="hr-txt"><strong>{total // 10 * 10}+ reviews</strong> <span>{avg} average on {names}</span></span></a>')
+
 def reviews_block(page=None):
     """Google rating panel plus real reviews from data/reviews.json (never placeholder text).
     On a city page, reviews that name that city or a nearby one come first."""
     rating, count = GBP_RATING if GBP_RATING else ("", "")
+    if has_review_badge(page): rating = str(REVIEW_COUNTS[0][2])      # same checked figure as the hero line
     stars = icon("star") * 5
     panel = (f'<div class="g-panel">{google_g()}<div class="g-score"><strong>{rating}</strong><span class="stars" aria-hidden="true">{stars}</span>'
              f'<span class="g-count">Google rating from verified customers</span></div>'
@@ -697,7 +717,8 @@ def reviews_block(page=None):
     grid = (f'<div class="rv-carousel" data-carousel><button class="rv-nav prev" type="button" aria-label="Previous reviews">{icon("arrow")}</button>'
             f'<div class="rv-track" tabindex="0">{cards}</div><button class="rv-nav next" type="button" aria-label="Next reviews">{icon("arrow")}</button></div>') if cards else ""
     h = f'What {esc(CITY_BY_SLUG[page["city"]]["name"])} homeowners can expect: our customers in their own words' if page and page.get("city") else "What our customers say"
-    return (f'<section class="sec reviews-sec"><div class="wrap"><h2>{h}</h2>'
+    rid = ' id="reviews"' if has_review_badge(page) else ""
+    return (f'<section class="sec reviews-sec"{rid}><div class="wrap"><h2>{h}</h2>'
             f'<p class="lead">Rated {rating} on Google and voted Best Company 2019, 2020 and 2021 on HomeStars.</p>{panel}{grid}'
             f'<p><a class="more" href="{GBP_REVIEWS_URL}" target="_blank" rel="noopener">See all our Google reviews{icon("arrow")}</a></p></div></section>')
 
@@ -1017,7 +1038,7 @@ def hero(page):
     if page.get("hero_mid"): cls += " hero-mid"      # image centred against the copy instead of pinned to the top
     if page.get("hero_center"): cls += " hero-center"; right = ""      # centred copy, no image or form beside it
     return f'''<section class="hero {cls}"><div class="wrap hero-grid">
-  <div class="hero-copy">{eyebrow}<h1>{page["h1"]}</h1>{f'<p class="tagline">{page["tagline"]}</p>' if page.get("tagline") else ""}{page["intro"]}
+  <div class="hero-copy">{eyebrow}<h1>{page["h1"]}</h1>{f'<p class="tagline">{page["tagline"]}</p>' if page.get("tagline") else ""}{hero_reviews(page)}{page["intro"]}
     {f'<ul class="hero-points">{pts}</ul>' if pts else ""}{cta_buttons(page.get("cta_primary","Get a Free Quote"), href=page.get("cta_href", "/contact/"))}
     <p class="hero-trust">{icon("star")} Voted Best Company 2019 to 2021 · Authorized Midea, Lennox, Kepler, Goodman &amp; Rinnai dealer · 20+ years</p>
   </div>
@@ -1289,7 +1310,7 @@ def city_hero(page):
     pts = "".join(f'<li>{icon("check")}<span>{p}</span></li>' for p in page.get("hero_points", []))
     eyebrow = f'<p class="ch-pin">{icon("pin")}<span>{esc(page.get("eyebrow", c["name"] + " · " + c["region"]))}</span></p>'
     tagline = f'<p class="tagline">{page["tagline"]}</p>' if page.get("tagline") else ""
-    copy = f'{eyebrow}<h1>{page["h1"]}</h1>{tagline}{page["intro"]}'
+    copy = f'{eyebrow}<h1>{page["h1"]}</h1>{tagline}{hero_reviews(page)}{page["intro"]}'
     btns = cta_buttons(page.get("cta_primary", "Get a Free Quote"))
     form = form_block({"h3": page.get("form_h3", f"Get your free {c['name']} HVAC quote"), "sub": "Same-day reply in most cases. No pressure, no spam.", "city": c["name"]}, compact=True)
     trust = f'<p class="hero-trust">{icon("star")} Voted Best Company 2019 to 2021 · Authorized Midea, Lennox, Kepler, Goodman &amp; Rinnai dealer · 20+ years</p>'
@@ -1464,6 +1485,13 @@ def city_map_block(slug):
     if home and not prof:
         rows += (f'<li><span class="cm-ic">{icon("pin")}</span><span><strong>Office</strong><a href="{GBP_URL}" target="_blank" rel="noopener">'
                  f'{ADDRESS["street"]}, {ADDRESS["city"]}, {ADDRESS["region"]} {ADDRESS["postal"]}</a></span></li>')
+    links = ""
+    if prof and not home:
+        gmaps = f"https://www.google.com/maps?cid={prof['cid']}"
+        rows = (f'<li><span class="cm-ic">{icon("pin")}</span><span><strong>Address</strong><a href="{gmaps}" target="_blank" rel="noopener">'
+                f'{prof["street"]}, {prof["city"]}, {ADDRESS["region"]} {prof["postal"]}</a></span></li>') + rows
+        links = (f'<p class="btn-group small"><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination={prof["lat"]},{prof["lng"]}" target="_blank" rel="noopener">Get Directions{icon("arrow")}</a>'
+                 f'<a class="btn btn-secondary" href="{gmaps}" target="_blank" rel="noopener">View on Google Maps</a></p>')
     hours = "".join(f'<li><span>{d}</span><span>{h}</span></li>' for d, h in HOURS)
     if home and prof:
         main_st = f'{ADDRESS["street"]}, {ADDRESS["city"]}, {ADDRESS["region"]} {ADDRESS["postal"]}'
@@ -1482,9 +1510,9 @@ def city_map_block(slug):
                 f'<div class="cm-hours"><h3>Business Hours</h3><ul>{hours}</ul><p>Emergency service available evenings, weekends and holidays.</p></div></div></div></section>')
     return (f'<section class="sec city-map-sec"><div class="wrap">'
             f'<p class="cm-kicker">Licensed HVAC Contractor · Serving Ontario for 20+ Years</p>'
-            f'<h2>Proudly Serving {cn}{", Ontario" if not home else ("" if prof else " From Our Bloomington Road Office")}</h2>'
+            f'<h2>{"Our " + cn + " Location in " + esc(prof["label"]) if prof and not home else "Proudly Serving " + cn}{"" if prof and not home else ", Ontario" if not home else ("" if prof else " From Our Bloomington Road Office")}</h2>'
             f'<p class="cm-intro">{intro}</p>'
-            f'<div class="cm-grid"><div class="cm-info"><ul class="cm-contact">{rows}</ul>'
+            f'<div class="cm-grid"><div class="cm-info"><ul class="cm-contact">{rows}</ul>{links}'
             f'<div class="cm-hours"><h3>Business Hours</h3><ul>{hours}</ul><p>Emergency service available evenings, weekends and holidays.</p></div></div>'
             f'<div class="cm-map"><iframe src="{prof["embed"] if prof else MAP_EMBED}" width="100%" height="460" style="border:0" loading="lazy" allowfullscreen referrerpolicy="{"strict-origin-when-cross-origin" if prof else "no-referrer-when-downgrade"}" '
             f'title="Google map and reviews for {esc(prof["name"] if prof else BRAND)}"></iframe></div></div></div></section>')

@@ -1225,3 +1225,12 @@ a.m-col{display:block;font-weight:700;color:var(--navy);text-decoration:none}
 .sm-sub{list-style:none;margin:4px 0 0 12px;padding:0}
 .sm-sub li{padding:2px 0;font-size:.92rem}
 .sm-sub a{color:var(--muted)}
+/* combined review count in the hero */
+.hero-reviews{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--navy);border:1px solid rgba(11,37,64,.12);border-radius:999px;padding:8px 18px 8px 14px;margin:2px 0 16px;text-decoration:none;box-shadow:0 6px 18px rgba(11,37,64,.12);line-height:1.25}
+.hero-reviews .stars{display:inline-flex;align-items:center;gap:1px;margin:0;line-height:1;color:#FBBC05;flex:none}
+.hero-reviews .stars svg{display:block;margin:0;width:17px;height:17px;color:#FBBC05}
+.hero-reviews .hr-txt{font-size:.92rem}
+.hero-reviews strong{font-size:1rem;color:var(--navy)}
+.hero-reviews:hover{color:var(--navy);border-color:var(--green)}
+#reviews{scroll-margin-top:130px}
+@media(max-width:600px){.hero-reviews{border-radius:16px;padding:9px 14px}.hero-reviews .hr-txt span{display:block;font-size:.84rem}}
