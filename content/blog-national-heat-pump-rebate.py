@@ -6,12 +6,12 @@ PAGE = {
  "url": "/blog/national-heat-pump-rebate-ontario/", "layout": "article", "guide": True,
  "featured": ("/assets/img/work/midea-cold-climate-heat-pump-lawn.webp", "Midea cold-climate heat pump on a stand above the lawn, installed by EHI", "50% 45%"),
  "infographic": {"after": 0, "alt": "Infographic: Ontario and federal heat pump rebates compared, and the steps that protect both", "caption": ""},
- "published": "2026-11-03", "updated": "2026-11-03", "priority": "0.6",
+ "published": "2026-11-03", "updated": "2026-12-29", "priority": "0.6",
  "keywords": "National Heat Pump Rebate, National Heat Pump Rebate Ontario, federal heat pump rebate, heat pump rebate 2027, retroactive heat pump rebate, combine federal and Ontario heat pump rebates",
  "title": "National Heat Pump Rebate: What to Do Now in Ontario",
  "description": "The new federal heat pump rebate opens in early 2027, but installs from November 1, 2026 may count. What Ontario homeowners should do now, step by step.",
  "h1": "The New Federal Heat Pump Rebate: What Ontario Homeowners Should Do Before Applications Open in 2027",
- "meta_line": "Published November 3, 2026 · Last updated November 3, 2026 · Written by the EHI Heating And Cooling team, reviewed by Dustin, owner · Checked against the Government of Canada's National Heat Pump Rebate page",
+ "meta_line": "Published November 3, 2026 · Last updated December 29, 2026 · Written by the EHI Heating And Cooling team, reviewed by Dustin, owner · Checked against the Government of Canada's National Heat Pump Rebate page",
  "intro": "<p>The Government of Canada has announced the National Heat Pump Rebate: $2,000, or up to $10,000 for income-qualified households. Applications aren't expected to open until early 2027, but eligible installations from November 1, 2026 may qualify retroactively. That leaves Ontario homeowners in an awkward gap this winter. Do you install now, or wait? And how does it fit with Ontario's own rebate, which has a strict rule about timing?</p><p>This guide covers what to do right now. For the full amounts and eligibility rules of both programs side by side, see our <a href='/heat-pump-rebates/'>Ontario and federal heat pump rebate guide</a>.</p>",
  "blocks": [
   {"type": "text", "h2": "The short version",
@@ -51,7 +51,7 @@ PAGE = {
            "<li>The make, model and AHRI number of the installed equipment</li>"
            "<li>The number of heat pumps installed</li>"
            "<li>The total cost of the project, including directly related work such as ductwork and electrical upgrades</li></ul>"
-           "<p>Check your invoice before you pay the final balance, and ask for a corrected copy if anything is missing. The federal page also says receipts must be submitted within 6 months. It doesn't spell out yet exactly when that clock starts, so plan to apply as soon as the portal opens. Keep a paper copy and a scan somewhere you'll find them in the spring.</p>"},
+           "<p>Check your invoice before you pay the final balance, and ask for a corrected copy if anything is missing. The federal pages give a six-month limit. If your heat pump goes in before the portal opens, the whole application has to be finished within 6 months of the installation date, so plan to apply as soon as it opens. Our <a href='/blog/national-heat-pump-rebate-documents/'>rebate document checklist</a> covers what to gather. Keep a paper copy and a scan somewhere you'll find them in the spring.</p>"},
   {"type": "text", "h2": "Who can and can't claim the federal rebate",
    "html": "<p>Based on the rules published for the retroactive period, you can claim if you live in Canada and own the home, and the heat pump is on the federal eligible product list and was installed by an HVAC contractor. The home doesn't need to be your main residence, so a property you rent out can qualify.</p>"
            "<p>A few rules catch people out:</p>"
@@ -64,7 +64,7 @@ PAGE = {
            "<p>For many Enbridge gas homes in Ontario, the practical answer is a <a href='/heat-pump/hybrid-furnace-systems/'>hybrid system</a>: a heat pump that heats through spring, fall and milder winter days and replaces your air conditioner, with a high-efficiency gas furnace taking over in the deep cold. Whether that pays off depends on your gas and hydro rates and how your house holds heat. We run those numbers for your home before you decide, and we'll tell you if a straight furnace and AC replacement makes more sense.</p>"},
   {"type": "text", "h2": "Watch out for rebate scams",
    "html": "<p>Any new rebate brings people who use it as a sales pitch. A few things to keep in mind:</p>"
-           "<ul><li>There's nothing to apply for yet. The federal portal is expected to open in early 2027, and the official way to get launch updates is the sign-up on the Government of Canada page.</li>"
+           "<ul><li>There's nothing to apply for yet. The federal portal is expected to open in early 2027, and launch updates are posted on the Government of Canada page.</li>"
            "<li>Your Social Insurance Number is given when you apply through the program, once it opens. Be wary of anyone who asks for it now to \"register\" you.</li>"
            "<li>There's no free heat pump program for Ontario homeowners. Rebates reduce the cost after approval.</li>"
            "<li>Be cautious with any ad promising one big combined number from both programs. What you receive depends on your eligibility for each.</li>"
@@ -79,7 +79,7 @@ PAGE = {
   ("What if my furnace breaks down this winter?", "The federal program accepts emergency replacements as well as planned ones. Ontario's rebate still requires pre-approval before the new equipment is installed, so call early and we'll tell you what timing is realistic for your home."),
   ("Can I get the federal heat pump rebate on a rental property?", "Yes, if you own it. The home doesn't need to be your main residence. Only one rebate is available per household, even if you own more than one property."),
   ("Will I get exactly $10,000 if my income is below the median?", "Not necessarily. Households at or below the median after-tax income can get up to $10,000, and the actual amount also depends on the cost of the equipment installed. Households above the line can get $2,000."),
-  ("Where do I find the official National Heat Pump Rebate rules?", "On the Government of Canada's National Heat Pump Rebate page, which also has a sign-up for launch updates. Program details are still being finalized, so check it again before you apply."),
+  ("Where do I find the official National Heat Pump Rebate rules?", "On the Government of Canada's National Heat Pump Rebate page, which is updated as the launch gets closer. Program details are still being finalized, so check it again before you apply."),
  ],
  "cta_h2": "Planning a heat pump this winter?",
  "cta_text": "We'll check your home against Ontario's rebate and the new federal one, size the system properly, file Ontario pre-approval and give you a written, guaranteed price. Call 1-647-694-5845 or send the form.",

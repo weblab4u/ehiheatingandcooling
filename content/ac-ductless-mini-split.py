@@ -86,6 +86,7 @@ PAGE = {
   ("How long does it take to install a mini split?", "A single-zone ductless mini split installation usually takes four to six hours. Multi-zone systems with several heads take one to two days depending on how many rooms and how far the line sets run."),
   ("Can one mini split cool and heat the whole house?", "One single-zone head can handle an open-concept main floor or a small bungalow, but closed-off bedrooms and a basement usually need their own heads. For a whole home without ducts, a multi-zone system with two to five indoor units is the better fit."),
   ("Do I need an electrician for a mini split installation?", "Yes. A ductless heat pump needs its own dedicated 240V circuit and an outdoor disconnect. EHI includes this work, done by ESA-licensed electricians, in the installed price, and we check that your panel has room for the new breaker."),
+  ("Does one ductless unit qualify for the federal heat pump rebate?", "One single-zone unit is unlikely to qualify on its own. In homes without central ducts, the federal rules ask for at least two new systems, such as a multi-split with two or more indoor heads or two wall-mounted mini splits, and together your heat pumps must be able to heat the entire home. More details are expected when the program launches in early 2027. See our <a href='/ontario-heat-pump-rebate-2027/'>2027 heat pump rebate guide</a>."),
  ],
  "related": ["/ac/multi-zone-ductless-system/", "/ac/ductless-mini-split/repair/", "/brands/midea/ductless-mini-splits/", "/heat-pump/", "/heat-pump-rebates/", "/ac/"],
 }
