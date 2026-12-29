@@ -181,7 +181,7 @@ def graph(page, canonical, crumbs_ld):
     img = page.get("hero_img") or page.get("hero_photo")
     if img: webpage["primaryImageOfPage"] = {"@type": "ImageObject", "url": B.SITE + img}
     if url == "/": webpage["mainEntity"] = {"@id": org_id()}
-    if page.get("guide"):
+    if page.get("guide") and page.get("reviewed", True):   # "reviewed": False on posts Dustin has not read
         webpage["reviewedBy"] = {"@type": "Person", "name": "Dustin", "jobTitle": "Owner", "worksFor": {"@id": org_id()}}
     g.append(webpage)
     g.append({"@type": "WebSite", "@id": B.SITE + "/#website", "url": B.SITE + "/", "name": B.SITE_NAME, "alternateName": ["EHI", B.LEGAL],

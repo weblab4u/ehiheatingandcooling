@@ -1080,7 +1080,7 @@ def render(page):
                     f'<div><p class="rb-h">Reviewed by Dustin, owner of {esc(BRAND)}</p><p>Dustin owns {esc(BRAND)}, the licensed HVAC contractor in '
                     f'Whitchurch-Stouffville behind this site, serving Ontario homes for more than 20 years. He reviews our guides against the work our '
                     f'crews do every day, and explains rebates and savings in our <a href="/heat-pump-rebates/">rebate videos</a>. '
-                    f'<a href="/about-ehi/">More about our team</a>.</p></div></aside>') if page.get("guide") else ""
+                    f'<a href="/about-ehi/">More about our team</a>.</p></div></aside>') if page.get("guide") and page.get("reviewed", True) else ""
         tail = reviewer + (f'<div class="guide-cta"><h2>{page.get("cta_h2", "Want a quote from us?")}</h2><p>{page.get("cta_text", "Free, written and guaranteed, with your rebate estimate. No pressure.")}</p>{cta_buttons()}</div>') if page.get("guide") else ""
         body = (f'<article class="legal{" guide" if page.get("guide") else ""}"><div class="wrap narrow"><header class="legal-head"><h1>{page["h1"]}</h1>'
                 f'<p class="legal-meta">{page.get("meta_line", "Last updated " + datetime.date.today().strftime("%B %Y"))}</p>{featured_img(page) if page.get("featured") else ""}{page["intro"]}</header>{toc}'
